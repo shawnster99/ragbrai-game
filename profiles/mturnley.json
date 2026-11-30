@@ -77,7 +77,7 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "move",
+        "turn_state": "roll",
         "r1": 5,
         "r2": 9,
         "current_card": {
@@ -93,13 +93,14 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "mturnley",
-            "town": "Ames",
+            "town": "Marshalltown",
             "history": [
                 "Onawa",
                 "Harlan",
                 "Guthrie Center",
                 "Perry",
-                "Ames"
+                "Ames",
+                "Marshalltown"
             ],
             "abilities": {
                 "Beekman's Energy Boost": false,
@@ -111,12 +112,13 @@
             "bonus_range_next_turn": 0,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 206,
+            "base_mileage_tally": 256,
             "day_mileage_history": [
                 62,
                 55,
                 41,
-                48
+                48,
+                50
             ]
         }
     }
