@@ -15,7 +15,7 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-11-30 17:32",
+        "saved_at": "2026-11-30 17:33",
         "day_of_year": 334,
         "ragbraile_pair": [
             "Winterset",
@@ -26,23 +26,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "Billy Tagert",
-            "town": "Winterset",
+            "town": "Des Moines",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
-                "Winterset"
+                "Winterset",
+                "Des Moines"
             ],
             "length_rank_history": [
                 3,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 22,
+            "total_turns_taken": 23,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 131,
+            "base_mileage_tally": 176,
             "day_mileage_history": [
                 60,
-                71
+                71,
+                45
             ]
         }
     }
