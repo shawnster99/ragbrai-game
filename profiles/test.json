@@ -545,7 +545,7 @@
         "base_high": 90,
         "mod_low": 60,
         "mod_high": 90,
-        "road_result_msg": null,
+        "road_result_msg": "\ud83d\udea7 You rolled an **Odd (3)**! The road construction forces you back to your previous town.",
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
