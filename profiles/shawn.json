@@ -26,26 +26,29 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Des Moines",
+            "town": "Newton",
             "history": [
                 "Glenwood",
                 "Atlantic",
                 "Winterset",
-                "Des Moines"
+                "Des Moines",
+                "Newton"
             ],
             "length_rank_history": [
                 4,
                 3,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 12,
+            "total_turns_taken": 13,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 186,
+            "base_mileage_tally": 229,
             "day_mileage_history": [
                 69,
                 73,
-                44
+                44,
+                43
             ]
         }
     }
