@@ -26,32 +26,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Cedar Rapids",
+            "town": "Anamosa",
             "history": [
                 "Glenwood",
                 "Atlantic",
                 "Winterset",
                 "Des Moines",
                 "Marshalltown",
-                "Cedar Rapids"
+                "Cedar Rapids",
+                "Anamosa"
             ],
             "length_rank_history": [
                 4,
                 3,
                 2,
                 2,
-                3
+                3,
+                1
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 330,
+            "base_mileage_tally": 362,
             "day_mileage_history": [
                 66,
                 75,
                 46,
                 60,
-                83
+                83,
+                32
             ]
         }
     }
