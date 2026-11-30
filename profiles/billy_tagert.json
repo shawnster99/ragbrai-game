@@ -26,29 +26,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "Billy Tagert",
-            "town": "Pella",
+            "town": "Washington",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
                 "Winterset",
                 "Indianola",
-                "Pella"
+                "Pella",
+                "Washington"
             ],
             "length_rank_history": [
                 3,
                 3,
                 1,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 10,
+            "total_turns_taken": 11,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 211,
+            "base_mileage_tally": 296,
             "day_mileage_history": [
                 61,
                 70,
                 33,
-                47
+                47,
+                85
             ]
         }
     }
