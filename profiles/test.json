@@ -525,7 +525,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-11-30 09:30",
+        "saved_at": "2026-11-30 09:31",
         "day_of_year": 334,
         "ragbraile_pair": [
             "Winterset",
@@ -533,7 +533,7 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "move",
+        "turn_state": "roll",
         "r1": 11,
         "r2": 7,
         "current_card": {
@@ -560,7 +560,7 @@
                 "Thunderstorm": true,
                 "Slip & Slide Boost": true
             },
-            "total_turns_taken": 44,
+            "total_turns_taken": 45,
             "ability_penalty_pts": 0,
             "bonus_range_next_turn": 0,
             "start_choice": "Glenwood",
