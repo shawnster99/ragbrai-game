@@ -21,12 +21,12 @@
             "Winterset",
             "Dubuque"
         ],
-        "phase": "playing",
+        "phase": "select_start_single",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Albia",
+            "town": "Ottumwa",
             "history": [
                 "Glenwood",
                 "Atlantic",
@@ -34,7 +34,8 @@
                 "Des Moines",
                 "Newton",
                 "Pella",
-                "Albia"
+                "Albia",
+                "Ottumwa"
             ],
             "length_rank_history": [
                 4,
@@ -42,19 +43,21 @@
                 2,
                 1,
                 1,
+                1,
                 1
             ],
-            "total_turns_taken": 15,
+            "total_turns_taken": 16,
             "start_choice": "Glenwood",
-            "reset_reason": null,
-            "base_mileage_tally": 305,
+            "reset_reason": "\ud83d\udea8 **Out of Time!** Day 7 ended in Ottumwa instead of a finish town. Select a new starting town to restart!",
+            "base_mileage_tally": 333,
             "day_mileage_history": [
                 69,
                 73,
                 44,
                 43,
                 37,
-                39
+                39,
+                28
             ]
         }
     }
