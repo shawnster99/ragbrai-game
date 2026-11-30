@@ -138,19 +138,18 @@
         "base_high": 90,
         "mod_low": 40,
         "mod_high": 90,
-        "road_result_msg": null,
+        "road_result_msg": "\ud83d\udea7 You rolled an **Odd (1)**! The road construction forces you back to your previous town.",
         "map_penalty_pts": 0,
         "player": {
             "name": "mturnley",
-            "town": "Dyersville",
+            "town": "Independence",
             "history": [
                 "Council Bluffs",
                 "Greenfield",
                 "Winterset",
                 "Des Moines",
                 "Marshalltown",
-                "Independence",
-                "Dyersville"
+                "Independence"
             ],
             "abilities": {
                 "Beekman's Energy Boost": true,
@@ -162,14 +161,13 @@
             "bonus_range_next_turn": 0,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 368,
+            "base_mileage_tally": 321,
             "day_mileage_history": [
                 95,
                 32,
                 44,
                 60,
-                90,
-                47
+                90
             ]
         }
     }
