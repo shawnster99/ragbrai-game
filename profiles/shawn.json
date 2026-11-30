@@ -26,29 +26,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Marshalltown",
+            "town": "Cedar Rapids",
             "history": [
                 "Glenwood",
                 "Atlantic",
                 "Winterset",
                 "Des Moines",
-                "Marshalltown"
+                "Marshalltown",
+                "Cedar Rapids"
             ],
             "length_rank_history": [
                 4,
                 3,
                 2,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 247,
+            "base_mileage_tally": 330,
             "day_mileage_history": [
                 66,
                 75,
                 46,
-                60
+                60,
+                83
             ]
         }
     }
