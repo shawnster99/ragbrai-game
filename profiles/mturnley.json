@@ -1,19 +1,27 @@
 {
     "display_name": "mturnley",
     "completed_towns": [
-        "Missouri Valley",
-        "Harlan",
-        "Ottumwa",
-        "Carroll",
-        "Iowa City",
+        "Guthrie Center",
         "Ankeny",
+        "Harlan",
+        "Perry",
+        "Dubuque",
+        "Iowa City",
+        "Independence",
+        "Onawa",
+        "Missouri Valley",
+        "Carroll",
+        "Davenport",
+        "Ames",
+        "Ottumwa",
         "Oskaloosa",
-        "Davenport"
+        "Marshalltown"
     ],
-    "games_finished": 1,
+    "games_finished": 2,
     "standard_wins": 0,
     "ragbraile_days_solved": [
-        331
+        331,
+        333
     ],
     "ragbraile_results": {
         "331": {
@@ -38,16 +46,39 @@
             "total_turns_taken": 14,
             "ability_penalty_pts": 5,
             "map_penalty_pts": 0
+        },
+        "333": {
+            "day_of_year": 333,
+            "ragbraile_pair": [
+                "Perry",
+                "Independence"
+            ],
+            "player_name": "mturnley",
+            "history": [
+                "Onawa",
+                "Harlan",
+                "Guthrie Center",
+                "Perry",
+                "Ames",
+                "Marshalltown",
+                "Independence",
+                "Dubuque"
+            ],
+            "miles": 419,
+            "score": 85,
+            "total_turns_taken": 7,
+            "ability_penalty_pts": 15,
+            "map_penalty_pts": 0
         }
     },
     "best_score": 0,
     "total_score_sum": 0,
     "best_ragbraile_score": 88,
-    "ragbraile_score_sum": 88,
-    "ragbraile_completions_count": 1,
-    "total_miles_ridden": 463,
+    "ragbraile_score_sum": 173,
+    "ragbraile_completions_count": 2,
+    "total_miles_ridden": 882,
     "current_streak": 1,
-    "last_solved_date": "2026-11-27",
+    "last_solved_date": "2026-11-29",
     "recent_routes": [
         {
             "date": "2026-11-27",
@@ -66,34 +97,13 @@
                 "Davenport"
             ],
             "extra": " \u2014 Targets: Missouri Valley, Ankeny | Score: 88/100"
-        }
-    ],
-    "active_ragbraile": {
-        "saved_at": "2026-11-29 19:03",
-        "day_of_year": 333,
-        "ragbraile_pair": [
-            "Perry",
-            "Independence"
-        ],
-        "dice_mode": "Virtual Dice",
-        "phase": "playing",
-        "turn_state": "move",
-        "r1": 12,
-        "r2": 6,
-        "current_card": {
-            "name": "Casey's Pizza Power",
-            "reason": "Starting the day off right.",
-            "effect_text": "Expand 5 miles to the mileage range in both directions."
         },
-        "base_low": 60,
-        "base_high": 120,
-        "mod_low": 55,
-        "mod_high": 125,
-        "road_result_msg": null,
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "mturnley",
-            "town": "Independence",
+        {
+            "date": "2026-11-29",
+            "mode": "RAGBRAILE (Day 333)",
+            "start": "Onawa",
+            "end": "Dubuque",
+            "miles": 419,
             "history": [
                 "Onawa",
                 "Harlan",
@@ -101,27 +111,11 @@
                 "Perry",
                 "Ames",
                 "Marshalltown",
-                "Independence"
+                "Independence",
+                "Dubuque"
             ],
-            "abilities": {
-                "Beekman's Energy Boost": false,
-                "Thunderstorm": true,
-                "Slip & Slide Boost": false
-            },
-            "total_turns_taken": 7,
-            "ability_penalty_pts": 15,
-            "bonus_range_next_turn": 0,
-            "start_choice": "Onawa",
-            "reset_reason": null,
-            "base_mileage_tally": 343,
-            "day_mileage_history": [
-                62,
-                55,
-                41,
-                48,
-                50,
-                87
-            ]
+            "extra": " \u2014 Targets: Perry, Independence | Score: 85/100"
         }
-    }
+    ],
+    "active_ragbraile": null
 }
