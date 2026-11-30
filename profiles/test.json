@@ -533,7 +533,7 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "road_closure",
+        "turn_state": "roll",
         "r1": 7,
         "r2": 6,
         "current_card": {
@@ -545,7 +545,7 @@
         "base_high": 70,
         "mod_low": 60,
         "mod_high": 70,
-        "road_result_msg": "\u2728 You rolled an **Even (2)**! You successfully bypass the road construction and stay in **Winterset**.",
+        "road_result_msg": null,
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
