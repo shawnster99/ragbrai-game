@@ -69,14 +69,14 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-11-29 18:57",
+        "saved_at": "2026-11-29 19:00",
         "day_of_year": 333,
         "ragbraile_pair": [
             "Perry",
             "Independence"
         ],
         "dice_mode": "Virtual Dice",
-        "phase": "setup",
+        "phase": "playing",
         "turn_state": "roll",
         "r1": 0,
         "r2": 0,
@@ -89,8 +89,10 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "mturnley",
-            "town": null,
-            "history": [],
+            "town": "Onawa",
+            "history": [
+                "Onawa"
+            ],
             "abilities": {
                 "Beekman's Energy Boost": true,
                 "Thunderstorm": true,
@@ -99,7 +101,7 @@
             "total_turns_taken": 0,
             "ability_penalty_pts": 0,
             "bonus_range_next_turn": 0,
-            "start_choice": "Sioux City",
+            "start_choice": "Onawa",
             "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
