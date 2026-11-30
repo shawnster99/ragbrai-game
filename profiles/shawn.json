@@ -1,32 +1,28 @@
 {
     "display_name": "shawn",
-    "completed_towns": [],
-    "games_finished": 0,
+    "completed_towns": [
+        "Atlantic",
+        "Dubuque",
+        "Winterset",
+        "Glenwood",
+        "Independence",
+        "Red Oak",
+        "Marshalltown",
+        "Des Moines"
+    ],
+    "games_finished": 1,
     "standard_wins": 0,
-    "ragbraile_days_solved": [],
-    "ragbraile_results": {},
-    "best_score": 0,
-    "total_score_sum": 0,
-    "best_ragbraile_score": 0,
-    "ragbraile_score_sum": 0,
-    "ragbraile_completions_count": 0,
-    "total_miles_ridden": 0,
-    "current_streak": 0,
-    "last_solved_date": null,
-    "recent_routes": [],
-    "active_ragbraile": {
-        "saved_at": "2026-11-30 13:40",
-        "day_of_year": 334,
-        "ragbraile_pair": [
-            "Winterset",
-            "Dubuque"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "shawn",
-            "town": "Independence",
+    "ragbraile_days_solved": [
+        334
+    ],
+    "ragbraile_results": {
+        "334": {
+            "day_of_year": 334,
+            "ragbraile_pair": [
+                "Winterset",
+                "Dubuque"
+            ],
+            "player_name": "shawn",
             "history": [
                 "Glenwood",
                 "Red Oak",
@@ -34,7 +30,8 @@
                 "Winterset",
                 "Des Moines",
                 "Marshalltown",
-                "Independence"
+                "Independence",
+                "Dubuque"
             ],
             "length_rank_history": [
                 1,
@@ -42,20 +39,51 @@
                 3,
                 2,
                 2,
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 29,
-            "start_choice": "Glenwood",
-            "reset_reason": null,
-            "base_mileage_tally": 345,
-            "day_mileage_history": [
-                34,
-                44,
-                74,
-                45,
-                58,
-                90
-            ]
+            "miles": 421,
+            "score": 77,
+            "total_turns_taken": 30,
+            "map_penalty_pts": 0
         }
-    }
+    },
+    "best_score": 0,
+    "total_score_sum": 0,
+    "best_ragbraile_score": 77,
+    "ragbraile_score_sum": 77,
+    "ragbraile_completions_count": 1,
+    "total_miles_ridden": 421,
+    "current_streak": 1,
+    "last_solved_date": "2026-11-30",
+    "recent_routes": [
+        {
+            "date": "2026-11-30",
+            "mode": "RAGBRAILE (Day 334)",
+            "start": "Glenwood",
+            "end": "Dubuque",
+            "miles": 421,
+            "history": [
+                "Glenwood",
+                "Red Oak",
+                "Atlantic",
+                "Winterset",
+                "Des Moines",
+                "Marshalltown",
+                "Independence",
+                "Dubuque"
+            ],
+            "length_rank_history": [
+                1,
+                1,
+                3,
+                2,
+                2,
+                4,
+                3
+            ],
+            "extra": " \u2014 Targets: Winterset, Dubuque | Score: 77/100"
+        }
+    ],
+    "active_ragbraile": null
 }
