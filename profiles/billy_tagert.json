@@ -26,29 +26,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "Billy Tagert",
-            "town": "Newton",
+            "town": "Iowa City",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
                 "Winterset",
                 "Des Moines",
-                "Newton"
+                "Newton",
+                "Iowa City"
             ],
             "length_rank_history": [
                 3,
                 3,
                 2,
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 24,
+            "total_turns_taken": 25,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 219,
+            "base_mileage_tally": 312,
             "day_mileage_history": [
                 60,
                 71,
                 45,
-                43
+                43,
+                93
             ]
         }
     }
