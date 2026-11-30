@@ -26,32 +26,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Pella",
+            "town": "Albia",
             "history": [
                 "Glenwood",
                 "Atlantic",
                 "Winterset",
                 "Des Moines",
                 "Newton",
-                "Pella"
+                "Pella",
+                "Albia"
             ],
             "length_rank_history": [
                 4,
                 3,
                 2,
                 1,
+                1,
                 1
             ],
-            "total_turns_taken": 14,
+            "total_turns_taken": 15,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 266,
+            "base_mileage_tally": 305,
             "day_mileage_history": [
                 69,
                 73,
                 44,
                 43,
-                37
+                37,
+                39
             ]
         }
     }
