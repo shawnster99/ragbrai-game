@@ -1,32 +1,28 @@
 {
     "display_name": "Billy Tagert",
-    "completed_towns": [],
-    "games_finished": 0,
+    "completed_towns": [
+        "Atlantic",
+        "Winterset",
+        "Iowa City",
+        "Dyersville",
+        "Missouri Valley",
+        "Newton",
+        "Dubuque",
+        "Des Moines"
+    ],
+    "games_finished": 1,
     "standard_wins": 0,
-    "ragbraile_days_solved": [],
-    "ragbraile_results": {},
-    "best_score": 0,
-    "total_score_sum": 0,
-    "best_ragbraile_score": 0,
-    "ragbraile_score_sum": 0,
-    "ragbraile_completions_count": 0,
-    "total_miles_ridden": 0,
-    "current_streak": 0,
-    "last_solved_date": null,
-    "recent_routes": [],
-    "active_ragbraile": {
-        "saved_at": "2026-11-30 17:33",
-        "day_of_year": 334,
-        "ragbraile_pair": [
-            "Winterset",
-            "Dubuque"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "Billy Tagert",
-            "town": "Dyersville",
+    "ragbraile_days_solved": [
+        334
+    ],
+    "ragbraile_results": {
+        "334": {
+            "day_of_year": 334,
+            "ragbraile_pair": [
+                "Winterset",
+                "Dubuque"
+            ],
+            "player_name": "Billy Tagert",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
@@ -34,7 +30,8 @@
                 "Des Moines",
                 "Newton",
                 "Iowa City",
-                "Dyersville"
+                "Dyersville",
+                "Dubuque"
             ],
             "length_rank_history": [
                 3,
@@ -42,20 +39,51 @@
                 2,
                 1,
                 4,
-                4
+                4,
+                1
             ],
-            "total_turns_taken": 26,
-            "start_choice": "Missouri Valley",
-            "reset_reason": null,
-            "base_mileage_tally": 395,
-            "day_mileage_history": [
-                60,
-                71,
-                45,
-                43,
-                93,
-                83
-            ]
+            "miles": 430,
+            "score": 80,
+            "total_turns_taken": 27,
+            "map_penalty_pts": 0
         }
-    }
+    },
+    "best_score": 0,
+    "total_score_sum": 0,
+    "best_ragbraile_score": 80,
+    "ragbraile_score_sum": 80,
+    "ragbraile_completions_count": 1,
+    "total_miles_ridden": 430,
+    "current_streak": 1,
+    "last_solved_date": "2026-11-30",
+    "recent_routes": [
+        {
+            "date": "2026-11-30",
+            "mode": "RAGBRAILE (Day 334)",
+            "start": "Missouri Valley",
+            "end": "Dubuque",
+            "miles": 430,
+            "history": [
+                "Missouri Valley",
+                "Atlantic",
+                "Winterset",
+                "Des Moines",
+                "Newton",
+                "Iowa City",
+                "Dyersville",
+                "Dubuque"
+            ],
+            "length_rank_history": [
+                3,
+                3,
+                2,
+                1,
+                4,
+                4,
+                1
+            ],
+            "extra": " \u2014 Targets: Winterset, Dubuque | Score: 80/100"
+        }
+    ],
+    "active_ragbraile": null
 }
