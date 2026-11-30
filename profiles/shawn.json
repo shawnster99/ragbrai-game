@@ -15,18 +15,18 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-11-30 13:39",
+        "saved_at": "2026-11-30 13:40",
         "day_of_year": 334,
         "ragbraile_pair": [
             "Winterset",
             "Dubuque"
         ],
-        "phase": "playing",
+        "phase": "select_start_single",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Monticello",
+            "town": "Dubuque",
             "history": [
                 "Glenwood",
                 "Atlantic",
@@ -34,7 +34,8 @@
                 "Des Moines",
                 "Newton",
                 "Iowa City",
-                "Monticello"
+                "Monticello",
+                "Dubuque"
             ],
             "length_rank_history": [
                 4,
@@ -42,19 +43,21 @@
                 2,
                 1,
                 4,
+                2,
                 2
             ],
-            "total_turns_taken": 22,
+            "total_turns_taken": 23,
             "start_choice": "Glenwood",
-            "reset_reason": null,
-            "base_mileage_tally": 371,
+            "reset_reason": "\ud83d\udea8 **RAGBRAILE Route Invalid!** Did not meet the option length distribution requirement (need 2, 2, 2, and 1 across the 4 ranks; your route had Shortest: 1, 2nd Shortest: 3, 2nd Longest: 1, Longest: 2). Select a new starting town to restart!",
+            "base_mileage_tally": 417,
             "day_mileage_history": [
                 68,
                 70,
                 43,
                 39,
                 95,
-                56
+                56,
+                46
             ]
         }
     }
