@@ -26,35 +26,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "Billy Tagert",
-            "town": "Mt Pleasant",
+            "town": "Washington",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
                 "Winterset",
                 "Indianola",
                 "Pella",
-                "Washington",
-                "Mt Pleasant"
+                "Washington"
             ],
             "length_rank_history": [
                 3,
                 3,
                 1,
                 2,
-                4,
-                1
+                4
             ],
-            "total_turns_taken": 12,
+            "total_turns_taken": 13,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 334,
+            "base_mileage_tally": 296,
             "day_mileage_history": [
                 61,
                 70,
                 33,
                 47,
-                85,
-                38
+                85
             ]
         }
     }
