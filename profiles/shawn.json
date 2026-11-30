@@ -26,23 +26,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Winterset",
+            "town": "Des Moines",
             "history": [
                 "Glenwood",
                 "Atlantic",
-                "Winterset"
+                "Winterset",
+                "Des Moines"
             ],
             "length_rank_history": [
                 4,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 11,
+            "total_turns_taken": 12,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 142,
+            "base_mileage_tally": 186,
             "day_mileage_history": [
                 69,
-                73
+                73,
+                44
             ]
         }
     }
