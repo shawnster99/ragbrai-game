@@ -26,23 +26,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Atlantic",
+            "town": "Winterset",
             "history": [
                 "Glenwood",
                 "Red Oak",
-                "Atlantic"
+                "Atlantic",
+                "Winterset"
             ],
             "length_rank_history": [
                 1,
-                1
+                1,
+                3
             ],
-            "total_turns_taken": 25,
+            "total_turns_taken": 26,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 78,
+            "base_mileage_tally": 152,
             "day_mileage_history": [
                 34,
-                44
+                44,
+                74
             ]
         }
     }
