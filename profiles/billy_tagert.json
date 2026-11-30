@@ -26,29 +26,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "Billy Tagert",
-            "town": "Oskaloosa",
+            "town": "Des Moines",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
                 "Winterset",
-                "Des Moines",
-                "Oskaloosa"
+                "Des Moines"
             ],
             "length_rank_history": [
                 3,
                 3,
-                2,
-                3
+                2
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 246,
+            "base_mileage_tally": 176,
             "day_mileage_history": [
                 61,
                 70,
-                45,
-                70
+                45
             ]
         }
     }
