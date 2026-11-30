@@ -15,50 +15,27 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-11-30 13:37",
+        "saved_at": "2026-11-30 13:38",
         "day_of_year": 334,
         "ragbraile_pair": [
             "Winterset",
             "Dubuque"
         ],
-        "phase": "select_start_single",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Dubuque",
+            "town": "Glenwood",
             "history": [
-                "Glenwood",
-                "Atlantic",
-                "Winterset",
-                "Des Moines",
-                "Marshalltown",
-                "Cedar Rapids",
-                "Anamosa",
-                "Dubuque"
+                "Glenwood"
             ],
-            "length_rank_history": [
-                4,
-                3,
-                2,
-                2,
-                3,
-                1,
-                3
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 7,
             "start_choice": "Glenwood",
-            "reset_reason": "\ud83d\udea8 **RAGBRAILE Route Invalid!** Did not meet the option length distribution requirement (need 2, 2, 2, and 1 across the 4 ranks; your route had Shortest: 1, 2nd Shortest: 2, 2nd Longest: 3, Longest: 1). Select a new starting town to restart!",
-            "base_mileage_tally": 419,
-            "day_mileage_history": [
-                66,
-                75,
-                46,
-                60,
-                83,
-                32,
-                57
-            ]
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
