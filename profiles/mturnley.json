@@ -126,18 +126,18 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "card",
+        "turn_state": "move",
         "r1": 10,
         "r2": 2,
         "current_card": {
-            "name": "Casey's Pizza Power",
-            "reason": "Starting the day off right.",
-            "effect_text": "Expand 5 miles to the mileage range in both directions."
+            "name": "Downhill",
+            "reason": "Cruising down long rolling Iowa hills!",
+            "effect_text": "Subtract 10 miles to the range on the low end."
         },
         "base_low": 20,
         "base_high": 100,
-        "mod_low": 25,
-        "mod_high": 55,
+        "mod_low": 10,
+        "mod_high": 100,
         "road_result_msg": null,
         "map_penalty_pts": 0,
         "player": {
@@ -153,7 +153,7 @@
                 "Thunderstorm": true,
                 "Slip & Slide Boost": true
             },
-            "total_turns_taken": 3,
+            "total_turns_taken": 4,
             "ability_penalty_pts": 0,
             "bonus_range_next_turn": 0,
             "start_choice": "Council Bluffs",
