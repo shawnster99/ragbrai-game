@@ -26,16 +26,21 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Glenwood",
+            "town": "Red Oak",
             "history": [
-                "Glenwood"
+                "Glenwood",
+                "Red Oak"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 23,
+            "length_rank_history": [
+                1
+            ],
+            "total_turns_taken": 24,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 34,
+            "day_mileage_history": [
+                34
+            ]
         }
     }
 }
