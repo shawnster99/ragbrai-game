@@ -21,44 +21,21 @@
             "Winterset",
             "Dubuque"
         ],
-        "phase": "select_start_single",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Dubuque",
+            "town": "Glenwood",
             "history": [
-                "Glenwood",
-                "Atlantic",
-                "Winterset",
-                "Des Moines",
-                "Newton",
-                "Iowa City",
-                "Monticello",
-                "Dubuque"
+                "Glenwood"
             ],
-            "length_rank_history": [
-                4,
-                3,
-                2,
-                1,
-                4,
-                2,
-                2
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 23,
             "start_choice": "Glenwood",
-            "reset_reason": "\ud83d\udea8 **RAGBRAILE Route Invalid!** Did not meet the option length distribution requirement (need 2, 2, 2, and 1 across the 4 ranks; your route had Shortest: 1, 2nd Shortest: 3, 2nd Longest: 1, Longest: 2). Select a new starting town to restart!",
-            "base_mileage_tally": 417,
-            "day_mileage_history": [
-                68,
-                70,
-                43,
-                39,
-                95,
-                56,
-                46
-            ]
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
