@@ -26,32 +26,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Marshalltown",
+            "town": "Independence",
             "history": [
                 "Glenwood",
                 "Red Oak",
                 "Atlantic",
                 "Winterset",
                 "Des Moines",
-                "Marshalltown"
+                "Marshalltown",
+                "Independence"
             ],
             "length_rank_history": [
                 1,
                 1,
                 3,
                 2,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 28,
+            "total_turns_taken": 29,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 255,
+            "base_mileage_tally": 345,
             "day_mileage_history": [
                 34,
                 44,
                 74,
                 45,
-                58
+                58,
+                90
             ]
         }
     }
