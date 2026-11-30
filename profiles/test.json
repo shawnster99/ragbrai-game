@@ -525,7 +525,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-11-30 09:25",
+        "saved_at": "2026-11-30 09:26",
         "day_of_year": 334,
         "ragbraile_pair": [
             "Winterset",
@@ -533,8 +533,8 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "roll",
-        "r1": 7,
+        "turn_state": "card",
+        "r1": 9,
         "r2": 5,
         "current_card": {
             "name": "Hangover",
@@ -542,7 +542,7 @@
             "effect_text": "Subtract 20 miles to the range on the high end."
         },
         "base_low": 50,
-        "base_high": 70,
+        "base_high": 90,
         "mod_low": 50,
         "mod_high": 50,
         "road_result_msg": null,
