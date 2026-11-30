@@ -26,21 +26,16 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "Billy Tagert",
-            "town": "Red Oak",
+            "town": "Missouri Valley",
             "history": [
-                "Missouri Valley",
-                "Red Oak"
+                "Missouri Valley"
             ],
-            "length_rank_history": [
-                4
-            ],
-            "total_turns_taken": 19,
+            "length_rank_history": [],
+            "total_turns_taken": 20,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 81,
-            "day_mileage_history": [
-                81
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
