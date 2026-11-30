@@ -525,7 +525,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-11-30 09:33",
+        "saved_at": "2026-11-30 09:34",
         "day_of_year": 334,
         "ragbraile_pair": [
             "Winterset",
@@ -533,8 +533,8 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "roll",
-        "r1": 10,
+        "turn_state": "card",
+        "r1": 11,
         "r2": 8,
         "current_card": {
             "name": "Downhill",
@@ -542,7 +542,7 @@
             "effect_text": "Subtract 10 miles to the range on the low end."
         },
         "base_low": 80,
-        "base_high": 100,
+        "base_high": 110,
         "mod_low": 70,
         "mod_high": 100,
         "road_result_msg": null,
