@@ -126,7 +126,7 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "move",
+        "turn_state": "roll",
         "r1": 6,
         "r2": 4,
         "current_card": {
@@ -142,14 +142,15 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "mturnley",
-            "town": "Independence",
+            "town": "Dyersville",
             "history": [
                 "Council Bluffs",
                 "Greenfield",
                 "Winterset",
                 "Des Moines",
                 "Marshalltown",
-                "Independence"
+                "Independence",
+                "Dyersville"
             ],
             "abilities": {
                 "Beekman's Energy Boost": false,
@@ -161,13 +162,14 @@
             "bonus_range_next_turn": 0,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 321,
+            "base_mileage_tally": 371,
             "day_mileage_history": [
                 95,
                 32,
                 44,
                 60,
-                90
+                90,
+                50
             ]
         }
     }
