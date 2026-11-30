@@ -126,7 +126,7 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "road_closure",
+        "turn_state": "roll",
         "r1": 8,
         "r2": 10,
         "current_card": {
@@ -138,7 +138,7 @@
         "base_high": 100,
         "mod_low": 80,
         "mod_high": 100,
-        "road_result_msg": "\u2728 You rolled an **Even (6)**! You successfully bypass the road construction and stay in **Dyersville**.",
+        "road_result_msg": null,
         "map_penalty_pts": 0,
         "player": {
             "name": "mturnley",
