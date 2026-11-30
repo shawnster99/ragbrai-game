@@ -533,7 +533,7 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "move",
+        "turn_state": "roll",
         "r1": 4,
         "r2": 5,
         "current_card": {
@@ -549,12 +549,13 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
-            "town": "Des Moines",
+            "town": "Newton",
             "history": [
                 "Glenwood",
                 "Atlantic",
                 "Winterset",
-                "Des Moines"
+                "Des Moines",
+                "Newton"
             ],
             "abilities": {
                 "Beekman's Energy Boost": true,
@@ -566,11 +567,12 @@
             "bonus_range_next_turn": 0,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 181,
+            "base_mileage_tally": 223,
             "day_mileage_history": [
                 65,
                 71,
-                45
+                45,
+                42
             ]
         }
     }
