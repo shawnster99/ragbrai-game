@@ -15,50 +15,27 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-11-30 13:38",
+        "saved_at": "2026-11-30 13:39",
         "day_of_year": 334,
         "ragbraile_pair": [
             "Winterset",
             "Dubuque"
         ],
-        "phase": "select_start_single",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Ottumwa",
+            "town": "Glenwood",
             "history": [
-                "Glenwood",
-                "Atlantic",
-                "Winterset",
-                "Des Moines",
-                "Newton",
-                "Pella",
-                "Albia",
-                "Ottumwa"
+                "Glenwood"
             ],
-            "length_rank_history": [
-                4,
-                3,
-                2,
-                1,
-                1,
-                1,
-                1
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 16,
             "start_choice": "Glenwood",
-            "reset_reason": "\ud83d\udea8 **Out of Time!** Day 7 ended in Ottumwa instead of a finish town. Select a new starting town to restart!",
-            "base_mileage_tally": 333,
-            "day_mileage_history": [
-                69,
-                73,
-                44,
-                43,
-                37,
-                39,
-                28
-            ]
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
