@@ -1,17 +1,24 @@
 {
     "display_name": "shawn",
     "completed_towns": [
-        "Atlantic",
-        "Dubuque",
-        "Winterset",
-        "Glenwood",
-        "Independence",
-        "Red Oak",
+        "Pella",
         "Marshalltown",
+        "Atlantic",
+        "Washington",
+        "Winterset",
+        "Mt Ayr",
+        "Glenwood",
+        "Mt Pleasant",
+        "Keokuk",
+        "Independence",
+        "Clarinda",
+        "Red Oak",
+        "Dubuque",
+        "Indianola",
         "Des Moines"
     ],
-    "games_finished": 1,
-    "standard_wins": 0,
+    "games_finished": 2,
+    "standard_wins": 1,
     "ragbraile_days_solved": [
         334
     ],
@@ -53,7 +60,7 @@
     "best_ragbraile_score": 77,
     "ragbraile_score_sum": 77,
     "ragbraile_completions_count": 1,
-    "total_miles_ridden": 421,
+    "total_miles_ridden": 837,
     "current_streak": 1,
     "last_solved_date": "2026-11-30",
     "recent_routes": [
@@ -83,6 +90,24 @@
                 3
             ],
             "extra": " \u2014 Targets: Winterset, Dubuque | Score: 77/100"
+        },
+        {
+            "date": "2026-11-30",
+            "mode": "Standard Game (Mandatory Town: Pella)",
+            "start": "Glenwood",
+            "end": "Keokuk",
+            "miles": 416,
+            "history": [
+                "Glenwood",
+                "Clarinda",
+                "Mt Ayr",
+                "Indianola",
+                "Pella",
+                "Washington",
+                "Mt Pleasant",
+                "Keokuk"
+            ],
+            "extra": " \u2014 Score: 0/100"
         }
     ],
     "active_ragbraile": null
