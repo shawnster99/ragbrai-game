@@ -26,32 +26,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Iowa City",
+            "town": "Monticello",
             "history": [
                 "Glenwood",
                 "Atlantic",
                 "Winterset",
                 "Des Moines",
                 "Newton",
-                "Iowa City"
+                "Iowa City",
+                "Monticello"
             ],
             "length_rank_history": [
                 4,
                 3,
                 2,
                 1,
-                4
+                4,
+                2
             ],
-            "total_turns_taken": 21,
+            "total_turns_taken": 22,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 315,
+            "base_mileage_tally": 371,
             "day_mileage_history": [
                 68,
                 70,
                 43,
                 39,
-                95
+                95,
+                56
             ]
         }
     }
