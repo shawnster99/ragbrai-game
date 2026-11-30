@@ -21,12 +21,12 @@
             "Winterset",
             "Dubuque"
         ],
-        "phase": "playing",
+        "phase": "select_start_single",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Anamosa",
+            "town": "Dubuque",
             "history": [
                 "Glenwood",
                 "Atlantic",
@@ -34,7 +34,8 @@
                 "Des Moines",
                 "Marshalltown",
                 "Cedar Rapids",
-                "Anamosa"
+                "Anamosa",
+                "Dubuque"
             ],
             "length_rank_history": [
                 4,
@@ -42,19 +43,21 @@
                 2,
                 2,
                 3,
-                1
+                1,
+                3
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Glenwood",
-            "reset_reason": null,
-            "base_mileage_tally": 362,
+            "reset_reason": "\ud83d\udea8 **RAGBRAILE Route Invalid!** Did not meet the option length distribution requirement (need 2, 2, 2, and 1 across the 4 ranks; your route had Shortest: 1, 2nd Shortest: 2, 2nd Longest: 3, Longest: 1). Select a new starting town to restart!",
+            "base_mileage_tally": 419,
             "day_mileage_history": [
                 66,
                 75,
                 46,
                 60,
                 83,
-                32
+                32,
+                57
             ]
         }
     }
