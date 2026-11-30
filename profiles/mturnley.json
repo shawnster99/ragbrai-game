@@ -126,7 +126,7 @@
         ],
         "dice_mode": "Virtual Dice",
         "phase": "playing",
-        "turn_state": "move",
+        "turn_state": "roll",
         "r1": 6,
         "r2": 10,
         "current_card": {
@@ -142,12 +142,13 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "mturnley",
-            "town": "Des Moines",
+            "town": "Marshalltown",
             "history": [
                 "Council Bluffs",
                 "Greenfield",
                 "Winterset",
-                "Des Moines"
+                "Des Moines",
+                "Marshalltown"
             ],
             "abilities": {
                 "Beekman's Energy Boost": true,
@@ -159,11 +160,12 @@
             "bonus_range_next_turn": 0,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 171,
+            "base_mileage_tally": 231,
             "day_mileage_history": [
                 95,
                 32,
-                44
+                44,
+                60
             ]
         }
     }
