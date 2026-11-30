@@ -26,20 +26,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "Billy Tagert",
-            "town": "Atlantic",
+            "town": "Winterset",
             "history": [
                 "Missouri Valley",
-                "Atlantic"
+                "Atlantic",
+                "Winterset"
             ],
             "length_rank_history": [
+                3,
                 3
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 61,
+            "base_mileage_tally": 131,
             "day_mileage_history": [
-                61
+                61,
+                70
             ]
         }
     }
