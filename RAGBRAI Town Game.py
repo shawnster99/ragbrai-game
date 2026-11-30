@@ -269,12 +269,14 @@ TOWN_COORDS = {
     "Keosauqua": (40.7328, -91.9619), "Anamosa": (42.1114, -91.2783),
     "Maquoketa": (42.0758, -90.6669), "Elkader": (42.8572, -91.3961),
     "Coralville": (41.6772, -91.5878), "Fort Madison": (40.6278, -91.3133),
-    "Burlington": (40.8083, -91.1128), "Keokuk": (40.3986, -91.3831),
+    "Burlington": {"count": 7, "last": "2024"}, "Keokuk": (40.3986, -91.3831),
     "Muscatine": (41.4257, -91.0477), "Clinton": (41.8464, -90.1911),
     "Bellevue": (42.2625, -90.4319), "Guttenberg": (42.7872, -91.1017),
     "Dubuque": (42.5006, -90.6646), "Lansing": (43.3642, -91.2178),
     "Davenport": (41.5236, -90.5776)
 }
+# Ensure Burlington coords remain tuple
+TOWN_COORDS["Burlington"] = (40.8083, -91.1128)
 
 RAGBRAI_MAP = {
     "Sioux City": {"Storm Lake": 70, "Cherokee": 55, "Orange City": 42, "Le Mars": 26},
@@ -388,6 +390,58 @@ ABILITY_DESCRIPTIONS = {
     "Slip & Slide Boost": "Remove all mileage limits for this turn (-10 pts score penalty)."
 }
 
+OPTION_LENGTH_LABELS = {
+    1: "Shortest (1st)",
+    2: "2nd Shortest (2nd)",
+    3: "2nd Longest (3rd)",
+    4: "Longest (4th)"
+}
+
+OPTION_LENGTH_SHORT_LABELS = {
+    1: "Shortest",
+    2: "2nd Shortest",
+    3: "2nd Longest",
+    4: "Longest"
+}
+
+
+def get_sorted_town_options_with_rank(town_name):
+    """Return list of (dest_town, dist, rank_1_to_4) sorted ascending by distance."""
+    opts = RAGBRAI_MAP.get(town_name, {})
+    sorted_opts = sorted(opts.items(), key=lambda item: (item[1], item[0]))
+    return [(dest, dist, idx + 1) for idx, (dest, dist) in enumerate(sorted_opts)]
+
+
+def get_ragbraile_length_counts(length_history):
+    """Count how many times ranks 1, 2, 3, 4 have been chosen so far."""
+    counts = {1: 0, 2: 0, 3: 0, 4: 0}
+    for r in (length_history or []):
+        if r in counts:
+            counts[r] += 1
+    return counts
+
+
+def is_valid_ragbraile_length_distribution(length_history):
+    """
+    7-day route has 7 edges total.
+    Must include at least 2 of each rank (1, 2, 3, 4)? Wait:
+    2 + 2 + 2 + 2 = 8, whereas a 7-day route has 7 legs (8 towns including start).
+    Wait: let's check both interpretations:
+    User prompt: "they also need to have 2 days on their route where the option given was the shortest of the 4, 2 days where it was the second shortest, 2 days where it was the second longest, and 2 days where it was the longest (this leaves 1 day open for any length)."
+    Wait: 7 days = 7 choices! If there are 4 categories and 7 days, having 2 of three categories and 1 of the fourth is 2+2+2+1 = 7! Wait—why did the user say "this leaves 1 day open for any length"? Because 3 categories × 2 = 6 days, leaving 1 day open (or 2+2+2+1 = 7), OR if someone thinks 8 towns = 8 days, wait: in the game:
+    `days_ridden = len(current_p['history']) - 1` -> wins when `days_ridden == 7` (8 towns total: Day 0 Start + Day 1..Day 7 = 7 choices!).
+    Let's check! If there are 7 choices (`days_ridden == 7`), it is mathematically impossible for all 4 categories to have count >= 2 simultaneously (since 2*4 = 8 > 7), UNLESS either:
+    - At least three of the four categories have >= 2 (i.e. sum of min(count, 2) >= 7, meaning counts are a permutation of (2, 2, 2, 1), which has 2 of 3 categories and 1 of the 4th — 7 legs total!), OR
+    - Each category has at most 2 (max(counts) <= 2, which for 7 legs forces counts to be (2, 2, 2, 1)!).
+    Look how exact that is! For 7 legs, `sorted(counts.values()) == [1, 2, 2, 2]` (equivalently `max(counts.values()) <= 2` and `sum(counts.values()) == 7`)!
+    In `[1, 2, 2, 2]`: three lengths appear 2 times (6 days) and 1 day is open for any of the 4 lengths (making one of them 2? Wait: if 3 appear twice = 6 days, the 7th day makes the 4th one appear 1 time, so it's `[1, 2, 2, 2]`).
+    Even better: let's check `sorted(counts.values()) == [1, 2, 2, 2]` — that means no length can be picked 3+ times (`count <= 2` for every rank 1..4), so across 7 legs you MUST pick 2, 2, 2, and 1!
+    """
+    if len(length_history) != 7:
+        return False
+    counts = get_ragbraile_length_counts(length_history)
+    return sorted(counts.values()) == [1, 2, 2, 2]
+
 
 def get_town_connections(town_name):
     """Return (feeds_in_list, feeds_out_list) for 1-stop direct RAGBRAI_MAP links."""
@@ -457,26 +511,15 @@ def _snapshot_active_ragbraile():
         "saved_at": _now_central().strftime("%Y-%m-%d %H:%M"),
         "day_of_year": st.session_state.get("ragbraile_day_of_year", _now_central().timetuple().tm_yday),
         "ragbraile_pair": list(st.session_state.get("ragbraile_pair", ())),
-        "dice_mode": st.session_state.get("dice_mode", "Virtual Dice"),
         "phase": st.session_state.get("phase", "playing"),
-        "turn_state": st.session_state.get("turn_state", "roll"),
-        "r1": st.session_state.get("r1", 0),
-        "r2": st.session_state.get("r2", 0),
-        "current_card": st.session_state.get("current_card"),
-        "base_low": st.session_state.get("base_low", 0),
-        "base_high": st.session_state.get("base_high", 0),
-        "mod_low": st.session_state.get("mod_low", 0),
-        "mod_high": st.session_state.get("mod_high", 0),
-        "road_result_msg": st.session_state.get("road_result_msg"),
-        "map_penalty_pts": 15 if st.session_state.get("ragbraile_map_penalty_used") else 0,
+        "turn_state": "move",
+        "map_penalty_pts": 10 if st.session_state.get("ragbraile_map_penalty_used") else 0,
         "player": {
             "name": p0.get("name", st.session_state.current_username),
             "town": p0.get("town"),
             "history": list(p0.get("history", [])),
-            "abilities": dict(p0.get("abilities", {})),
+            "length_rank_history": list(p0.get("length_rank_history", [])),
             "total_turns_taken": p0.get("total_turns_taken", 0),
-            "ability_penalty_pts": p0.get("ability_penalty_pts", 0),
-            "bonus_range_next_turn": p0.get("bonus_range_next_turn", 0),
             "start_choice": p0.get("start_choice", START_TOWNS[0]),
             "reset_reason": p0.get("reset_reason"),
             "base_mileage_tally": p0.get("base_mileage_tally", 0),
@@ -490,22 +533,22 @@ def _snapshot_active_ragbraile():
 def _resume_ragbraile_from_snapshot(snap):
     p_snap = snap.get("player", {})
     username = st.session_state.current_username
-    st.session_state.dice_mode = snap.get("dice_mode", "Virtual Dice")
     st.session_state.challenge_town_mode = False
     st.session_state.challenge_mileage_mode = False
     st.session_state.is_ragbraile = True
     st.session_state.ragbraile_day_of_year = snap.get("day_of_year", _now_central().timetuple().tm_yday)
     st.session_state.ragbraile_pair = tuple(snap.get("ragbraile_pair", ()))
-    st.session_state.ragbraile_map_penalty_used = bool(snap.get("map_penalty_pts", 0) >= 15)
+    st.session_state.ragbraile_map_penalty_used = bool(snap.get("map_penalty_pts", 0) >= 10)
     st.session_state.current_idx = 0
     st.session_state.players = [{
         "name": p_snap.get("name", username),
         "town": p_snap.get("town"),
         "history": list(p_snap.get("history", [])),
-        "abilities": dict(p_snap.get("abilities", {"Beekman's Energy Boost": True, "Thunderstorm": True, "Slip & Slide Boost": True})),
+        "length_rank_history": list(p_snap.get("length_rank_history", [])),
+        "abilities": {"Beekman's Energy Boost": False, "Thunderstorm": False, "Slip & Slide Boost": False},
         "total_turns_taken": p_snap.get("total_turns_taken", 0),
-        "ability_penalty_pts": p_snap.get("ability_penalty_pts", 0),
-        "bonus_range_next_turn": p_snap.get("bonus_range_next_turn", 0),
+        "ability_penalty_pts": 0,
+        "bonus_range_next_turn": 0,
         "start_choice": p_snap.get("start_choice", START_TOWNS[0]),
         "reset_reason": p_snap.get("reset_reason"),
         "base_mileage_tally": p_snap.get("base_mileage_tally", 0),
@@ -513,15 +556,15 @@ def _resume_ragbraile_from_snapshot(snap):
         "target_town": None,
         "target_mileage": None
     }]
-    st.session_state.turn_state = snap.get("turn_state", "roll")
-    st.session_state.r1 = snap.get("r1", 0)
-    st.session_state.r2 = snap.get("r2", 0)
-    st.session_state.current_card = snap.get("current_card")
-    st.session_state.base_low = snap.get("base_low", 0)
-    st.session_state.base_high = snap.get("base_high", 0)
-    st.session_state.mod_low = snap.get("mod_low", 0)
-    st.session_state.mod_high = snap.get("mod_high", 0)
-    st.session_state.road_result_msg = snap.get("road_result_msg")
+    st.session_state.turn_state = "move"
+    st.session_state.r1 = 0
+    st.session_state.r2 = 0
+    st.session_state.current_card = None
+    st.session_state.base_low = 0
+    st.session_state.base_high = 0
+    st.session_state.mod_low = 0
+    st.session_state.mod_high = 9999
+    st.session_state.road_result_msg = None
     st.session_state.phase = snap.get("phase", "playing")
 
 
@@ -531,13 +574,13 @@ def _apply_ragbraile_map_penalty_if_needed():
         if st.session_state.get("is_ragbraile") and st.session_state.get("players"):
             _snapshot_active_ragbraile()
         elif st.session_state.get("user_profile", {}).get("active_ragbraile"):
-            st.session_state.user_profile["active_ragbraile"]["map_penalty_pts"] = 15
+            st.session_state.user_profile["active_ragbraile"]["map_penalty_pts"] = 10
             save_user_profile(st.session_state.current_username, st.session_state.user_profile)
 
 
 def compute_ragbraile_score(player, map_penalty_used):
-    map_pen = 15 if map_penalty_used else 0
-    raw = 107 - player.get("total_turns_taken", 0) - player.get("ability_penalty_pts", 0) - map_pen
+    map_pen = 10 if map_penalty_used else 0
+    raw = 107 - player.get("total_turns_taken", 0) - map_pen
     return max(0, min(100, raw))
 
 
@@ -564,21 +607,18 @@ def _get_ragbraile_day_result(profile, day_num):
                 parsed_score = 100
 
             extra_turns_match = re.search(r'(\d+)\s*extra\s*turn', extra_str)
-            ab_pen_match = re.search(r'(\d+)\s*ability\s*pts', extra_str)
             map_pen_match = re.search(r'(\d+)\s*map\s*pts', extra_str)
 
             extra_turns = int(extra_turns_match.group(1)) if extra_turns_match else 0
-            ab_pen = int(ab_pen_match.group(1)) if ab_pen_match else 0
             map_pen = int(map_pen_match.group(1)) if map_pen_match else 0
 
-            # If penalties weren't explicitly written in `extra`, infer remaining point deduction
             total_deducted = max(0, 100 - parsed_score)
-            accounted = extra_turns + ab_pen + map_pen
+            accounted = extra_turns + map_pen
             if total_deducted > accounted:
                 rem = total_deducted - accounted
-                if rem >= 15 and map_pen == 0:
-                    map_pen = 15
-                    rem -= 15
+                if rem >= 10 and map_pen == 0:
+                    map_pen = 10
+                    rem -= 10
                 extra_turns += rem
 
             return {
@@ -586,10 +626,10 @@ def _get_ragbraile_day_result(profile, day_num):
                 "ragbraile_pair": pair_fallback,
                 "player_name": profile.get("display_name") or st.session_state.get("current_username", "Player"),
                 "history": list(entry["history"]),
+                "length_rank_history": list(entry.get("length_rank_history", [])),
                 "miles": entry.get("miles", 0),
                 "score": parsed_score,
                 "total_turns_taken": 7 + extra_turns,
-                "ability_penalty_pts": ab_pen,
                 "map_penalty_pts": map_pen,
             }
     return None
@@ -603,21 +643,22 @@ def _open_ragbraile_day_results(day_num):
     st.session_state.is_ragbraile = True
     st.session_state.ragbraile_day_of_year = day_num
     st.session_state.ragbraile_pair = tuple(res.get("ragbraile_pair") or RAGBRAILE_PAIRS[(day_num - 1) % len(RAGBRAILE_PAIRS)])
-    st.session_state.ragbraile_map_penalty_used = bool(map_pen >= 15)
+    st.session_state.ragbraile_map_penalty_used = bool(map_pen >= 10)
     st.session_state.celebrate_win = False
     st.session_state.completed_ragbraile_result = None
     st.session_state.viewing_saved_ragbraile_result = {
         "score": res.get("score", 100),
         "miles": res.get("miles", 0),
         "total_turns_taken": res.get("total_turns_taken", 7),
-        "ability_penalty_pts": res.get("ability_penalty_pts", 0),
         "map_penalty_pts": map_pen,
+        "length_rank_history": list(res.get("length_rank_history", [])),
     }
     st.session_state.winner = {
         "name": res.get("player_name") or st.session_state.current_username,
         "history": list(res.get("history", [])),
+        "length_rank_history": list(res.get("length_rank_history", [])),
         "total_turns_taken": res.get("total_turns_taken", 7),
-        "ability_penalty_pts": res.get("ability_penalty_pts", 0),
+        "ability_penalty_pts": 0,
         "base_mileage_tally": res.get("miles", 0),
     }
     push_phase("game_over")
@@ -887,7 +928,7 @@ if st.session_state.phase == "login":
                 st.session_state.user_profile = prof
                 today_num = _now_central().timetuple().tm_yday
                 saved_rb = _get_valid_saved_ragbraile(prof, today_num)
-                st.session_state.ragbraile_map_penalty_used = bool(saved_rb and saved_rb.get("map_penalty_pts", 0) >= 15)
+                st.session_state.ragbraile_map_penalty_used = bool(saved_rb and saved_rb.get("map_penalty_pts", 0) >= 10)
                 st.session_state.login_notice = (
                     f"Welcome back, **{cleaned}**! Your saved profile has been loaded."
                     if existed else
@@ -1159,12 +1200,10 @@ elif st.session_state.phase == "setup":
             _resume_ragbraile_from_snapshot(saved_rb)
             st.rerun()
     else:
-        ragbraile_dice_choice = st.selectbox("Select Dice Mode for RAGBRAILE", ["Virtual Dice", "Real-Life Dice"], key="ragbraile_dice_select")
         if st.button(f"Play RAGBRAILE (Today's Puzzle: Day {day_of_year})", type="primary"):
             st.session_state.ragbraile_map_penalty_used = False
             st.session_state.viewing_saved_ragbraile_result = None
             st.session_state.completed_ragbraile_result = None
-            st.session_state.dice_mode = ragbraile_dice_choice
             st.session_state.is_ragbraile = True
             st.session_state.ragbraile_day_of_year = day_of_year
             st.session_state.ragbraile_pair = RAGBRAILE_PAIRS[day_of_year - 1]
@@ -1172,7 +1211,8 @@ elif st.session_state.phase == "setup":
                 "name": st.session_state.current_username,
                 "town": None,
                 "history": [],
-                "abilities": {"Beekman's Energy Boost": True, "Thunderstorm": True, "Slip & Slide Boost": True},
+                "length_rank_history": [],
+                "abilities": {"Beekman's Energy Boost": False, "Thunderstorm": False, "Slip & Slide Boost": False},
                 "total_turns_taken": 0,
                 "ability_penalty_pts": 0,
                 "bonus_range_next_turn": 0,
@@ -1211,6 +1251,7 @@ elif st.session_state.phase == "setup":
                 "name": name,
                 "town": None,
                 "history": [],
+                "length_rank_history": [],
                 "abilities": {"Beekman's Energy Boost": True, "Thunderstorm": True, "Slip & Slide Boost": True},
                 "total_turns_taken": 0,
                 "ability_penalty_pts": 0,
@@ -1233,7 +1274,10 @@ elif st.session_state.phase == "select_starts":
         st.markdown(f"#### 👤 {p['name']}")
         if st.session_state.is_ragbraile:
             t1, t2 = st.session_state.ragbraile_pair
-            st.info(f"🗓️ **RAGBRAILE Daily Challenge:** Must visit mandatory towns **{t1}** and **{t2}** within 7 days and finish at the Mississippi!")
+            st.info(
+                f"🗓️ **RAGBRAILE Daily Challenge:** Visit **{t1}** & **{t2}**, finish at a Mississippi River town in **7 days**, "
+                f"and balance your route length choices across the 4 option ranks (**2 each**, with 1 day open — i.e. 2, 2, 2, and 1)!"
+            )
         else:
             challenges_txt = []
             if st.session_state.challenge_town_mode:
@@ -1248,12 +1292,17 @@ elif st.session_state.phase == "select_starts":
         for p in st.session_state.players:
             p['town'] = p['start_choice']
             p['history'] = [p['town']]
+            p['length_rank_history'] = []
             p['base_mileage_tally'] = 0
             p['day_mileage_history'] = []
         st.session_state.phase = "playing"
-        st.session_state.turn_state = "roll"
         if st.session_state.is_ragbraile:
+            st.session_state.turn_state = "move"
+            st.session_state.mod_low = 0
+            st.session_state.mod_high = 9999
             _snapshot_active_ragbraile()
+        else:
+            st.session_state.turn_state = "roll"
         st.rerun()
 
 # ================= INDIVIDUAL PLAYER START RE-SELECTION =================
@@ -1265,7 +1314,7 @@ elif st.session_state.phase == "select_start_single":
     
     if st.session_state.is_ragbraile:
         t1, t2 = st.session_state.ragbraile_pair
-        st.info(f"🗓️ **RAGBRAILE Daily Challenge:** **{t1}** & **{t2}**")
+        st.info(f"🗓️ **RAGBRAILE Daily Challenge:** **{t1}** & **{t2}** (2, 2, 2, 1 Option Length Distribution)")
     else:
         challenges_txt = []
         if st.session_state.challenge_town_mode:
@@ -1281,15 +1330,21 @@ elif st.session_state.phase == "select_start_single":
         current_p['start_choice'] = new_start
         current_p['town'] = new_start
         current_p['history'] = [current_p['town']]
+        current_p['length_rank_history'] = []
         current_p['base_mileage_tally'] = 0
         current_p['day_mileage_history'] = []
         current_p['reset_reason'] = None
         
         st.session_state.phase = "playing"
-        st.session_state.turn_state = "roll"
-        st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
         if st.session_state.is_ragbraile:
+            st.session_state.turn_state = "move"
+            st.session_state.mod_low = 0
+            st.session_state.mod_high = 9999
+            st.session_state.current_idx = 0
             _snapshot_active_ragbraile()
+        else:
+            st.session_state.turn_state = "roll"
+            st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
         st.rerun()
 
 # ================= PLAYING PHASE =================
@@ -1297,6 +1352,12 @@ elif st.session_state.phase == "playing":
     current_p = st.session_state.players[st.session_state.current_idx]
     current_day = len(current_p['history'])
     is_solo = len(st.session_state.players) == 1
+
+    # Ensure RAGBRAILE never gets stuck in roll/card/road_closure states
+    if st.session_state.is_ragbraile and st.session_state.turn_state != "move":
+        st.session_state.turn_state = "move"
+        st.session_state.mod_low = 0
+        st.session_state.mod_high = 9999
 
     temp_bonus = current_p['bonus_range_next_turn']
 
@@ -1314,8 +1375,22 @@ elif st.session_state.phase == "playing":
             v1 = "✅" if t1 in current_p['history'] else "❌"
             v2 = "✅" if t2 in current_p['history'] else "❌"
             st.warning(f"🗓️ **RAGBRAILE Mandatory Towns:** {v1} {t1} | {v2} {t2}")
+
+            rank_counts = get_ragbraile_length_counts(current_p.get("length_rank_history", []))
+            st.markdown("#### 📏 Option Length Quota Tracker (Goal: 2, 2, 2, 1 across 7 days)")
+            q_cols = st.columns(4)
+            for idx_r, rank_num in enumerate([1, 2, 3, 4]):
+                cnt = rank_counts[rank_num]
+                status_icon = "✅" if cnt == 2 else ("⚠️" if cnt > 2 else "🔹")
+                q_cols[idx_r].metric(
+                    label=OPTION_LENGTH_SHORT_LABELS[rank_num],
+                    value=f"{cnt} / 2 {status_icon}"
+                )
+            if any(c > 2 for c in rank_counts.values()):
+                st.error("⚠️ You have selected one option length 3+ times! Use Step Back or Restart Route to rebalance.")
+
             if st.session_state.ragbraile_map_penalty_used:
-                st.caption("⚠️ Full Town Map penalty active (-15 pts) for this RAGBRAILE run.")
+                st.caption("⚠️ Full Town Map penalty active (-10 pts) for this RAGBRAILE run.")
         else:
             challenge_goals_list = []
             if st.session_state.challenge_town_mode:
@@ -1343,8 +1418,6 @@ elif st.session_state.phase == "playing":
                     st.session_state.road_result_msg = None
                     
                     st.session_state.turn_state = "card"
-                    if st.session_state.is_ragbraile:
-                        _snapshot_active_ragbraile()
                     st.rerun()
             else:
                 st.write("Enter your physical dice roll sums (2-12):")
@@ -1361,8 +1434,6 @@ elif st.session_state.phase == "playing":
                     st.session_state.road_result_msg = None
                     
                     st.session_state.turn_state = "card"
-                    if st.session_state.is_ragbraile:
-                        _snapshot_active_ragbraile()
                     st.rerun()
 
         elif st.session_state.turn_state == "card":
@@ -1407,8 +1478,6 @@ elif st.session_state.phase == "playing":
                     st.session_state.turn_state = "road_closure"
                 else:
                     st.session_state.turn_state = "move"
-                if st.session_state.is_ragbraile:
-                    _snapshot_active_ragbraile()
                 st.rerun()
 
         elif st.session_state.turn_state == "road_closure":
@@ -1422,8 +1491,6 @@ elif st.session_state.phase == "playing":
                     st.session_state.road_result_msg = None
                     st.session_state.turn_state = "roll"
                     st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
-                    if st.session_state.is_ragbraile:
-                        _snapshot_active_ragbraile()
                     st.rerun()
             else:
                 if st.session_state.dice_mode.startswith("Virtual"):
@@ -1440,8 +1507,6 @@ elif st.session_state.phase == "playing":
                                     sub_miles = current_p['day_mileage_history'].pop()
                                     current_p['base_mileage_tally'] = max(0, current_p['base_mileage_tally'] - sub_miles)
                         st.session_state.road_result_msg = msg
-                        if st.session_state.is_ragbraile:
-                            _snapshot_active_ragbraile()
                         st.rerun()
                 else:
                     rc_input = st.number_input("Enter single die roll (1-6):", 1, 6, 1)
@@ -1457,98 +1522,237 @@ elif st.session_state.phase == "playing":
                                     sub_miles = current_p['day_mileage_history'].pop()
                                     current_p['base_mileage_tally'] = max(0, current_p['base_mileage_tally'] - sub_miles)
                         st.session_state.road_result_msg = msg
-                        if st.session_state.is_ragbraile:
-                            _snapshot_active_ragbraile()
                         st.rerun()
 
         elif st.session_state.turn_state == "move":
-            card = st.session_state.current_card
-            st.write(f"🎲 Dice Rolls: **{st.session_state.r1}** and **{st.session_state.r2}**")
-            st.success(f"📊 **Base Daily Range:** {st.session_state.base_low} to {st.session_state.base_high} miles")
-            st.info(f"🃏 Power Card: {card['name']} — {card['reason']} (*{card['effect_text']}*)")
-            st.write(f"⚡ **Effective Range:** {st.session_state.mod_low} to {st.session_state.mod_high} miles")
+            if not st.session_state.is_ragbraile:
+                card = st.session_state.current_card
+                st.write(f"🎲 Dice Rolls: **{st.session_state.r1}** and **{st.session_state.r2}**")
+                st.success(f"📊 **Base Daily Range:** {st.session_state.base_low} to {st.session_state.base_high} miles")
+                st.info(f"🃏 Power Card: {card['name']} — {card['reason']} (*{card['effect_text']}*)")
+                st.write(f"⚡ **Effective Range:** {st.session_state.mod_low} to {st.session_state.mod_high} miles")
 
-            with st.expander("⚡ Use Special Abilities (One-Time Use)"):
-                for ab_name, available in current_p['abilities'].items():
-                    if is_solo and ab_name == "Thunderstorm":
-                        continue
+                with st.expander("⚡ Use Special Abilities (One-Time Use)"):
+                    for ab_name, available in current_p['abilities'].items():
+                        if is_solo and ab_name == "Thunderstorm":
+                            continue
 
-                    desc = ABILITY_DESCRIPTIONS[ab_name]
-                    if available:
-                        st.caption(f"**{ab_name}**: {desc}")
-                        if st.button(f"Activate {ab_name}", help=f"Effect: {desc}", key=f"ab_btn_{ab_name}"):
-                            current_p['abilities'][ab_name] = False
-                            
-                            if ab_name == "Slip & Slide Boost":
-                                current_p['ability_penalty_pts'] += 10
-                            elif ab_name == "Beekman's Energy Boost":
-                                current_p['ability_penalty_pts'] += 5
-                            
-                            if not is_solo:
-                                for op in st.session_state.players:
-                                    if op['name'] != current_p['name']:
-                                        op['bonus_range_next_turn'] = 5
+                        desc = ABILITY_DESCRIPTIONS[ab_name]
+                        if available:
+                            st.caption(f"**{ab_name}**: {desc}")
+                            if st.button(f"Activate {ab_name}", help=f"Effect: {desc}", key=f"ab_btn_{ab_name}"):
+                                current_p['abilities'][ab_name] = False
+                                
+                                if ab_name == "Slip & Slide Boost":
+                                    current_p['ability_penalty_pts'] += 10
+                                elif ab_name == "Beekman's Energy Boost":
+                                    current_p['ability_penalty_pts'] += 5
+                                
+                                if not is_solo:
+                                    for op in st.session_state.players:
+                                        if op['name'] != current_p['name']:
+                                            op['bonus_range_next_turn'] = 5
 
-                            if ab_name == "Beekman's Energy Boost":
-                                st.session_state.mod_low = max(0, st.session_state.mod_low - 20)
-                                st.session_state.mod_high += 20
-                                st.success("Energy Boost applied! (-5 pts score penalty)")
-                            elif ab_name == "Slip & Slide Boost":
-                                st.session_state.mod_low = 0
-                                st.session_state.mod_high = 9999
-                                st.success("All mileage limits removed! (-10 pts score penalty)")
-                            elif ab_name == "Thunderstorm":
-                                opponents = [op for op in st.session_state.players if op['name'] != current_p['name']]
-                                if opponents:
-                                    target = opponents[0]
-                                    if len(target['history']) > 1:
-                                        target['history'].pop()
-                                        target['town'] = target['history'][-1]
-                                        if target['day_mileage_history']:
-                                            sub_miles = target['day_mileage_history'].pop()
-                                            target['base_mileage_tally'] = max(0, target['base_mileage_tally'] - sub_miles)
-                                        st.warning(f"⚡ {target['name']} got struck by a Thunderstorm and moved back to {target['town']}!")
-                            if st.session_state.is_ragbraile:
-                                _snapshot_active_ragbraile()
-                            st.rerun()
-                    else:
-                        st.caption(f"~~{ab_name}: Used~~")
+                                if ab_name == "Beekman's Energy Boost":
+                                    st.session_state.mod_low = max(0, st.session_state.mod_low - 20)
+                                    st.session_state.mod_high += 20
+                                    st.success("Energy Boost applied! (-5 pts score penalty)")
+                                elif ab_name == "Slip & Slide Boost":
+                                    st.session_state.mod_low = 0
+                                    st.session_state.mod_high = 9999
+                                    st.success("All mileage limits removed! (-10 pts score penalty)")
+                                elif ab_name == "Thunderstorm":
+                                    opponents = [op for op in st.session_state.players if op['name'] != current_p['name']]
+                                    if opponents:
+                                        target = opponents[0]
+                                        if len(target['history']) > 1:
+                                            target['history'].pop()
+                                            target['town'] = target['history'][-1]
+                                            if target['day_mileage_history']:
+                                                sub_miles = target['day_mileage_history'].pop()
+                                                target['base_mileage_tally'] = max(0, target['base_mileage_tally'] - sub_miles)
+                                            st.warning(f"⚡ {target['name']} got struck by a Thunderstorm and moved back to {target['town']}!")
+                                st.rerun()
+                        else:
+                            st.caption(f"~~{ab_name}: Used~~")
 
-            options = RAGBRAI_MAP.get(current_p['town'], {})
-            any_valid = False
-            
             st.markdown("#### Available Route Options:")
-            for t_name, t_dist in options.items():
-                in_range = st.session_state.mod_low <= t_dist <= st.session_state.mod_high
-                if in_range:
-                    any_valid = True
-                    if st.button(f"Ride to {t_name} ({t_dist} mi)", key=f"route_{t_name}"):
+
+            if st.session_state.is_ragbraile:
+                ranked_options = get_sorted_town_options_with_rank(current_p['town'])
+                any_valid = len(ranked_options) > 0
+
+                for t_name, t_dist, rank_num in ranked_options:
+                    rank_label = OPTION_LENGTH_LABELS[rank_num]
+                    btn_label = f"Ride to {t_name} ({t_dist} mi) — [{rank_label}]"
+                    if st.button(btn_label, key=f"route_{t_name}"):
+                        current_p['total_turns_taken'] += 1
+                        current_p.setdefault('length_rank_history', []).append(rank_num)
+
                         extra_weave = random.randint(5, 10)
                         total_leg_miles = t_dist + extra_weave
                         current_p['base_mileage_tally'] += total_leg_miles
                         current_p['day_mileage_history'].append(total_leg_miles)
-                        
+
                         current_p['history'].append(t_name)
                         current_p['town'] = t_name
                         days_ridden = len(current_p['history']) - 1
                         total_miles = calculate_player_mileage(current_p)
-                        
+
                         if t_name in FINISH_TOWNS and days_ridden < 7:
                             current_p['reset_reason'] = f"🚨 **Overshot!** Reached finish town {t_name} on Day {days_ridden} (before Day 7). Select a new starting town to restart!"
                             st.session_state.phase = "select_start_single"
-                            if st.session_state.is_ragbraile:
-                                _snapshot_active_ragbraile()
+                            _snapshot_active_ragbraile()
                         elif days_ridden == 7:
                             if t_name in FINISH_TOWNS:
                                 challenge_failed = False
-                                fail_msg = ""
-                                
-                                if st.session_state.is_ragbraile:
-                                    t1, t2 = st.session_state.ragbraile_pair
-                                    if t1 not in current_p['history'] or t2 not in current_p['history']:
-                                        challenge_failed = True
-                                        fail_msg += f" Did not visit both mandatory towns ({t1} and {t2})."
+                                fail_reasons = []
+
+                                t1, t2 = st.session_state.ragbraile_pair
+                                if t1 not in current_p['history'] or t2 not in current_p['history']:
+                                    challenge_failed = True
+                                    fail_reasons.append(f"Did not visit both mandatory towns ({t1} and {t2}).")
+
+                                if not is_valid_ragbraile_length_distribution(current_p.get('length_rank_history', [])):
+                                    challenge_failed = True
+                                    rc = get_ragbraile_length_counts(current_p.get('length_rank_history', []))
+                                    summary_str = ", ".join(
+                                        f"{OPTION_LENGTH_SHORT_LABELS[r]}: {rc[r]}" for r in [1, 2, 3, 4]
+                                    )
+                                    fail_reasons.append(
+                                        f"Did not meet the option length distribution requirement (need 2, 2, 2, and 1 across the 4 ranks; your route had {summary_str})."
+                                    )
+
+                                if challenge_failed:
+                                    current_p['reset_reason'] = "🚨 **RAGBRAILE Route Invalid!** " + " ".join(fail_reasons) + " Select a new starting town to restart!"
+                                    st.session_state.phase = "select_start_single"
+                                    _snapshot_active_ragbraile()
                                 else:
+                                    st.session_state.winner = current_p
+                                    st.session_state.celebrate_win = True
+                                    st.session_state.viewing_saved_ragbraile_result = None
+                                    st.session_state.completed_ragbraile_result = None
+
+                                    if current_p['name'] == st.session_state.current_username:
+                                        u_prof = st.session_state.user_profile
+                                        u_prof["games_finished"] = u_prof.get("games_finished", 0) + 1
+                                        u_prof["total_miles_ridden"] = u_prof.get("total_miles_ridden", 0) + total_miles
+
+                                        existing_towns = set(u_prof.get("completed_towns", []))
+                                        existing_towns.update(current_p['history'])
+                                        u_prof["completed_towns"] = list(existing_towns)
+
+                                        today_str = _now_central().strftime("%Y-%m-%d")
+                                        day_num = _now_central().timetuple().tm_yday
+
+                                        map_pen_saved = 10 if st.session_state.ragbraile_map_penalty_used else 0
+                                        rb_scr = compute_ragbraile_score(
+                                            current_p,
+                                            st.session_state.ragbraile_map_penalty_used
+                                        )
+                                        u_prof["ragbraile_completions_count"] = u_prof.get("ragbraile_completions_count", 0) + 1
+                                        u_prof["ragbraile_score_sum"] = u_prof.get("ragbraile_score_sum", 0) + rb_scr
+                                        if rb_scr > u_prof.get("best_ragbraile_score", 0):
+                                            u_prof["best_ragbraile_score"] = rb_scr
+
+                                        solved_list = set(u_prof.get("ragbraile_days_solved", []))
+                                        if day_num not in solved_list:
+                                            solved_list.add(day_num)
+                                            u_prof["ragbraile_days_solved"] = list(solved_list)
+
+                                            last_date_str = u_prof.get("last_solved_date")
+                                            today_date_obj = datetime.strptime(today_str, "%Y-%m-%d").date()
+                                            if not last_date_str:
+                                                u_prof["current_streak"] = 1
+                                            else:
+                                                last_date_obj = datetime.strptime(last_date_str, "%Y-%m-%d").date()
+                                                if last_date_obj == today_date_obj - timedelta(days=1):
+                                                    u_prof["current_streak"] = u_prof.get("current_streak", 0) + 1
+                                                elif last_date_obj < today_date_obj - timedelta(days=1):
+                                                    u_prof["current_streak"] = 1
+                                            u_prof["last_solved_date"] = today_str
+
+                                        saved_result_payload = {
+                                            "day_of_year": day_num,
+                                            "ragbraile_pair": [t1, t2],
+                                            "player_name": current_p["name"],
+                                            "history": list(current_p["history"]),
+                                            "length_rank_history": list(current_p.get("length_rank_history", [])),
+                                            "miles": total_miles,
+                                            "score": rb_scr,
+                                            "total_turns_taken": current_p.get("total_turns_taken", 7),
+                                            "map_penalty_pts": map_pen_saved,
+                                        }
+                                        u_prof.setdefault("ragbraile_results", {})[str(day_num)] = saved_result_payload
+                                        st.session_state.completed_ragbraile_result = saved_result_payload
+                                        u_prof.setdefault("recent_routes", []).append({
+                                            "date": today_str,
+                                            "mode": f"RAGBRAILE (Day {day_num})",
+                                            "start": current_p['history'][0],
+                                            "end": current_p['history'][-1],
+                                            "miles": total_miles,
+                                            "history": list(current_p['history']),
+                                            "length_rank_history": list(current_p.get("length_rank_history", [])),
+                                            "extra": f" — Targets: {t1}, {t2} | Score: {rb_scr}/100"
+                                        })
+                                        u_prof["active_ragbraile"] = None
+                                        st.session_state.ragbraile_map_penalty_used = False
+
+                                        st.session_state.user_profile = u_prof
+                                        save_user_profile(st.session_state.current_username, u_prof)
+
+                                    st.session_state.phase = "game_over"
+                            else:
+                                current_p['reset_reason'] = f"🚨 **Out of Time!** Day 7 ended in {t_name} instead of a finish town. Select a new starting town to restart!"
+                                st.session_state.phase = "select_start_single"
+                                _snapshot_active_ragbraile()
+                        else:
+                            st.session_state.turn_state = "move"
+                            st.session_state.current_idx = 0
+                            _snapshot_active_ragbraile()
+
+                        st.rerun()
+
+                if len(current_p['history']) > 1:
+                    st.markdown("---")
+                    if st.button("⬅️ Step Back One Town (+1 Turn)", help="Undo your previous town selection to adjust your route strategy (+1 turn penalty)."):
+                        current_p['total_turns_taken'] += 1
+                        current_p['history'].pop()
+                        current_p['town'] = current_p['history'][-1]
+                        if current_p.get('length_rank_history'):
+                            current_p['length_rank_history'].pop()
+                        if current_p['day_mileage_history']:
+                            sub_miles = current_p['day_mileage_history'].pop()
+                            current_p['base_mileage_tally'] = max(0, current_p['base_mileage_tally'] - sub_miles)
+                        _snapshot_active_ragbraile()
+                        st.rerun()
+
+            else:
+                options = RAGBRAI_MAP.get(current_p['town'], {})
+                any_valid = False
+                for t_name, t_dist in options.items():
+                    in_range = st.session_state.mod_low <= t_dist <= st.session_state.mod_high
+                    if in_range:
+                        any_valid = True
+                        if st.button(f"Ride to {t_name} ({t_dist} mi)", key=f"route_{t_name}"):
+                            extra_weave = random.randint(5, 10)
+                            total_leg_miles = t_dist + extra_weave
+                            current_p['base_mileage_tally'] += total_leg_miles
+                            current_p['day_mileage_history'].append(total_leg_miles)
+                            
+                            current_p['history'].append(t_name)
+                            current_p['town'] = t_name
+                            days_ridden = len(current_p['history']) - 1
+                            total_miles = calculate_player_mileage(current_p)
+                            
+                            if t_name in FINISH_TOWNS and days_ridden < 7:
+                                current_p['reset_reason'] = f"🚨 **Overshot!** Reached finish town {t_name} on Day {days_ridden} (before Day 7). Select a new starting town to restart!"
+                                st.session_state.phase = "select_start_single"
+                            elif days_ridden == 7:
+                                if t_name in FINISH_TOWNS:
+                                    challenge_failed = False
+                                    fail_msg = ""
+                                    
                                     if st.session_state.challenge_town_mode:
                                         if current_p['target_town'] not in current_p['history']:
                                             challenge_failed = True
@@ -1560,83 +1764,25 @@ elif st.session_state.phase == "playing":
                                             challenge_failed = True
                                             fail_msg += f" Final mileage ({total_miles} mi) was not within 35 miles of target ({current_p['target_mileage']} mi)."
 
-                                if challenge_failed:
-                                    current_p['reset_reason'] = f"🚨 **Challenge Mode Failed!**{fail_msg} Select a new starting town to restart!"
-                                    st.session_state.phase = "select_start_single"
-                                    if st.session_state.is_ragbraile:
-                                        _snapshot_active_ragbraile()
-                                else:
-                                    st.session_state.winner = current_p
-                                    st.session_state.celebrate_win = True
-                                    st.session_state.viewing_saved_ragbraile_result = None
-                                    st.session_state.completed_ragbraile_result = None
-                                    
-                                    if current_p['name'] == st.session_state.current_username:
-                                        u_prof = st.session_state.user_profile
-                                        u_prof["games_finished"] = u_prof.get("games_finished", 0) + 1
-                                        u_prof["total_miles_ridden"] = u_prof.get("total_miles_ridden", 0) + total_miles
+                                    if challenge_failed:
+                                        current_p['reset_reason'] = f"🚨 **Challenge Mode Failed!**{fail_msg} Select a new starting town to restart!"
+                                        st.session_state.phase = "select_start_single"
+                                    else:
+                                        st.session_state.winner = current_p
+                                        st.session_state.celebrate_win = True
+                                        st.session_state.viewing_saved_ragbraile_result = None
+                                        st.session_state.completed_ragbraile_result = None
                                         
-                                        existing_towns = set(u_prof.get("completed_towns", []))
-                                        existing_towns.update(current_p['history'])
-                                        u_prof["completed_towns"] = list(existing_towns)
-                                        
-                                        today_str = _now_central().strftime("%Y-%m-%d")
-                                        day_num = _now_central().timetuple().tm_yday
-                                        
-                                        if st.session_state.is_ragbraile:
-                                            map_pen_saved = 15 if st.session_state.ragbraile_map_penalty_used else 0
-                                            rb_scr = compute_ragbraile_score(
-                                                current_p,
-                                                st.session_state.ragbraile_map_penalty_used
-                                            )
-                                            u_prof["ragbraile_completions_count"] = u_prof.get("ragbraile_completions_count", 0) + 1
-                                            u_prof["ragbraile_score_sum"] = u_prof.get("ragbraile_score_sum", 0) + rb_scr
-                                            if rb_scr > u_prof.get("best_ragbraile_score", 0):
-                                                u_prof["best_ragbraile_score"] = rb_scr
-
-                                            solved_list = set(u_prof.get("ragbraile_days_solved", []))
-                                            if day_num not in solved_list:
-                                                solved_list.add(day_num)
-                                                u_prof["ragbraile_days_solved"] = list(solved_list)
-                                                
-                                                last_date_str = u_prof.get("last_solved_date")
-                                                today_date_obj = datetime.strptime(today_str, "%Y-%m-%d").date()
-                                                if not last_date_str:
-                                                    u_prof["current_streak"] = 1
-                                                else:
-                                                    last_date_obj = datetime.strptime(last_date_str, "%Y-%m-%d").date()
-                                                    if last_date_obj == today_date_obj - timedelta(days=1):
-                                                        u_prof["current_streak"] = u_prof.get("current_streak", 0) + 1
-                                                    elif last_date_obj < today_date_obj - timedelta(days=1):
-                                                        u_prof["current_streak"] = 1
-                                                u_prof["last_solved_date"] = today_str
-
-                                            t1, t2 = st.session_state.ragbraile_pair
-                                            saved_result_payload = {
-                                                "day_of_year": day_num,
-                                                "ragbraile_pair": [t1, t2],
-                                                "player_name": current_p["name"],
-                                                "history": list(current_p["history"]),
-                                                "miles": total_miles,
-                                                "score": rb_scr,
-                                                "total_turns_taken": current_p.get("total_turns_taken", 7),
-                                                "ability_penalty_pts": current_p.get("ability_penalty_pts", 0),
-                                                "map_penalty_pts": map_pen_saved,
-                                            }
-                                            u_prof.setdefault("ragbraile_results", {})[str(day_num)] = saved_result_payload
-                                            st.session_state.completed_ragbraile_result = saved_result_payload
-                                            u_prof.setdefault("recent_routes", []).append({
-                                                "date": today_str,
-                                                "mode": f"RAGBRAILE (Day {day_num})",
-                                                "start": current_p['history'][0],
-                                                "end": current_p['history'][-1],
-                                                "miles": total_miles,
-                                                "history": list(current_p['history']),
-                                                "extra": f" — Targets: {t1}, {t2} | Score: {rb_scr}/100"
-                                            })
-                                            u_prof["active_ragbraile"] = None
-                                            st.session_state.ragbraile_map_penalty_used = False
-                                        else:
+                                        if current_p['name'] == st.session_state.current_username:
+                                            u_prof = st.session_state.user_profile
+                                            u_prof["games_finished"] = u_prof.get("games_finished", 0) + 1
+                                            u_prof["total_miles_ridden"] = u_prof.get("total_miles_ridden", 0) + total_miles
+                                            
+                                            existing_towns = set(u_prof.get("completed_towns", []))
+                                            existing_towns.update(current_p['history'])
+                                            u_prof["completed_towns"] = list(existing_towns)
+                                            
+                                            today_str = _now_central().strftime("%Y-%m-%d")
                                             u_prof["standard_wins"] = u_prof.get("standard_wins", 0) + 1
                                             
                                             mode_label = "Standard Game"
@@ -1671,53 +1817,45 @@ elif st.session_state.phase == "playing":
                                                 "history": list(current_p['history']),
                                                 "extra": f" — Score: {scr}/100"
                                             })
-                                            
-                                        st.session_state.user_profile = u_prof
-                                        save_user_profile(st.session_state.current_username, u_prof)
+                                                
+                                            st.session_state.user_profile = u_prof
+                                            save_user_profile(st.session_state.current_username, u_prof)
 
-                                    st.session_state.phase = "game_over"
+                                        st.session_state.phase = "game_over"
+                                else:
+                                    current_p['reset_reason'] = f"🚨 **Out of Time!** Day 7 ended in {t_name} instead of a finish town. Select a new starting town to restart!"
+                                    st.session_state.phase = "select_start_single"
                             else:
-                                current_p['reset_reason'] = f"🚨 **Out of Time!** Day 7 ended in {t_name} instead of a finish town. Select a new starting town to restart!"
-                                st.session_state.phase = "select_start_single"
-                                if st.session_state.is_ragbraile:
-                                    _snapshot_active_ragbraile()
-                        else:
-                            st.session_state.turn_state = "roll"
-                            st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
-                            if st.session_state.is_ragbraile:
-                                _snapshot_active_ragbraile()
-                        
-                        st.rerun()
-                else:
-                    st.text(f"{t_name} — {t_dist} mi [Out of Range]")
-
-            if any_valid:
-                st.markdown("---")
-                if st.button(f"🏨 Stay in {current_p['town']} (Pass Turn)", help="Pass your turn without moving. Keeps same day, but adds 1 turn."):
-                    current_p['total_turns_taken'] += 1
-                    st.session_state.turn_state = "roll"
-                    st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
-                    if st.session_state.is_ragbraile:
-                        _snapshot_active_ragbraile()
-                    st.rerun()
-            else:
-                st.warning("No routes are currently within your range!")
-                if st.button("Step Back / Accept Being Stuck"):
-                    if len(current_p['history']) <= 2:
-                        current_p['reset_reason'] = f"🚨 **Stuck Early!** You had no valid moves. Select a town to restart!"
-                        st.session_state.phase = "select_start_single"
+                                st.session_state.turn_state = "roll"
+                                st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
+                            
+                            st.rerun()
                     else:
-                        if len(current_p['history']) > 1:
-                            current_p['history'].pop()
-                            current_p['town'] = current_p['history'][-1]
-                            if current_p['day_mileage_history']:
-                                sub_miles = current_p['day_mileage_history'].pop()
-                                current_p['base_mileage_tally'] = max(0, current_p['base_mileage_tally'] - sub_miles)
+                        st.text(f"{t_name} — {t_dist} mi [Out of Range]")
+
+                if any_valid:
+                    st.markdown("---")
+                    if st.button(f"🏨 Stay in {current_p['town']} (Pass Turn)", help="Pass your turn without moving. Keeps same day, but adds 1 turn."):
+                        current_p['total_turns_taken'] += 1
                         st.session_state.turn_state = "roll"
                         st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
-                    if st.session_state.is_ragbraile:
-                        _snapshot_active_ragbraile()
-                    st.rerun()
+                        st.rerun()
+                else:
+                    st.warning("No routes are currently within your range!")
+                    if st.button("Step Back / Accept Being Stuck"):
+                        if len(current_p['history']) <= 2:
+                            current_p['reset_reason'] = f"🚨 **Stuck Early!** You had no valid moves. Select a town to restart!"
+                            st.session_state.phase = "select_start_single"
+                        else:
+                            if len(current_p['history']) > 1:
+                                current_p['history'].pop()
+                                current_p['town'] = current_p['history'][-1]
+                                if current_p['day_mileage_history']:
+                                    sub_miles = current_p['day_mileage_history'].pop()
+                                    current_p['base_mileage_tally'] = max(0, current_p['base_mileage_tally'] - sub_miles)
+                            st.session_state.turn_state = "roll"
+                            st.session_state.current_idx = (st.session_state.current_idx + 1) % len(st.session_state.players)
+                        st.rerun()
 
     with col_map:
         st.subheader("🗺️ Live Iowa Map")
@@ -1752,19 +1890,19 @@ elif st.session_state.phase == "game_over":
             else:
                 st.header(f"🎉 SUCCESS! You completed today's RAGBRAILE visiting {t1} & {t2}! 🎉")
             map_pen_pts = saved_rb_view.get("map_penalty_pts", 0)
-            ab_pen_pts = saved_rb_view.get("ability_penalty_pts", winner.get("ability_penalty_pts", 0))
             turns_taken = saved_rb_view.get("total_turns_taken", winner.get("total_turns_taken", 7))
-            final_score = saved_rb_view.get("score", compute_ragbraile_score(winner, map_pen_pts >= 15))
+            final_score = saved_rb_view.get("score", compute_ragbraile_score(winner, map_pen_pts >= 10))
             total_winning_miles = saved_rb_view.get("miles", calculate_player_mileage(winner))
-            extra_turns_disp = turns_taken - 7
+            extra_turns_disp = max(0, turns_taken - 7)
+            rank_hist = saved_rb_view.get("length_rank_history", winner.get("length_rank_history", []))
         else:
             st.header(f"🎉 SUCCESS! You completed today's RAGBRAILE visiting {t1} & {t2}! 🎉")
-            map_pen_pts = 15 if st.session_state.ragbraile_map_penalty_used else 0
-            ab_pen_pts = winner.get("ability_penalty_pts", 0)
+            map_pen_pts = 10 if st.session_state.ragbraile_map_penalty_used else 0
             turns_taken = winner.get("total_turns_taken", 7)
             final_score = compute_ragbraile_score(winner, st.session_state.ragbraile_map_penalty_used)
             total_winning_miles = calculate_player_mileage(winner)
-            extra_turns_disp = turns_taken - 7
+            extra_turns_disp = max(0, turns_taken - 7)
+            rank_hist = winner.get("length_rank_history", [])
         pts_per_turn = 1
     else:
         st.header(f"🎉 CHAMPION: {winner['name']} wins RAGBRAI: The Game! 🎉")
@@ -1784,6 +1922,7 @@ elif st.session_state.phase == "game_over":
         final_score = max(0, raw_score)
         map_pen_pts = 0
         total_winning_miles = calculate_player_mileage(winner)
+        rank_hist = []
     
     col_stats, col_map = st.columns([1, 1])
     
@@ -1792,7 +1931,7 @@ elif st.session_state.phase == "game_over":
             st.metric(
                 "Final RAGBRAILE Score",
                 f"{final_score} / 100",
-                f"100 base - ({extra_turns_disp} extra turns × 1 pt each) - {ab_pen_pts} ability pts - {map_pen_pts} map pts"
+                f"100 base - ({extra_turns_disp} extra turns × 1 pt each) - {map_pen_pts} map pts"
             )
         else:
             st.metric(
@@ -1805,7 +1944,11 @@ elif st.session_state.phase == "game_over":
         st.subheader("📜 Winning Route Recap (8 Days Total):")
         for idx, t in enumerate(winner['history']):
             prefix = f"Day {idx} (Finish):" if idx == 7 else f"Day {idx}:"
-            st.write(f"- {prefix} **{t}**")
+            if st.session_state.is_ragbraile and idx > 0 and (idx - 1) < len(rank_hist):
+                r_lbl = OPTION_LENGTH_SHORT_LABELS.get(rank_hist[idx - 1], "")
+                st.write(f"- {prefix} **{t}** *({r_lbl} option)*")
+            else:
+                st.write(f"- {prefix} **{t}**")
 
         route_text = " ➜ ".join(winner["history"])
 
