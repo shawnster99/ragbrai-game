@@ -14,58 +14,5 @@
     "current_streak": 0,
     "last_solved_date": null,
     "recent_routes": [],
-    "active_ragbraile": {
-        "saved_at": "2026-11-28 08:47",
-        "day_of_year": 332,
-        "ragbraile_pair": [
-            "Humboldt",
-            "Oelwein"
-        ],
-        "dice_mode": "Virtual Dice",
-        "phase": "playing",
-        "turn_state": "roll",
-        "r1": 10,
-        "r2": 9,
-        "current_card": {
-            "name": "Headwind",
-            "reason": "Fighting a fierce crosswind across open plains!",
-            "effect_text": "Subtract 10 miles to the mileage range in both directions."
-        },
-        "base_low": 90,
-        "base_high": 100,
-        "mod_low": 100,
-        "mod_high": 100,
-        "road_result_msg": null,
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "miketurnley",
-            "town": "Webster City",
-            "history": [
-                "Sioux City",
-                "Orange City",
-                "Cherokee",
-                "Emmetsburg",
-                "Humboldt",
-                "Webster City"
-            ],
-            "abilities": {
-                "Beekman's Energy Boost": false,
-                "Thunderstorm": true,
-                "Slip & Slide Boost": false
-            },
-            "total_turns_taken": 16,
-            "ability_penalty_pts": 15,
-            "bonus_range_next_turn": 0,
-            "start_choice": "Sioux City",
-            "reset_reason": null,
-            "base_mileage_tally": 287,
-            "day_mileage_history": [
-                51,
-                50,
-                79,
-                58,
-                49
-            ]
-        }
-    }
+    "active_ragbraile": null
 }
