@@ -1,26 +1,33 @@
 {
     "display_name": "shawn",
     "completed_towns": [
-        "Pella",
-        "Marshalltown",
+        "Albia",
+        "Council Bluffs",
+        "Creston",
         "Atlantic",
-        "Washington",
-        "Winterset",
-        "Mt Ayr",
-        "Glenwood",
         "Mt Pleasant",
+        "Washington",
+        "Glenwood",
+        "Des Moines",
+        "Dubuque",
         "Keokuk",
+        "Mt Ayr",
+        "Leon",
+        "Harlan",
+        "Red Oak",
+        "Marshalltown",
         "Independence",
         "Clarinda",
-        "Red Oak",
-        "Dubuque",
+        "Pella",
         "Indianola",
-        "Des Moines"
+        "Winterset",
+        "Davenport"
     ],
-    "games_finished": 2,
+    "games_finished": 3,
     "standard_wins": 1,
     "ragbraile_days_solved": [
-        334
+        334,
+        335
     ],
     "ragbraile_results": {
         "334": {
@@ -53,16 +60,47 @@
             "score": 77,
             "total_turns_taken": 30,
             "map_penalty_pts": 0
+        },
+        "335": {
+            "day_of_year": 335,
+            "ragbraile_pair": [
+                "Harlan",
+                "Leon"
+            ],
+            "player_name": "shawn",
+            "history": [
+                "Council Bluffs",
+                "Harlan",
+                "Atlantic",
+                "Creston",
+                "Leon",
+                "Albia",
+                "Washington",
+                "Davenport"
+            ],
+            "length_rank_history": [
+                1,
+                1,
+                2,
+                2,
+                3,
+                4,
+                4
+            ],
+            "miles": 455,
+            "score": 94,
+            "total_turns_taken": 13,
+            "map_penalty_pts": 0
         }
     },
     "best_score": 0,
     "total_score_sum": 0,
-    "best_ragbraile_score": 77,
-    "ragbraile_score_sum": 77,
-    "ragbraile_completions_count": 1,
-    "total_miles_ridden": 837,
-    "current_streak": 1,
-    "last_solved_date": "2026-11-30",
+    "best_ragbraile_score": 94,
+    "ragbraile_score_sum": 171,
+    "ragbraile_completions_count": 2,
+    "total_miles_ridden": 1292,
+    "current_streak": 2,
+    "last_solved_date": "2026-12-01",
     "recent_routes": [
         {
             "date": "2026-11-30",
@@ -108,21 +146,13 @@
                 "Keokuk"
             ],
             "extra": " \u2014 Score: 0/100"
-        }
-    ],
-    "active_ragbraile": {
-        "saved_at": "2026-12-01 10:02",
-        "day_of_year": 335,
-        "ragbraile_pair": [
-            "Harlan",
-            "Leon"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "shawn",
-            "town": "Washington",
+        },
+        {
+            "date": "2026-12-01",
+            "mode": "RAGBRAILE (Day 335)",
+            "start": "Council Bluffs",
+            "end": "Davenport",
+            "miles": 455,
             "history": [
                 "Council Bluffs",
                 "Harlan",
@@ -130,7 +160,8 @@
                 "Creston",
                 "Leon",
                 "Albia",
-                "Washington"
+                "Washington",
+                "Davenport"
             ],
             "length_rank_history": [
                 1,
@@ -138,20 +169,11 @@
                 2,
                 2,
                 3,
+                4,
                 4
             ],
-            "total_turns_taken": 12,
-            "start_choice": "Council Bluffs",
-            "reset_reason": null,
-            "base_mileage_tally": 376,
-            "day_mileage_history": [
-                54,
-                42,
-                63,
-                61,
-                73,
-                83
-            ]
+            "extra": " \u2014 Targets: Harlan, Leon | Score: 94/100"
         }
-    }
+    ],
+    "active_ragbraile": null
 }
