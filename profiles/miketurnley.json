@@ -26,23 +26,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "miketurnley",
-            "town": "Atlantic",
+            "town": "Creston",
             "history": [
                 "Council Bluffs",
                 "Harlan",
-                "Atlantic"
+                "Atlantic",
+                "Creston"
             ],
             "length_rank_history": [
                 1,
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 94,
+            "base_mileage_tally": 160,
             "day_mileage_history": [
                 56,
-                38
+                38,
+                66
             ]
         }
     }
