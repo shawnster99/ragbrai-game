@@ -122,26 +122,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Creston",
+            "town": "Atlantic",
             "history": [
                 "Onawa",
                 "Harlan",
-                "Atlantic",
-                "Creston"
+                "Atlantic"
             ],
             "length_rank_history": [
                 2,
-                1,
-                2
+                1
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 163,
+            "base_mileage_tally": 100,
             "day_mileage_history": [
                 62,
-                38,
-                63
+                38
             ]
         }
     }
