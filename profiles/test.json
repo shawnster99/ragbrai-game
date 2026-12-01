@@ -582,20 +582,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
-            "town": "Harlan",
+            "town": "Atlantic",
             "history": [
                 "Council Bluffs",
-                "Harlan"
+                "Harlan",
+                "Atlantic"
             ],
             "length_rank_history": [
+                1,
                 1
             ],
-            "total_turns_taken": 3,
+            "total_turns_taken": 4,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 56,
+            "base_mileage_tally": 93,
             "day_mileage_history": [
-                56
+                56,
+                37
             ]
         }
     }
