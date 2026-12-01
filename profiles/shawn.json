@@ -117,7 +117,7 @@
             "Harlan",
             "Leon"
         ],
-        "phase": "playing",
+        "phase": "select_start_single",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
@@ -131,8 +131,8 @@
                 4
             ],
             "total_turns_taken": 1,
-            "start_choice": "Glenwood",
-            "reset_reason": null,
+            "start_choice": "Sioux City",
+            "reset_reason": "Player shawn requested a route reset.",
             "base_mileage_tally": 68,
             "day_mileage_history": [
                 68
