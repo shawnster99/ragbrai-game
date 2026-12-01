@@ -26,32 +26,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "miketurnley",
-            "town": "Pella",
+            "town": "Fairfield",
             "history": [
                 "Council Bluffs",
                 "Harlan",
                 "Atlantic",
                 "Creston",
                 "Leon",
-                "Pella"
+                "Pella",
+                "Fairfield"
             ],
             "length_rank_history": [
                 1,
                 1,
                 2,
                 2,
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 310,
+            "base_mileage_tally": 382,
             "day_mileage_history": [
                 56,
                 38,
                 66,
                 62,
-                88
+                88,
+                72
             ]
         }
     }
