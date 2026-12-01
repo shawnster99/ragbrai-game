@@ -582,29 +582,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
-            "town": "Leon",
+            "town": "Pella",
             "history": [
                 "Council Bluffs",
                 "Harlan",
                 "Atlantic",
                 "Creston",
-                "Leon"
+                "Leon",
+                "Pella"
             ],
             "length_rank_history": [
                 1,
                 1,
                 2,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 220,
+            "base_mileage_tally": 308,
             "day_mileage_history": [
                 56,
                 37,
                 66,
-                61
+                61,
+                88
             ]
         }
     }
