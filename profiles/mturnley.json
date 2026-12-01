@@ -118,7 +118,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-01 13:58",
+        "saved_at": "2026-12-01 13:59",
         "day_of_year": 335,
         "ragbraile_pair": [
             "Harlan",
@@ -129,20 +129,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "mturnley",
-            "town": "Harlan",
+            "town": "Greenfield",
             "history": [
                 "Onawa",
-                "Harlan"
+                "Harlan",
+                "Greenfield"
             ],
             "length_rank_history": [
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 67,
+            "base_mileage_tally": 145,
             "day_mileage_history": [
-                67
+                67,
+                78
             ]
         }
     }
