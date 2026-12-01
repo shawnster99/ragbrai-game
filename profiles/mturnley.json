@@ -117,5 +117,26 @@
             "extra": " \u2014 Targets: Perry, Independence | Score: 85/100"
         }
     ],
-    "active_ragbraile": null
+    "active_ragbraile": {
+        "saved_at": "2026-12-01 13:54",
+        "day_of_year": 335,
+        "ragbraile_pair": [
+            "Harlan",
+            "Leon"
+        ],
+        "phase": "setup",
+        "turn_state": "move",
+        "map_penalty_pts": 0,
+        "player": {
+            "name": "mturnley",
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sioux City",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
+        }
+    }
 }
