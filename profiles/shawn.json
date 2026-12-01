@@ -117,26 +117,21 @@
             "Harlan",
             "Leon"
         ],
-        "phase": "select_start_single",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Harlan",
+            "town": "Council Bluffs",
             "history": [
-                "Onawa",
-                "Harlan"
+                "Council Bluffs"
             ],
-            "length_rank_history": [
-                2
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 6,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player shawn requested a route reset.",
-            "base_mileage_tally": 62,
-            "day_mileage_history": [
-                62
-            ]
+            "start_choice": "Council Bluffs",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
