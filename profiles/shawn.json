@@ -111,7 +111,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-01 10:00",
+        "saved_at": "2026-12-01 10:01",
         "day_of_year": 335,
         "ragbraile_pair": [
             "Harlan",
@@ -122,16 +122,21 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Onawa",
+            "town": "Harlan",
             "history": [
-                "Onawa"
+                "Onawa",
+                "Harlan"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 1,
+            "length_rank_history": [
+                2
+            ],
+            "total_turns_taken": 2,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 62,
+            "day_mileage_history": [
+                62
+            ]
         }
     }
 }
