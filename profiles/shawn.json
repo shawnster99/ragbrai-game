@@ -111,13 +111,13 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-01 10:01",
+        "saved_at": "2026-12-01 10:02",
         "day_of_year": 335,
         "ragbraile_pair": [
             "Harlan",
             "Leon"
         ],
-        "phase": "playing",
+        "phase": "select_start_single",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
@@ -131,8 +131,8 @@
                 2
             ],
             "total_turns_taken": 6,
-            "start_choice": "Onawa",
-            "reset_reason": null,
+            "start_choice": "Sioux City",
+            "reset_reason": "Player shawn requested a route reset.",
             "base_mileage_tally": 62,
             "day_mileage_history": [
                 62
