@@ -582,20 +582,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
-            "town": "Harlan",
+            "town": "Greenfield",
             "history": [
                 "Council Bluffs",
-                "Harlan"
+                "Harlan",
+                "Greenfield"
             ],
             "length_rank_history": [
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 56,
+            "base_mileage_tally": 133,
             "day_mileage_history": [
-                56
+                56,
+                77
             ]
         }
     }
