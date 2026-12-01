@@ -26,20 +26,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "michaelturnley",
-            "town": "Harlan",
+            "town": "Greenfield",
             "history": [
                 "Onawa",
-                "Harlan"
+                "Harlan",
+                "Greenfield"
             ],
             "length_rank_history": [
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 63,
+            "base_mileage_tally": 141,
             "day_mileage_history": [
-                63
+                63,
+                78
             ]
         }
     }
