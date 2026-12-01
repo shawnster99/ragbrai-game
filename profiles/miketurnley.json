@@ -26,29 +26,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "miketurnley",
-            "town": "Leon",
+            "town": "Pella",
             "history": [
                 "Council Bluffs",
                 "Harlan",
                 "Atlantic",
                 "Creston",
-                "Leon"
+                "Leon",
+                "Pella"
             ],
             "length_rank_history": [
                 1,
                 1,
                 2,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 222,
+            "base_mileage_tally": 310,
             "day_mileage_history": [
                 56,
                 38,
                 66,
-                62
+                62,
+                88
             ]
         }
     }
