@@ -122,32 +122,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Albia",
+            "town": "Washington",
             "history": [
                 "Council Bluffs",
                 "Harlan",
                 "Atlantic",
                 "Creston",
                 "Leon",
-                "Albia"
+                "Albia",
+                "Washington"
             ],
             "length_rank_history": [
                 1,
                 1,
                 2,
                 2,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 11,
+            "total_turns_taken": 12,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 293,
+            "base_mileage_tally": 376,
             "day_mileage_history": [
                 54,
                 42,
                 63,
                 61,
-                73
+                73,
+                83
             ]
         }
     }
