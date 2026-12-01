@@ -582,32 +582,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
-            "town": "Pella",
+            "town": "Fairfield",
             "history": [
                 "Council Bluffs",
                 "Harlan",
                 "Atlantic",
                 "Creston",
                 "Leon",
-                "Pella"
+                "Pella",
+                "Fairfield"
             ],
             "length_rank_history": [
                 1,
                 1,
                 2,
                 2,
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 7,
+            "total_turns_taken": 8,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 308,
+            "base_mileage_tally": 381,
             "day_mileage_history": [
                 56,
                 37,
                 66,
                 61,
-                88
+                88,
+                73
             ]
         }
     }
