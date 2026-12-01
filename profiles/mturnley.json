@@ -117,45 +117,5 @@
             "extra": " \u2014 Targets: Perry, Independence | Score: 85/100"
         }
     ],
-    "active_ragbraile": {
-        "saved_at": "2026-11-30 14:21",
-        "day_of_year": 334,
-        "ragbraile_pair": [
-            "Winterset",
-            "Dubuque"
-        ],
-        "phase": "select_start_single",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "mturnley",
-            "town": "Dubuque",
-            "history": [
-                "Council Bluffs",
-                "Greenfield",
-                "Winterset",
-                "Des Moines",
-                "Marshalltown",
-                "Independence",
-                "Dyersville",
-                "Dubuque"
-            ],
-            "length_rank_history": [
-                1
-            ],
-            "total_turns_taken": 12,
-            "start_choice": "Council Bluffs",
-            "reset_reason": "\ud83d\udea8 **RAGBRAILE Route Invalid!** Did not meet the option length distribution requirement (need 2, 2, 2, and 1 across the 4 ranks; your route had Shortest: 1, 2nd Shortest: 0, 2nd Longest: 0, Longest: 0). Select a new starting town to restart!",
-            "base_mileage_tally": 405,
-            "day_mileage_history": [
-                95,
-                32,
-                44,
-                60,
-                90,
-                50,
-                34
-            ]
-        }
-    }
+    "active_ragbraile": null
 }
