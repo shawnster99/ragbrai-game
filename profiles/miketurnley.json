@@ -1,32 +1,28 @@
 {
     "display_name": "miketurnley",
-    "completed_towns": [],
-    "games_finished": 0,
+    "completed_towns": [
+        "Creston",
+        "Fairfield",
+        "Atlantic",
+        "Pella",
+        "Council Bluffs",
+        "Harlan",
+        "Burlington",
+        "Leon"
+    ],
+    "games_finished": 1,
     "standard_wins": 0,
-    "ragbraile_days_solved": [],
-    "ragbraile_results": {},
-    "best_score": 0,
-    "total_score_sum": 0,
-    "best_ragbraile_score": 0,
-    "ragbraile_score_sum": 0,
-    "ragbraile_completions_count": 0,
-    "total_miles_ridden": 0,
-    "current_streak": 0,
-    "last_solved_date": null,
-    "recent_routes": [],
-    "active_ragbraile": {
-        "saved_at": "2026-12-01 14:04",
-        "day_of_year": 335,
-        "ragbraile_pair": [
-            "Harlan",
-            "Leon"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "miketurnley",
-            "town": "Fairfield",
+    "ragbraile_days_solved": [
+        335
+    ],
+    "ragbraile_results": {
+        "335": {
+            "day_of_year": 335,
+            "ragbraile_pair": [
+                "Harlan",
+                "Leon"
+            ],
+            "player_name": "miketurnley",
             "history": [
                 "Council Bluffs",
                 "Harlan",
@@ -34,7 +30,8 @@
                 "Creston",
                 "Leon",
                 "Pella",
-                "Fairfield"
+                "Fairfield",
+                "Burlington"
             ],
             "length_rank_history": [
                 1,
@@ -42,20 +39,51 @@
                 2,
                 2,
                 4,
+                3,
                 3
             ],
-            "total_turns_taken": 6,
-            "start_choice": "Council Bluffs",
-            "reset_reason": null,
-            "base_mileage_tally": 382,
-            "day_mileage_history": [
-                56,
-                38,
-                66,
-                62,
-                88,
-                72
-            ]
+            "miles": 437,
+            "score": 100,
+            "total_turns_taken": 7,
+            "map_penalty_pts": 0
         }
-    }
+    },
+    "best_score": 0,
+    "total_score_sum": 0,
+    "best_ragbraile_score": 100,
+    "ragbraile_score_sum": 100,
+    "ragbraile_completions_count": 1,
+    "total_miles_ridden": 437,
+    "current_streak": 1,
+    "last_solved_date": "2026-12-01",
+    "recent_routes": [
+        {
+            "date": "2026-12-01",
+            "mode": "RAGBRAILE (Day 335)",
+            "start": "Council Bluffs",
+            "end": "Burlington",
+            "miles": 437,
+            "history": [
+                "Council Bluffs",
+                "Harlan",
+                "Atlantic",
+                "Creston",
+                "Leon",
+                "Pella",
+                "Fairfield",
+                "Burlington"
+            ],
+            "length_rank_history": [
+                1,
+                1,
+                2,
+                2,
+                4,
+                3,
+                3
+            ],
+            "extra": " \u2014 Targets: Harlan, Leon | Score: 100/100"
+        }
+    ],
+    "active_ragbraile": null
 }
