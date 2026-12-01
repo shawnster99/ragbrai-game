@@ -582,23 +582,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
-            "town": "Atlantic",
+            "town": "Creston",
             "history": [
                 "Council Bluffs",
                 "Harlan",
-                "Atlantic"
+                "Atlantic",
+                "Creston"
             ],
             "length_rank_history": [
                 1,
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 93,
+            "base_mileage_tally": 159,
             "day_mileage_history": [
                 56,
-                37
+                37,
+                66
             ]
         }
     }
