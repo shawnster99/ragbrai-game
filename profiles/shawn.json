@@ -122,23 +122,20 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Atlantic",
+            "town": "Harlan",
             "history": [
                 "Onawa",
-                "Harlan",
-                "Atlantic"
+                "Harlan"
             ],
             "length_rank_history": [
-                2,
-                1
+                2
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 100,
+            "base_mileage_tally": 62,
             "day_mileage_history": [
-                62,
-                38
+                62
             ]
         }
     }
