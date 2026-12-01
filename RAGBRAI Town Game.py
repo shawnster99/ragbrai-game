@@ -580,7 +580,8 @@ def _apply_ragbraile_map_penalty_if_needed():
 
 def compute_ragbraile_score(player, map_penalty_used):
     map_pen = 10 if map_penalty_used else 0
-    raw = 107 - player.get("total_turns_taken", 0) - map_pen
+    extra_turns = max(0, player.get("total_turns_taken", 0) - 7)
+    raw = 100 - (extra_turns * 3) - player.get("ability_penalty_pts", 0) - map_pen
     return max(0, min(100, raw))
 
 
@@ -1139,7 +1140,7 @@ elif st.session_state.phase == "setup":
 
         ### 🏆 Ways to Play
         This game is designed to have many different game modes, all available to allow you to customize your RAGBRAI game experience. There's no right or wrong way to play – kind of like there's no right or wrong way to RAGBRAI.
-        * **RAGBRAILE:** Like Wordle, but make it RAGBRAI. Come back daily for a new challenge - everyone will receive the same 2 towns and your goal is to complete a full route while traversing through both. Additionally, you must diversify your daily mileage ranges (riders don't want only short or long days across their week of riding). Of the 4 daily options given, you'll need to choose each mileage length option no more than twice. Scoring: Maximum 100 points - every extra turns more than 7 loses points (-1 for each) and utilizing the Full Route Map to view town connections deducts 10 points from your score. Lastly, there are no dice rolls, power cards, or special abilities in the RAGBRAILE. This is a solo-only, fast-paced, strategy-driven game mode.
+        * **RAGBRAILE:** Like Wordle, but make it RAGBRAI. Come back daily for a new challenge - everyone will receive the same 2 towns and your goal is to complete a full route while traversing through both. Additionally, you must diversify your daily mileage ranges (riders don't want only short or long days across their week of riding). Of the 4 daily options given, you'll need to choose each mileage length option no more than twice. Scoring: Maximum 100 points - every extra turns more than 7 loses points (-3 for each) and utilizing the Full Route Map to view town connections deducts 10 points from your score. Lastly, there are no dice rolls, power cards, or special abilities in the RAGBRAILE. This is a solo-only, fast-paced, strategy-driven game mode.
         * **Standard Mode:** Customize your game experience while utilizing dice rolls, power cards, and special abilities to accomplish any of the goals below:
             * **Race to the Finish:** While RAGBRAI may not be a race, multiplayer mode in this game rewards the victory to the player who can reach an end town (in exactly 7 days) first.
             * **Perfect Score:** Finish your route in exactly 7 turns with no hiccups and not utilizing any special abilities (listed below) to score a perfect 100 points. Any extra turns required to get to the end town result in losing points. Selecting none (-3), one (-2), or both (-1) of the challenge mode options listed below dictate how many points you lose for each additional turn to reach the Mississippi. Additionally, using special abilities will decrease your score, as specified below. This mode is best enjoyed solo but every non-RAGBRAILE game winning route will receive a score.
@@ -1277,7 +1278,7 @@ elif st.session_state.phase == "select_starts":
             t1, t2 = st.session_state.ragbraile_pair
             st.info(
                 f"🗓️ **RAGBRAILE Daily Challenge:** Visit **{t1}** & **{t2}**, finish at a Mississippi River town in **7 days**, "
-                f"and balance your route length choices across the 4 option ranks (**2 each**, with 1 day open — i.e. 2, 2, 2, and 1)!"
+                f"and balance your route's daily mileages across the 4 distance rankings each day (utilizing each daily distance ranking option - shortest, 2nd shortest, 2nd longest, longest - no more than **2 times each** — i.e. 2, 2, 2, and 1)."
             )
         else:
             challenges_txt = []
@@ -1315,7 +1316,7 @@ elif st.session_state.phase == "select_start_single":
     
     if st.session_state.is_ragbraile:
         t1, t2 = st.session_state.ragbraile_pair
-        st.info(f"🗓️ **RAGBRAILE Daily Challenge:** **{t1}** & **{t2}** (2, 2, 2, 1 Option Length Distribution)")
+        st.info(f"🗓️ **RAGBRAILE Daily Challenge:** **{t1}** & **{t2}**")
     else:
         challenges_txt = []
         if st.session_state.challenge_town_mode:
@@ -1932,7 +1933,7 @@ elif st.session_state.phase == "game_over":
             st.metric(
                 "Final RAGBRAILE Score",
                 f"{final_score} / 100",
-                f"100 base - ({extra_turns_disp} extra turns × 1 pt each) - {map_pen_pts} map pts"
+                f"100 base - ({extra_turns_disp} extra turns × 3 pts each) - {map_pen_pts} map pts"
             )
         else:
             st.metric(
