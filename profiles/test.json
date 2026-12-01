@@ -577,16 +577,18 @@
             "Harlan",
             "Leon"
         ],
-        "phase": "setup",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "test",
-            "town": null,
-            "history": [],
+            "town": "Glenwood",
+            "history": [
+                "Glenwood"
+            ],
             "length_rank_history": [],
             "total_turns_taken": 0,
-            "start_choice": "Sioux City",
+            "start_choice": "Glenwood",
             "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
