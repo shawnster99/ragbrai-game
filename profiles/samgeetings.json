@@ -26,26 +26,29 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Fort Dodge",
+            "town": "Iowa Falls",
             "history": [
                 "Onawa",
                 "Denison",
                 "Storm Lake",
-                "Fort Dodge"
+                "Fort Dodge",
+                "Iowa Falls"
             ],
             "length_rank_history": [
                 1,
                 2,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 10,
+            "total_turns_taken": 11,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 180,
+            "base_mileage_tally": 236,
             "day_mileage_history": [
                 53,
                 57,
-                70
+                70,
+                56
             ]
         }
     }
