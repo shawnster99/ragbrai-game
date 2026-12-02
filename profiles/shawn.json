@@ -187,25 +187,28 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Iowa Falls",
+            "town": "Cedar Falls",
             "history": [
                 "Sioux City",
                 "Storm Lake",
                 "Fort Dodge",
-                "Iowa Falls"
+                "Iowa Falls",
+                "Cedar Falls"
             ],
             "length_rank_history": [
                 4,
                 3,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 203,
+            "base_mileage_tally": 260,
             "day_mileage_history": [
                 76,
                 70,
+                57,
                 57
             ]
         }
