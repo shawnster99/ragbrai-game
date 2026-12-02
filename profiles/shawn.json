@@ -176,7 +176,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 09:32",
+        "saved_at": "2026-12-02 09:33",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
@@ -187,16 +187,21 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Onawa",
+            "town": "Carroll",
             "history": [
-                "Onawa"
+                "Onawa",
+                "Carroll"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 0,
+            "length_rank_history": [
+                4
+            ],
+            "total_turns_taken": 1,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 77,
+            "day_mileage_history": [
+                77
+            ]
         }
     }
 }
