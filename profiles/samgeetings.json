@@ -15,7 +15,7 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 14:40",
+        "saved_at": "2026-12-02 14:41",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
@@ -26,16 +26,21 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Orange City",
+            "town": "Milford",
             "history": [
-                "Orange City"
+                "Orange City",
+                "Milford"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 0,
+            "length_rank_history": [
+                3
+            ],
+            "total_turns_taken": 1,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 70,
+            "day_mileage_history": [
+                70
+            ]
         }
     }
 }
