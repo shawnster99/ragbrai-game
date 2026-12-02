@@ -15,50 +15,27 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 14:43",
+        "saved_at": "2026-12-02 14:44",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
             "Iowa Falls"
         ],
-        "phase": "select_start_single",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Maquoketa",
+            "town": "Onawa",
             "history": [
-                "Orange City",
-                "Milford",
-                "Emmetsburg",
-                "Webster City",
-                "Iowa Falls",
-                "Tama",
-                "Cedar Rapids",
-                "Maquoketa"
+                "Onawa"
             ],
-            "length_rank_history": [
-                3,
-                2,
-                4,
-                1,
-                4,
-                2,
-                3
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 7,
-            "start_choice": "Orange City",
-            "reset_reason": "\ud83d\udea8 **Out of Time!** Day 7 ended in Maquoketa instead of a finish town. Select a new starting town to restart!",
-            "base_mileage_tally": 454,
-            "day_mileage_history": [
-                70,
-                44,
-                93,
-                39,
-                85,
-                56,
-                67
-            ]
+            "start_choice": "Onawa",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
