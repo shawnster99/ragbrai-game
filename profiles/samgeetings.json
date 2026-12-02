@@ -26,23 +26,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Storm Lake",
+            "town": "Fort Dodge",
             "history": [
                 "Onawa",
                 "Denison",
-                "Storm Lake"
+                "Storm Lake",
+                "Fort Dodge"
             ],
             "length_rank_history": [
                 1,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 9,
+            "total_turns_taken": 10,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 110,
+            "base_mileage_tally": 180,
             "day_mileage_history": [
                 53,
-                57
+                57,
+                70
             ]
         }
     }
