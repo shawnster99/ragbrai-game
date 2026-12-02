@@ -15,18 +15,18 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 14:42",
+        "saved_at": "2026-12-02 14:43",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
             "Iowa Falls"
         ],
-        "phase": "playing",
+        "phase": "select_start_single",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Cedar Rapids",
+            "town": "Maquoketa",
             "history": [
                 "Orange City",
                 "Milford",
@@ -34,7 +34,8 @@
                 "Webster City",
                 "Iowa Falls",
                 "Tama",
-                "Cedar Rapids"
+                "Cedar Rapids",
+                "Maquoketa"
             ],
             "length_rank_history": [
                 3,
@@ -42,19 +43,21 @@
                 4,
                 1,
                 4,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Orange City",
-            "reset_reason": null,
-            "base_mileage_tally": 387,
+            "reset_reason": "\ud83d\udea8 **Out of Time!** Day 7 ended in Maquoketa instead of a finish town. Select a new starting town to restart!",
+            "base_mileage_tally": 454,
             "day_mileage_history": [
                 70,
                 44,
                 93,
                 39,
                 85,
-                56
+                56,
+                67
             ]
         }
     }
