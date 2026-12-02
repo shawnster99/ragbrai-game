@@ -1,32 +1,28 @@
 {
     "display_name": "samgeetings",
-    "completed_towns": [],
-    "games_finished": 0,
+    "completed_towns": [
+        "Onawa",
+        "Tama",
+        "Davenport",
+        "Storm Lake",
+        "Iowa Falls",
+        "Denison",
+        "Coralville",
+        "Fort Dodge"
+    ],
+    "games_finished": 1,
     "standard_wins": 0,
-    "ragbraile_days_solved": [],
-    "ragbraile_results": {},
-    "best_score": 0,
-    "total_score_sum": 0,
-    "best_ragbraile_score": 0,
-    "ragbraile_score_sum": 0,
-    "ragbraile_completions_count": 0,
-    "total_miles_ridden": 0,
-    "current_streak": 0,
-    "last_solved_date": null,
-    "recent_routes": [],
-    "active_ragbraile": {
-        "saved_at": "2026-12-02 14:48",
-        "day_of_year": 336,
-        "ragbraile_pair": [
-            "Fort Dodge",
-            "Iowa Falls"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "samgeetings",
-            "town": "Coralville",
+    "ragbraile_days_solved": [
+        336
+    ],
+    "ragbraile_results": {
+        "336": {
+            "day_of_year": 336,
+            "ragbraile_pair": [
+                "Fort Dodge",
+                "Iowa Falls"
+            ],
+            "player_name": "samgeetings",
             "history": [
                 "Onawa",
                 "Denison",
@@ -34,7 +30,8 @@
                 "Fort Dodge",
                 "Iowa Falls",
                 "Tama",
-                "Coralville"
+                "Coralville",
+                "Davenport"
             ],
             "length_rank_history": [
                 1,
@@ -42,20 +39,51 @@
                 3,
                 2,
                 4,
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 13,
-            "start_choice": "Onawa",
-            "reset_reason": null,
-            "base_mileage_tally": 399,
-            "day_mileage_history": [
-                53,
-                57,
-                70,
-                56,
-                84,
-                79
-            ]
+            "miles": 468,
+            "score": 79,
+            "total_turns_taken": 14,
+            "map_penalty_pts": 0
         }
-    }
+    },
+    "best_score": 0,
+    "total_score_sum": 0,
+    "best_ragbraile_score": 79,
+    "ragbraile_score_sum": 79,
+    "ragbraile_completions_count": 1,
+    "total_miles_ridden": 468,
+    "current_streak": 1,
+    "last_solved_date": "2026-12-02",
+    "recent_routes": [
+        {
+            "date": "2026-12-02",
+            "mode": "RAGBRAILE (Day 336)",
+            "start": "Onawa",
+            "end": "Davenport",
+            "miles": 468,
+            "history": [
+                "Onawa",
+                "Denison",
+                "Storm Lake",
+                "Fort Dodge",
+                "Iowa Falls",
+                "Tama",
+                "Coralville",
+                "Davenport"
+            ],
+            "length_rank_history": [
+                1,
+                2,
+                3,
+                2,
+                4,
+                4,
+                3
+            ],
+            "extra": " \u2014 Targets: Fort Dodge, Iowa Falls | Score: 79/100"
+        }
+    ],
+    "active_ragbraile": null
 }
