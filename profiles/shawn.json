@@ -175,5 +175,26 @@
             "extra": " \u2014 Targets: Harlan, Leon | Score: 94/100"
         }
     ],
-    "active_ragbraile": null
+    "active_ragbraile": {
+        "saved_at": "2026-12-02 09:32",
+        "day_of_year": 336,
+        "ragbraile_pair": [
+            "Fort Dodge",
+            "Iowa Falls"
+        ],
+        "phase": "setup",
+        "turn_state": "move",
+        "map_penalty_pts": 0,
+        "player": {
+            "name": "shawn",
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sioux City",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
+        }
+    }
 }
