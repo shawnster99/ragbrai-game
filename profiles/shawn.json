@@ -182,7 +182,7 @@
             "Fort Dodge",
             "Iowa Falls"
         ],
-        "phase": "playing",
+        "phase": "select_start_single",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
@@ -196,8 +196,8 @@
                 4
             ],
             "total_turns_taken": 1,
-            "start_choice": "Onawa",
-            "reset_reason": null,
+            "start_choice": "Sioux City",
+            "reset_reason": "Player shawn requested a route reset.",
             "base_mileage_tally": 77,
             "day_mileage_history": [
                 77
