@@ -26,29 +26,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Iowa Falls",
+            "town": "Tama",
             "history": [
                 "Orange City",
                 "Milford",
                 "Emmetsburg",
                 "Webster City",
-                "Iowa Falls"
+                "Iowa Falls",
+                "Tama"
             ],
             "length_rank_history": [
                 3,
                 2,
                 4,
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 246,
+            "base_mileage_tally": 331,
             "day_mileage_history": [
                 70,
                 44,
                 93,
-                39
+                39,
+                85
             ]
         }
     }
