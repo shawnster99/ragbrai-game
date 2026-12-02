@@ -2,30 +2,38 @@
     "display_name": "shawn",
     "completed_towns": [
         "Albia",
-        "Council Bluffs",
-        "Creston",
-        "Atlantic",
-        "Mt Pleasant",
-        "Washington",
         "Glenwood",
-        "Des Moines",
-        "Dubuque",
-        "Keokuk",
-        "Mt Ayr",
-        "Leon",
-        "Harlan",
-        "Red Oak",
-        "Marshalltown",
-        "Independence",
-        "Clarinda",
-        "Pella",
-        "Indianola",
         "Winterset",
-        "Davenport"
+        "Cedar Falls",
+        "Mt Ayr",
+        "Pella",
+        "Storm Lake",
+        "Iowa Falls",
+        "Harlan",
+        "Independence",
+        "Indianola",
+        "Creston",
+        "Des Moines",
+        "Davenport",
+        "Council Bluffs",
+        "Keokuk",
+        "Mt Pleasant",
+        "Dyersville",
+        "Atlantic",
+        "Fort Dodge",
+        "Sioux City",
+        "Washington",
+        "Clarinda",
+        "Cedar Rapids",
+        "Red Oak",
+        "Dubuque",
+        "Leon",
+        "Marshalltown"
     ],
-    "games_finished": 3,
+    "games_finished": 4,
     "standard_wins": 1,
     "ragbraile_days_solved": [
+        336,
         334,
         335
     ],
@@ -91,16 +99,47 @@
             "score": 94,
             "total_turns_taken": 13,
             "map_penalty_pts": 0
+        },
+        "336": {
+            "day_of_year": 336,
+            "ragbraile_pair": [
+                "Fort Dodge",
+                "Iowa Falls"
+            ],
+            "player_name": "shawn",
+            "history": [
+                "Sioux City",
+                "Storm Lake",
+                "Fort Dodge",
+                "Iowa Falls",
+                "Cedar Falls",
+                "Cedar Rapids",
+                "Dyersville",
+                "Dubuque"
+            ],
+            "length_rank_history": [
+                4,
+                3,
+                2,
+                1,
+                3,
+                4,
+                1
+            ],
+            "miles": 437,
+            "score": 97,
+            "total_turns_taken": 8,
+            "map_penalty_pts": 0
         }
     },
     "best_score": 0,
     "total_score_sum": 0,
-    "best_ragbraile_score": 94,
-    "ragbraile_score_sum": 171,
-    "ragbraile_completions_count": 2,
-    "total_miles_ridden": 1292,
-    "current_streak": 2,
-    "last_solved_date": "2026-12-01",
+    "best_ragbraile_score": 97,
+    "ragbraile_score_sum": 268,
+    "ragbraile_completions_count": 3,
+    "total_miles_ridden": 1729,
+    "current_streak": 3,
+    "last_solved_date": "2026-12-02",
     "recent_routes": [
         {
             "date": "2026-11-30",
@@ -173,21 +212,13 @@
                 4
             ],
             "extra": " \u2014 Targets: Harlan, Leon | Score: 94/100"
-        }
-    ],
-    "active_ragbraile": {
-        "saved_at": "2026-12-02 09:34",
-        "day_of_year": 336,
-        "ragbraile_pair": [
-            "Fort Dodge",
-            "Iowa Falls"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "shawn",
-            "town": "Dyersville",
+        },
+        {
+            "date": "2026-12-02",
+            "mode": "RAGBRAILE (Day 336)",
+            "start": "Sioux City",
+            "end": "Dubuque",
+            "miles": 437,
             "history": [
                 "Sioux City",
                 "Storm Lake",
@@ -195,7 +226,8 @@
                 "Iowa Falls",
                 "Cedar Falls",
                 "Cedar Rapids",
-                "Dyersville"
+                "Dyersville",
+                "Dubuque"
             ],
             "length_rank_history": [
                 4,
@@ -203,20 +235,11 @@
                 2,
                 1,
                 3,
-                4
+                4,
+                1
             ],
-            "total_turns_taken": 7,
-            "start_choice": "Sioux City",
-            "reset_reason": null,
-            "base_mileage_tally": 405,
-            "day_mileage_history": [
-                76,
-                70,
-                57,
-                57,
-                72,
-                73
-            ]
+            "extra": " \u2014 Targets: Fort Dodge, Iowa Falls | Score: 97/100"
         }
-    }
+    ],
+    "active_ragbraile": null
 }
