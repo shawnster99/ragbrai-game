@@ -26,20 +26,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Denison",
+            "town": "Storm Lake",
             "history": [
                 "Onawa",
-                "Denison"
+                "Denison",
+                "Storm Lake"
             ],
             "length_rank_history": [
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 8,
+            "total_turns_taken": 9,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 53,
+            "base_mileage_tally": 110,
             "day_mileage_history": [
-                53
+                53,
+                57
             ]
         }
     }
