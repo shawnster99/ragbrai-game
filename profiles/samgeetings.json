@@ -26,32 +26,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Tama",
+            "town": "Cedar Rapids",
             "history": [
                 "Orange City",
                 "Milford",
                 "Emmetsburg",
                 "Webster City",
                 "Iowa Falls",
-                "Tama"
+                "Tama",
+                "Cedar Rapids"
             ],
             "length_rank_history": [
                 3,
                 2,
                 4,
                 1,
-                4
+                4,
+                2
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 331,
+            "base_mileage_tally": 387,
             "day_mileage_history": [
                 70,
                 44,
                 93,
                 39,
-                85
+                85,
+                56
             ]
         }
     }
