@@ -15,7 +15,7 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 14:45",
+        "saved_at": "2026-12-02 14:46",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
@@ -26,29 +26,32 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Iowa Falls",
+            "town": "Tama",
             "history": [
                 "Onawa",
                 "Denison",
                 "Storm Lake",
                 "Fort Dodge",
-                "Iowa Falls"
+                "Iowa Falls",
+                "Tama"
             ],
             "length_rank_history": [
                 1,
                 2,
                 3,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 11,
+            "total_turns_taken": 12,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 236,
+            "base_mileage_tally": 320,
             "day_mileage_history": [
                 53,
                 57,
                 70,
-                56
+                56,
+                84
             ]
         }
     }
