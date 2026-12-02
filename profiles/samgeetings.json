@@ -15,7 +15,7 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 14:44",
+        "saved_at": "2026-12-02 14:45",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
@@ -26,16 +26,21 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Onawa",
+            "town": "Denison",
             "history": [
-                "Onawa"
+                "Onawa",
+                "Denison"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 7,
+            "length_rank_history": [
+                1
+            ],
+            "total_turns_taken": 8,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 53,
+            "day_mileage_history": [
+                53
+            ]
         }
     }
 }
