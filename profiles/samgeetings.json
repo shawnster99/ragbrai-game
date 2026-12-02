@@ -26,23 +26,26 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Emmetsburg",
+            "town": "Webster City",
             "history": [
                 "Orange City",
                 "Milford",
-                "Emmetsburg"
+                "Emmetsburg",
+                "Webster City"
             ],
             "length_rank_history": [
                 3,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 114,
+            "base_mileage_tally": 207,
             "day_mileage_history": [
                 70,
-                44
+                44,
+                93
             ]
         }
     }
