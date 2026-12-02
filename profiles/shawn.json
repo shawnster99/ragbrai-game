@@ -176,7 +176,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 09:33",
+        "saved_at": "2026-12-02 09:34",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
@@ -187,32 +187,35 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Cedar Rapids",
+            "town": "Dyersville",
             "history": [
                 "Sioux City",
                 "Storm Lake",
                 "Fort Dodge",
                 "Iowa Falls",
                 "Cedar Falls",
-                "Cedar Rapids"
+                "Cedar Rapids",
+                "Dyersville"
             ],
             "length_rank_history": [
                 4,
                 3,
                 2,
                 1,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 332,
+            "base_mileage_tally": 405,
             "day_mileage_history": [
                 76,
                 70,
                 57,
                 57,
-                72
+                72,
+                73
             ]
         }
     }
