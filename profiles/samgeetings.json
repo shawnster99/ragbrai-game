@@ -15,22 +15,24 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-02 14:37",
+        "saved_at": "2026-12-02 14:38",
         "day_of_year": 336,
         "ragbraile_pair": [
             "Fort Dodge",
             "Iowa Falls"
         ],
-        "phase": "setup",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": null,
-            "history": [],
+            "town": "Council Bluffs",
+            "history": [
+                "Council Bluffs"
+            ],
             "length_rank_history": [],
             "total_turns_taken": 0,
-            "start_choice": "Sioux City",
+            "start_choice": "Council Bluffs",
             "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
