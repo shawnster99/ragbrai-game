@@ -187,16 +187,21 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Sioux City",
+            "town": "Storm Lake",
             "history": [
-                "Sioux City"
+                "Sioux City",
+                "Storm Lake"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 1,
+            "length_rank_history": [
+                4
+            ],
+            "total_turns_taken": 2,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 76,
+            "day_mileage_history": [
+                76
+            ]
         }
     }
 }
