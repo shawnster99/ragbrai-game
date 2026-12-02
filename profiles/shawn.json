@@ -187,20 +187,23 @@
         "map_penalty_pts": 0,
         "player": {
             "name": "shawn",
-            "town": "Storm Lake",
+            "town": "Fort Dodge",
             "history": [
                 "Sioux City",
-                "Storm Lake"
+                "Storm Lake",
+                "Fort Dodge"
             ],
             "length_rank_history": [
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 76,
+            "base_mileage_tally": 146,
             "day_mileage_history": [
-                76
+                76,
+                70
             ]
         }
     }
