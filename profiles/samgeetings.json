@@ -21,19 +21,19 @@
             "Fort Dodge",
             "Iowa Falls"
         ],
-        "phase": "select_start_single",
+        "phase": "playing",
         "turn_state": "move",
         "map_penalty_pts": 0,
         "player": {
             "name": "samgeetings",
-            "town": "Council Bluffs",
+            "town": "Orange City",
             "history": [
-                "Council Bluffs"
+                "Orange City"
             ],
             "length_rank_history": [],
             "total_turns_taken": 0,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player samgeetings requested a route reset.",
+            "start_choice": "Orange City",
+            "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
         }
