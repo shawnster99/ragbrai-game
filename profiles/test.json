@@ -686,43 +686,18 @@
         ],
         "ragbraile_round_accumulated_seconds": 0.0,
         "ragbraile_total_elapsed_seconds": 42.47,
-        "phase": "ragbraile_round_complete",
+        "phase": "select_starts",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Guttenberg",
-            "history": [
-                "Sioux City",
-                "Storm Lake",
-                "Algona",
-                "Clear Lake",
-                "Waverly",
-                "Decorah",
-                "Elkader",
-                "Guttenberg"
-            ],
-            "length_rank_history": [
-                4,
-                4,
-                2,
-                3,
-                3,
-                2,
-                1
-            ],
-            "total_turns_taken": 7,
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 445,
-            "day_mileage_history": [
-                76,
-                84,
-                53,
-                78,
-                74,
-                54,
-                26
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
