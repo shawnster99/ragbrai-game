@@ -242,7 +242,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-06 12:35",
+        "saved_at": "2026-12-06 12:36",
         "day_of_year": 340,
         "ragbraile_rounds": [
             [
@@ -321,44 +321,21 @@
                 "score": 100
             }
         ],
-        "round_accumulated_seconds": 6.176,
-        "phase": "select_start_round",
+        "round_accumulated_seconds": 12.478,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Burlington",
+            "town": "Sidney",
             "history": [
-                "Onawa",
-                "Harlan",
-                "Greenfield",
-                "Indianola",
-                "Knoxville",
-                "Bloomfield",
-                "Washington",
-                "Burlington"
+                "Sidney"
             ],
-            "length_rank_history": [
-                2,
-                4,
-                2,
-                1,
-                3,
-                4,
-                3
-            ],
-            "total_turns_taken": 7,
-            "start_choice": "Onawa",
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sidney",
             "reset_reason": null,
-            "base_mileage_tally": 451,
-            "day_mileage_history": [
-                64,
-                81,
-                57,
-                32,
-                75,
-                72,
-                70
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
