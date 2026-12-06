@@ -260,8 +260,8 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "round_accumulated_seconds": 7.178,
-        "phase": "playing",
+        "round_accumulated_seconds": 13.682,
+        "phase": "select_start_single",
         "turn_state": "move",
         "player": {
             "name": "shawn",
@@ -271,8 +271,8 @@
             ],
             "length_rank_history": [],
             "total_turns_taken": 0,
-            "start_choice": "Onawa",
-            "reset_reason": null,
+            "start_choice": "Sioux City",
+            "reset_reason": "Player shawn requested a route reset.",
             "base_mileage_tally": 0,
             "day_mileage_history": []
         }
