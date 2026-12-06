@@ -321,28 +321,31 @@
                 "score": 100
             }
         ],
-        "round_accumulated_seconds": 20.185,
+        "round_accumulated_seconds": 23.189,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Creston",
+            "town": "Indianola",
             "history": [
                 "Sidney",
                 "Bedford",
-                "Creston"
+                "Creston",
+                "Indianola"
             ],
             "length_rank_history": [
                 3,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Sidney",
             "reset_reason": null,
-            "base_mileage_tally": 115,
+            "base_mileage_tally": 182,
             "day_mileage_history": [
                 65,
-                50
+                50,
+                67
             ]
         }
     }
