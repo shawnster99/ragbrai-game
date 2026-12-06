@@ -649,28 +649,25 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "ragbraile_accumulated_seconds": 103.849,
+        "ragbraile_accumulated_seconds": 105.995,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Creston",
+            "town": "Bedford",
             "history": [
                 "Sidney",
-                "Bedford",
-                "Creston"
+                "Bedford"
             ],
             "length_rank_history": [
-                3,
-                2
+                3
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Sidney",
             "reset_reason": null,
-            "base_mileage_tally": 111,
+            "base_mileage_tally": 62,
             "day_mileage_history": [
-                62,
-                49
+                62
             ]
         }
     }
