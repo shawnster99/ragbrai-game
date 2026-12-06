@@ -649,37 +649,31 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "ragbraile_accumulated_seconds": 38.205,
+        "ragbraile_accumulated_seconds": 40.352,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Fairfield",
+            "town": "Leon",
             "history": [
                 "Glenwood",
                 "Clarinda",
                 "Creston",
-                "Leon",
-                "Chariton",
-                "Fairfield"
+                "Leon"
             ],
             "length_rank_history": [
                 3,
                 3,
-                2,
-                1,
-                4
+                2
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 7,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 312,
+            "base_mileage_tally": 182,
             "day_mileage_history": [
                 61,
                 61,
-                60,
-                47,
-                83
+                60
             ]
         }
     }
