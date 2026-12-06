@@ -94,37 +94,40 @@
                 "score": 49
             }
         ],
-        "round_accumulated_seconds": 21.686,
+        "round_accumulated_seconds": 24.659,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Grinnell",
+            "town": "Cedar Rapids",
             "history": [
                 "Onawa",
                 "Harlan",
                 "Guthrie Center",
                 "Boone",
                 "Ankeny",
-                "Grinnell"
+                "Grinnell",
+                "Cedar Rapids"
             ],
             "length_rank_history": [
                 2,
                 2,
                 3,
                 1,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 285,
+            "base_mileage_tally": 368,
             "day_mileage_history": [
                 63,
                 51,
                 65,
                 46,
-                60
+                60,
+                83
             ]
         }
     }
