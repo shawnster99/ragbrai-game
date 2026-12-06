@@ -649,25 +649,28 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "ragbraile_accumulated_seconds": 153.645,
+        "ragbraile_accumulated_seconds": 158.171,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Greenfield",
+            "town": "Osceola",
             "history": [
                 "Council Bluffs",
-                "Greenfield"
+                "Greenfield",
+                "Osceola"
             ],
             "length_rank_history": [
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 95,
+            "base_mileage_tally": 156,
             "day_mileage_history": [
-                95
+                95,
+                61
             ]
         }
     }
