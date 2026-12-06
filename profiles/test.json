@@ -714,42 +714,22 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 137.82,
-        "ragbraile_total_elapsed_seconds": 222.23,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 143.87,
+        "ragbraile_total_elapsed_seconds": 228.28,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Anamosa",
+            "town": "Council Bluffs",
             "history": [
-                "Missouri Valley",
-                "Harlan",
-                "Carroll",
-                "Ankeny",
-                "Grinnell",
-                "Cedar Rapids",
-                "Anamosa"
+                "Council Bluffs"
             ],
-            "length_rank_history": [
-                1,
-                3,
-                4,
-                3,
-                4,
-                1
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 22,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player test requested a route reset.",
-            "base_mileage_tally": 370,
-            "day_mileage_history": [
-                42,
-                58,
-                90,
-                63,
-                83,
-                34
-            ]
+            "start_choice": "Council Bluffs",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
