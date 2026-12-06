@@ -684,8 +684,8 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 0.0,
-        "ragbraile_total_elapsed_seconds": 42.47,
+        "ragbraile_round_accumulated_seconds": 3.79,
+        "ragbraile_total_elapsed_seconds": 46.26,
         "phase": "select_starts",
         "turn_state": "move",
         "player": {
