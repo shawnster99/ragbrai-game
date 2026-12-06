@@ -714,29 +714,26 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 160.17,
-        "ragbraile_total_elapsed_seconds": 244.58,
+        "ragbraile_round_accumulated_seconds": 162.26,
+        "ragbraile_total_elapsed_seconds": 246.67,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Ankeny",
+            "town": "Greenfield",
             "history": [
                 "Council Bluffs",
-                "Greenfield",
-                "Ankeny"
+                "Greenfield"
             ],
             "length_rank_history": [
-                4,
                 4
             ],
-            "total_turns_taken": 26,
+            "total_turns_taken": 27,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 172,
+            "base_mileage_tally": 93,
             "day_mileage_history": [
-                93,
-                79
+                93
             ]
         }
     }
