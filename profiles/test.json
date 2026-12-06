@@ -631,7 +631,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-06 12:47",
+        "saved_at": "2026-12-06 12:48",
         "day_of_year": 340,
         "ragbraile_rounds": [
             [
@@ -653,22 +653,27 @@
             "Waverly"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 13.26,
-        "ragbraile_total_elapsed_seconds": 13.26,
+        "ragbraile_round_accumulated_seconds": 18.85,
+        "ragbraile_total_elapsed_seconds": 18.85,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Sioux City",
+            "town": "Storm Lake",
             "history": [
-                "Sioux City"
+                "Sioux City",
+                "Storm Lake"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 0,
+            "length_rank_history": [
+                4
+            ],
+            "total_turns_taken": 1,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 76,
+            "day_mileage_history": [
+                76
+            ]
         }
     }
 }
