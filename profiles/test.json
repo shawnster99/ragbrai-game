@@ -714,27 +714,22 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 179.87,
-        "ragbraile_total_elapsed_seconds": 264.28,
+        "ragbraile_round_accumulated_seconds": 183.91,
+        "ragbraile_total_elapsed_seconds": 268.32,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Shenandoah",
+            "town": "Council Bluffs",
             "history": [
-                "Council Bluffs",
-                "Shenandoah"
+                "Council Bluffs"
             ],
-            "length_rank_history": [
-                3
-            ],
-            "total_turns_taken": 31,
+            "length_rank_history": [],
+            "total_turns_taken": 32,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 68,
-            "day_mileage_history": [
-                68
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
