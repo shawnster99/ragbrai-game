@@ -259,13 +259,44 @@
             ]
         ],
         "ragbraile_round_idx": 0,
-        "completed_routes": [],
-        "round_accumulated_seconds": 176.955,
-        "phase": "playing",
+        "completed_routes": [
+            {
+                "round_num": 1,
+                "targets": [
+                    "Decorah",
+                    "Elkader"
+                ],
+                "history": [
+                    "Orange City",
+                    "Milford",
+                    "Forest City",
+                    "Charles City",
+                    "Cresco",
+                    "Decorah",
+                    "Elkader",
+                    "Guttenberg"
+                ],
+                "length_rank_history": [
+                    3,
+                    4,
+                    3,
+                    2,
+                    1,
+                    2,
+                    1
+                ],
+                "turns": 11,
+                "miles": 398,
+                "elapsed_seconds": 179.74,
+                "score": 0
+            }
+        ],
+        "round_accumulated_seconds": 179.745,
+        "phase": "round_complete",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Elkader",
+            "town": "Guttenberg",
             "history": [
                 "Orange City",
                 "Milford",
@@ -273,7 +304,8 @@
                 "Charles City",
                 "Cresco",
                 "Decorah",
-                "Elkader"
+                "Elkader",
+                "Guttenberg"
             ],
             "length_rank_history": [
                 3,
@@ -281,19 +313,21 @@
                 3,
                 2,
                 1,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 10,
+            "total_turns_taken": 11,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 372,
+            "base_mileage_tally": 398,
             "day_mileage_history": [
                 70,
                 90,
                 68,
                 59,
                 29,
-                56
+                56,
+                26
             ]
         }
     }
