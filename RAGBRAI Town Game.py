@@ -1100,6 +1100,7 @@ elif st.session_state.phase == "view_stats":
 
     prof = st.session_state.user_profile
     recent_routes = prof.get("recent_routes", [])
+    results_map = prof.get("ragbraile_results") or {}
     
     route_std_scores = [
         int(re.search(r'Score:\s*(\d+)', r.get('extra', '')).group(1))
@@ -1150,13 +1151,33 @@ elif st.session_state.phase == "view_stats":
         prof["last_solved_date"] = today_str
         save_user_profile(st.session_state.current_username, prof)
 
-    route_miles_list = [r.get('miles', 0) for r in recent_routes if 'miles' in r]
+    # Count each of the 3 RAGBRAILE rounds separately for route mileage stats
+    individual_route_miles = []
+    for r in recent_routes:
+        if "RAGBRAILE" in r.get("mode", ""):
+            r_miles_list = r.get("round_miles")
+            if isinstance(r_miles_list, list) and r_miles_list:
+                individual_route_miles.extend([m for m in r_miles_list if isinstance(m, (int, float))])
+            else:
+                m_match = re.search(r'Day\s*(\d+)', r.get("mode", ""))
+                day_key = m_match.group(1) if m_match else None
+                res_obj = results_map.get(day_key) if day_key else None
+                if res_obj and isinstance(res_obj.get("completed_routes"), list) and res_obj["completed_routes"]:
+                    for cr in res_obj["completed_routes"]:
+                        if "miles" in cr:
+                            individual_route_miles.append(cr["miles"])
+                elif "miles" in r:
+                    # Legacy fallback: split combined 3-round miles across 3 individual routes
+                    individual_route_miles.append(round(r["miles"] / 3, 1))
+        elif "miles" in r:
+            individual_route_miles.append(r["miles"])
+
     games_finished_count = prof.get("games_finished", 0)
     total_miles_ridden = prof.get("total_miles_ridden", 0)
     
-    avg_mileage = round(total_miles_ridden / games_finished_count, 1) if games_finished_count > 0 else 0
-    longest_route = max(route_miles_list) if route_miles_list else 0
-    shortest_route = min(route_miles_list) if route_miles_list else 0
+    avg_mileage = round(sum(individual_route_miles) / len(individual_route_miles), 1) if individual_route_miles else 0
+    longest_route = max(individual_route_miles) if individual_route_miles else 0
+    shortest_route = min(individual_route_miles) if individual_route_miles else 0
 
     r1_c1, r1_c2, r1_c3, r1_c4 = st.columns(4)
     r1_c1.metric("Total Games Finished", games_finished_count)
@@ -1204,7 +1225,12 @@ elif st.session_state.phase == "view_stats":
     if recent_routes:
         st.markdown("#### 🚴 Recent Completed Routes")
         for r in reversed(recent_routes[-10:]):
-            st.markdown(f"- **{r['date']}** | *{r['mode']}* | **{r['start']} ➔ {r['end']}** ({r['miles']} mi){r.get('extra', '')}")
+            if "RAGBRAILE" in r.get("mode", ""):
+                sc_match = re.search(r'Score:\s*(\d+/300)', r.get("extra", ""))
+                total_sc_txt = sc_match.group(1) if sc_match else "N/A"
+                st.markdown(f"- **{r['date']}** | *{r['mode']}* | **Total Score: {total_sc_txt}**")
+            else:
+                st.markdown(f"- **{r['date']}** | *{r['mode']}* | **{r['start']} ➔ {r['end']}** ({r['miles']} mi){r.get('extra', '')}")
     else:
         st.info("No completed routes recorded yet. Finish a 7-day ride across Iowa to log your first entry!")
 
@@ -1998,10 +2024,7 @@ elif st.session_state.phase == "playing":
                                             u_prof.setdefault("recent_routes", []).append({
                                                 "date": today_str,
                                                 "mode": f"RAGBRAILE 3-Round (Day {day_num})",
-                                                "start": all_routes[0]["history"][0],
-                                                "end": all_routes[-1]["history"][-1],
-                                                "miles": total_3route_miles,
-                                                "history": list(current_p['history']),
+                                                "round_miles": [r.get("miles", 0) for r in all_routes],
                                                 "extra": f" — Score: {total_300_score}/300"
                                             })
                                             u_prof["active_ragbraile"] = None
