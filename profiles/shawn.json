@@ -260,31 +260,34 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "round_accumulated_seconds": 153.858,
+        "round_accumulated_seconds": 157.428,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Osage",
+            "town": "Decorah",
             "history": [
                 "Orange City",
                 "Milford",
                 "Forest City",
-                "Osage"
+                "Osage",
+                "Decorah"
             ],
             "length_rank_history": [
                 3,
                 4,
+                2,
                 2
             ],
-            "total_turns_taken": 3,
+            "total_turns_taken": 4,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 213,
+            "base_mileage_tally": 278,
             "day_mileage_history": [
                 70,
                 90,
-                53
+                53,
+                65
             ]
         }
     }
