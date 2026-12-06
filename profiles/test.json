@@ -714,26 +714,29 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 85.72,
-        "ragbraile_total_elapsed_seconds": 170.13,
+        "ragbraile_round_accumulated_seconds": 90.36,
+        "ragbraile_total_elapsed_seconds": 174.77,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Harlan",
+            "town": "Guthrie Center",
             "history": [
                 "Missouri Valley",
-                "Harlan"
+                "Harlan",
+                "Guthrie Center"
             ],
             "length_rank_history": [
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 9,
+            "total_turns_taken": 10,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 42,
+            "base_mileage_tally": 95,
             "day_mileage_history": [
-                42
+                42,
+                53
             ]
         }
     }
