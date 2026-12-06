@@ -649,31 +649,28 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "ragbraile_accumulated_seconds": 56.25,
+        "ragbraile_accumulated_seconds": 59.961,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Albia",
+            "town": "Osceola",
             "history": [
                 "Glenwood",
                 "Clarinda",
-                "Osceola",
-                "Albia"
+                "Osceola"
             ],
             "length_rank_history": [
                 3,
-                4,
-                2
+                4
             ],
-            "total_turns_taken": 11,
+            "total_turns_taken": 12,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 214,
+            "base_mileage_tally": 156,
             "day_mileage_history": [
                 61,
-                95,
-                58
+                95
             ]
         }
     }
