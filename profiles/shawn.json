@@ -242,7 +242,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-05 19:59",
+        "saved_at": "2026-12-05 20:05",
         "day_of_year": 339,
         "ragbraile_rounds": [
             [
@@ -261,7 +261,7 @@
         "ragbraile_round_idx": 0,
         "completed_routes": [],
         "round_accumulated_seconds": 29.903,
-        "phase": "playing",
+        "phase": "setup",
         "turn_state": "move",
         "player": {
             "name": "shawn",
