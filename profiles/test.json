@@ -714,35 +714,32 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 105.56,
-        "ragbraile_total_elapsed_seconds": 189.97,
+        "ragbraile_round_accumulated_seconds": 109.16,
+        "ragbraile_total_elapsed_seconds": 193.57,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Grinnell",
+            "town": "Ankeny",
             "history": [
                 "Missouri Valley",
                 "Harlan",
                 "Greenfield",
-                "Ankeny",
-                "Grinnell"
+                "Ankeny"
             ],
             "length_rank_history": [
                 1,
                 4,
-                4,
-                3
+                4
             ],
-            "total_turns_taken": 14,
+            "total_turns_taken": 15,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 260,
+            "base_mileage_tally": 199,
             "day_mileage_history": [
                 42,
                 77,
-                80,
-                61
+                80
             ]
         }
     }
