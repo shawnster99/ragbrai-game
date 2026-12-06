@@ -486,7 +486,7 @@ def _render_live_round_timer(accumulated_sec, start_ts, is_running, round_num):
             <span style="font-size: 16px;">⏱️</span>
             <span style="font-size: 13px; color: #b8c0d4;">Route {int(round_num)} Timer:</span>
             <span id="ragbraile-live-clock" style="font-size: 18px; font-weight: bold; color: #4ade80;">{base_sec:.1f}s</span>
-            <span style="font-size: 12px; color: #94a3b8;">(Par: 30s • -1 pt/sec over 30s)</span>
+            <span style="font-size: 12px; color: #94a3b8;">(Par: 60s / 1 min • -1 pt/sec over 60s)</span>
         </div>
         <script>
             const baseSec = {base_sec};
@@ -498,7 +498,7 @@ def _render_live_round_timer(accumulated_sec, start_ts, is_running, round_num):
                     ? baseSec + Math.max(0, (Date.now() - startMs) / 1000.0)
                     : baseSec;
                 el.innerText = elapsedSec.toFixed(1) + "s";
-                el.style.color = elapsedSec > 30 ? "#f87171" : "#4ade80";
+                el.style.color = elapsedSec > 60 ? "#f87171" : "#4ade80";
             }}
             updateClock();
             if (isRunning) {{
@@ -553,11 +553,11 @@ def _start_or_resume_round_timer():
 def compute_ragbraile_round_score(round_seconds):
     """
     Each round is out of 100.
-    Every second after 30 seconds subtracts 1 point from 100, rounded to nearest point.
+    Every second after 60 seconds (1 minute) subtracts 1 point from 100, rounded to nearest point.
     Extra moves do NOT take away points.
     """
-    over_30 = max(0.0, float(round_seconds) - 30.0)
-    return max(0, min(100, round(100.0 - over_30)))
+    over_60 = max(0.0, float(round_seconds) - 60.0)
+    return max(0, min(100, round(100.0 - over_60)))
 
 
 def _snapshot_active_ragbraile(pause_timer=False):
@@ -1289,7 +1289,7 @@ elif st.session_state.phase == "setup":
 
         ### 🏆 Ways to Play
         This game is designed to have many different game modes, all available to allow you to customize your RAGBRAI game experience. There's no right or wrong way to play – kind of like there's no right or wrong way to RAGBRAI.
-        * **RAGBRAILE:** Like Wordle, but make it RAGBRAI. Complete **3 quick-fire rounds** per day. Each round has 2 unique mandatory towns, must finish at a Mississippi River town in 7 days, and must use each of the 4 option distance ranks at most twice (**2, 2, 2, 1** across 7 legs). Each round is timed separately and pauses between rounds (and when you exit or close the browser). Scoring: **100 points per round** (**300 max**). Every second over **30 seconds** on a round subtracts **1 point** (rounded to the nearest point). Extra moves and opening the Full Town Map do not take away points.
+        * **RAGBRAILE:** Like Wordle, but make it RAGBRAI. Complete **3 quick-fire rounds** per day. Each round has 2 unique mandatory towns, must finish at a Mississippi River town in 7 days, and must use each of the 4 option distance ranks at most twice (**2, 2, 2, 1** across 7 legs). Each round is timed separately and pauses between rounds (and when you exit or close the browser). Scoring: **100 points per round** (**300 max**). Every second over **60 seconds (1 minute)** on a round subtracts **1 point** (rounded to the nearest point). Extra moves and opening the Full Town Map do not take away points.
         * **Standard Mode:** Customize your game experience while utilizing dice rolls, power cards, and special abilities to accomplish any of the goals below:
             * **Race to the Finish:** While RAGBRAI may not be a race, multiplayer mode in this game rewards the victory to the player who can reach an end town (in exactly 7 days) first.
             * **Perfect Score:** Finish your route in exactly 7 turns with no hiccups and not utilizing any special abilities (listed below) to score a perfect 100 points. Any extra turns required to get to the end town result in losing points. Selecting none (-3), one (-2), or both (-1) of the challenge mode options listed below dictate how many points you lose for each additional turn to reach the Mississippi. Additionally, using special abilities will decrease your score, as specified below. This mode is best enjoyed solo but every non-RAGBRAILE game winning route will receive a score.
@@ -1435,7 +1435,7 @@ elif st.session_state.phase == "ragbraile_rules":
     * **Per-Round Timer:** Each round has its own timer that pauses between rounds and whenever you exit or close the browser.
 
     ### 🏆 Scoring (100 per Round • 300 Max)
-    * **Round Score:** Starts at **100**. Every second after **30 seconds** subtracts **1 point** (rounded to the nearest point).
+    * **Round Score:** Starts at **100**. Every second after **60 seconds (1 minute)** subtracts **1 point** (rounded to the nearest point).
     * **No Move Penalty:** Extra moves do **not** take away points.
     * **Total Score:** Sum of all 3 rounds (**out of 300**).
     """)
