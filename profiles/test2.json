@@ -15,7 +15,7 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-05 20:09",
+        "saved_at": "2026-12-05 20:10",
         "day_of_year": 339,
         "ragbraile_rounds": [
             [
@@ -31,7 +31,7 @@
                 "Harlan"
             ]
         ],
-        "ragbraile_round_idx": 1,
+        "ragbraile_round_idx": 2,
         "completed_routes": [
             {
                 "round_num": 1,
@@ -94,8 +94,8 @@
                 "score": 49
             }
         ],
-        "round_accumulated_seconds": 110.621,
-        "phase": "round_complete",
+        "round_accumulated_seconds": 0.0,
+        "phase": "select_start_round",
         "turn_state": "move",
         "player": {
             "name": "test2",
