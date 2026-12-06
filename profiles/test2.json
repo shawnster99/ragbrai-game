@@ -15,7 +15,7 @@
     "last_solved_date": null,
     "recent_routes": [],
     "active_ragbraile": {
-        "saved_at": "2026-12-05 20:08",
+        "saved_at": "2026-12-05 20:09",
         "day_of_year": 339,
         "ragbraile_rounds": [
             [
@@ -64,28 +64,25 @@
                 "score": 100
             }
         ],
-        "round_accumulated_seconds": 56.14,
+        "round_accumulated_seconds": 61.697,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Creston",
+            "town": "Shenandoah",
             "history": [
                 "Council Bluffs",
-                "Shenandoah",
-                "Creston"
+                "Shenandoah"
             ],
             "length_rank_history": [
-                3,
-                4
+                3
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 145,
+            "base_mileage_tally": 68,
             "day_mileage_history": [
-                68,
-                77
+                68
             ]
         }
     }
