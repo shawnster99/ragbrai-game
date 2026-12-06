@@ -64,37 +64,34 @@
                 "score": 100
             }
         ],
-        "round_accumulated_seconds": 98.321,
+        "round_accumulated_seconds": 100.455,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Albia",
+            "town": "Pella",
             "history": [
                 "Council Bluffs",
                 "Shenandoah",
                 "Atlantic",
                 "Perry",
-                "Pella",
-                "Albia"
+                "Pella"
             ],
             "length_rank_history": [
                 3,
                 3,
                 4,
-                4,
-                1
+                4
             ],
-            "total_turns_taken": 11,
+            "total_turns_taken": 12,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 346,
+            "base_mileage_tally": 307,
             "day_mileage_history": [
                 68,
                 65,
                 87,
-                87,
-                39
+                87
             ]
         }
     }
