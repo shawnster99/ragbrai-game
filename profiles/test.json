@@ -649,28 +649,31 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "ragbraile_accumulated_seconds": 63.861,
+        "ragbraile_accumulated_seconds": 68.801,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Mt Ayr",
+            "town": "Chariton",
             "history": [
                 "Glenwood",
                 "Clarinda",
-                "Mt Ayr"
+                "Mt Ayr",
+                "Chariton"
             ],
             "length_rank_history": [
                 3,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 14,
+            "total_turns_taken": 15,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 115,
+            "base_mileage_tally": 190,
             "day_mileage_history": [
                 61,
-                54
+                54,
+                75
             ]
         }
     }
