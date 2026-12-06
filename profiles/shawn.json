@@ -321,31 +321,34 @@
                 "score": 100
             }
         ],
-        "round_accumulated_seconds": 23.189,
+        "round_accumulated_seconds": 27.957,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Indianola",
+            "town": "Knoxville",
             "history": [
                 "Sidney",
                 "Bedford",
                 "Creston",
-                "Indianola"
+                "Indianola",
+                "Knoxville"
             ],
             "length_rank_history": [
                 3,
                 2,
-                3
+                3,
+                1
             ],
-            "total_turns_taken": 3,
+            "total_turns_taken": 4,
             "start_choice": "Sidney",
             "reset_reason": null,
-            "base_mileage_tally": 182,
+            "base_mileage_tally": 215,
             "day_mileage_history": [
                 65,
                 50,
-                67
+                67,
+                33
             ]
         }
     }
