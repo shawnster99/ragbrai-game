@@ -714,35 +714,38 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 124.03,
-        "ragbraile_total_elapsed_seconds": 208.44,
+        "ragbraile_round_accumulated_seconds": 126.59,
+        "ragbraile_total_elapsed_seconds": 211.0,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Grinnell",
+            "town": "Cedar Rapids",
             "history": [
                 "Missouri Valley",
                 "Harlan",
                 "Carroll",
                 "Ankeny",
-                "Grinnell"
+                "Grinnell",
+                "Cedar Rapids"
             ],
             "length_rank_history": [
                 1,
                 3,
                 4,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 20,
+            "total_turns_taken": 21,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 253,
+            "base_mileage_tally": 336,
             "day_mileage_history": [
                 42,
                 58,
                 90,
-                63
+                63,
+                83
             ]
         }
     }
