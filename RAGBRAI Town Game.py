@@ -1480,7 +1480,7 @@ elif st.session_state.phase == "ragbraile_intro":
     - Each round is scored out of **100 points** (**300 points** total across all 3 rounds).
     - Finish a round in **45 seconds or less** for **100/100**.
     - Every **2 seconds** past **45 seconds** subtracts **1 point** (rounded to the nearest point).
-    - **Extra moves do not deduct points**, and using the **Full Town Map has no penalty**.
+    - **Extra moves do not deduct points**, and using the **Full Town Map has no penalty**. Utilize it to stop the clock and find the towns you need to reach.
     """)
 
     if st.button("⏱️ Start Round 1 & Timer", type="primary"):
