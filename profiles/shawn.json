@@ -260,41 +260,21 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "round_accumulated_seconds": 130.882,
-        "phase": "select_start_single",
+        "round_accumulated_seconds": 137.126,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Decorah",
+            "town": "Orange City",
             "history": [
-                "Hawarden",
-                "Cherokee",
-                "Estherville",
-                "Forest City",
-                "Mason City",
-                "New Hampton",
-                "Decorah"
+                "Orange City"
             ],
-            "length_rank_history": [
-                3,
-                4,
-                3,
-                1,
-                2,
-                2
-            ],
-            "total_turns_taken": 18,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player shawn requested a route reset.",
-            "base_mileage_tally": 370,
-            "day_mileage_history": [
-                68,
-                89,
-                76,
-                36,
-                57,
-                44
-            ]
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Orange City",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
