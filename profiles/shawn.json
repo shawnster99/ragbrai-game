@@ -260,7 +260,7 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "round_accumulated_seconds": 27.881,
+        "round_accumulated_seconds": 29.903,
         "phase": "playing",
         "turn_state": "move",
         "player": {
