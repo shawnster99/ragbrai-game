@@ -714,29 +714,32 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 117.68,
-        "ragbraile_total_elapsed_seconds": 202.09,
+        "ragbraile_round_accumulated_seconds": 121.18,
+        "ragbraile_total_elapsed_seconds": 205.59,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Carroll",
+            "town": "Ankeny",
             "history": [
                 "Missouri Valley",
                 "Harlan",
-                "Carroll"
+                "Carroll",
+                "Ankeny"
             ],
             "length_rank_history": [
                 1,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 18,
+            "total_turns_taken": 19,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 100,
+            "base_mileage_tally": 190,
             "day_mileage_history": [
                 42,
-                58
+                58,
+                90
             ]
         }
     }
