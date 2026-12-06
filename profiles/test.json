@@ -714,32 +714,35 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 247.85,
-        "ragbraile_total_elapsed_seconds": 332.26,
+        "ragbraile_round_accumulated_seconds": 250.99,
+        "ragbraile_total_elapsed_seconds": 335.4,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Boone",
+            "town": "Grinnell",
             "history": [
                 "Onawa",
                 "Harlan",
                 "Guthrie Center",
-                "Boone"
+                "Boone",
+                "Grinnell"
             ],
             "length_rank_history": [
                 2,
                 2,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 44,
+            "total_turns_taken": 45,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 187,
+            "base_mileage_tally": 275,
             "day_mileage_history": [
                 66,
                 55,
-                66
+                66,
+                88
             ]
         }
     }
