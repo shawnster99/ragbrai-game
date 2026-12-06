@@ -1,105 +1,164 @@
 {
     "display_name": "test2",
-    "completed_towns": [],
-    "games_finished": 0,
+    "completed_towns": [
+        "Shenandoah",
+        "Boone",
+        "Tama",
+        "Onawa",
+        "Atlantic",
+        "Perry",
+        "Fort Madison",
+        "Grinnell",
+        "Harlan",
+        "Coralville",
+        "Creston",
+        "Davenport",
+        "Muscatine",
+        "Guthrie Center",
+        "Sigourney",
+        "Washington",
+        "Keosauqua",
+        "Council Bluffs",
+        "Chariton",
+        "Leon",
+        "Bloomfield",
+        "Pella"
+    ],
+    "games_finished": 1,
     "standard_wins": 0,
-    "ragbraile_days_solved": [],
-    "ragbraile_results": {},
-    "best_score": 0,
-    "total_score_sum": 0,
-    "best_ragbraile_score": 0,
-    "ragbraile_score_sum": 0,
-    "ragbraile_completions_count": 0,
-    "total_miles_ridden": 0,
-    "current_streak": 0,
-    "last_solved_date": null,
-    "recent_routes": [],
-    "active_ragbraile": {
-        "saved_at": "2026-12-05 20:10",
-        "day_of_year": 339,
-        "ragbraile_rounds": [
-            [
-                "Bloomfield",
-                "Keosauqua"
-            ],
-            [
-                "Perry",
-                "Shenandoah"
-            ],
-            [
-                "Guthrie Center",
-                "Harlan"
-            ]
-        ],
-        "ragbraile_round_idx": 2,
-        "completed_routes": [
-            {
-                "round_num": 1,
-                "targets": [
+    "ragbraile_days_solved": [
+        339
+    ],
+    "ragbraile_results": {
+        "339": {
+            "day_of_year": 339,
+            "ragbraile_rounds": [
+                [
                     "Bloomfield",
                     "Keosauqua"
                 ],
-                "history": [
-                    "Council Bluffs",
-                    "Shenandoah",
-                    "Creston",
-                    "Leon",
-                    "Chariton",
-                    "Bloomfield",
-                    "Keosauqua",
-                    "Fort Madison"
-                ],
-                "length_rank_history": [
-                    3,
-                    4,
-                    2,
-                    1,
-                    3,
-                    1,
-                    2
-                ],
-                "turns": 7,
-                "miles": 410,
-                "elapsed_seconds": 30.64,
-                "score": 100
-            },
-            {
-                "round_num": 2,
-                "targets": [
+                [
                     "Perry",
                     "Shenandoah"
                 ],
-                "history": [
-                    "Council Bluffs",
-                    "Shenandoah",
-                    "Atlantic",
-                    "Perry",
-                    "Pella",
-                    "Sigourney",
-                    "Washington",
-                    "Muscatine"
-                ],
-                "length_rank_history": [
-                    3,
-                    3,
-                    4,
-                    4,
-                    2,
-                    1,
-                    2
-                ],
-                "turns": 15,
-                "miles": 442,
-                "elapsed_seconds": 110.62,
-                "score": 49
-            }
-        ],
-        "round_accumulated_seconds": 46.825,
-        "phase": "playing",
-        "turn_state": "move",
-        "player": {
-            "name": "test2",
-            "town": "Coralville",
+                [
+                    "Guthrie Center",
+                    "Harlan"
+                ]
+            ],
+            "completed_routes": [
+                {
+                    "round_num": 1,
+                    "targets": [
+                        "Bloomfield",
+                        "Keosauqua"
+                    ],
+                    "history": [
+                        "Council Bluffs",
+                        "Shenandoah",
+                        "Creston",
+                        "Leon",
+                        "Chariton",
+                        "Bloomfield",
+                        "Keosauqua",
+                        "Fort Madison"
+                    ],
+                    "length_rank_history": [
+                        3,
+                        4,
+                        2,
+                        1,
+                        3,
+                        1,
+                        2
+                    ],
+                    "turns": 7,
+                    "miles": 410,
+                    "elapsed_seconds": 30.64,
+                    "score": 100
+                },
+                {
+                    "round_num": 2,
+                    "targets": [
+                        "Perry",
+                        "Shenandoah"
+                    ],
+                    "history": [
+                        "Council Bluffs",
+                        "Shenandoah",
+                        "Atlantic",
+                        "Perry",
+                        "Pella",
+                        "Sigourney",
+                        "Washington",
+                        "Muscatine"
+                    ],
+                    "length_rank_history": [
+                        3,
+                        3,
+                        4,
+                        4,
+                        2,
+                        1,
+                        2
+                    ],
+                    "turns": 15,
+                    "miles": 442,
+                    "elapsed_seconds": 110.62,
+                    "score": 49
+                },
+                {
+                    "round_num": 3,
+                    "targets": [
+                        "Guthrie Center",
+                        "Harlan"
+                    ],
+                    "history": [
+                        "Onawa",
+                        "Harlan",
+                        "Guthrie Center",
+                        "Boone",
+                        "Grinnell",
+                        "Tama",
+                        "Coralville",
+                        "Davenport"
+                    ],
+                    "length_rank_history": [
+                        2,
+                        2,
+                        3,
+                        4,
+                        1,
+                        4,
+                        3
+                    ],
+                    "turns": 13,
+                    "miles": 444,
+                    "elapsed_seconds": 51.19,
+                    "score": 100
+                }
+            ],
+            "player_name": "test2",
+            "miles": 1296,
+            "score": 249,
+            "elapsed_seconds": 192.45
+        }
+    },
+    "best_score": 0,
+    "total_score_sum": 0,
+    "best_ragbraile_score": 249,
+    "ragbraile_score_sum": 249,
+    "ragbraile_completions_count": 1,
+    "total_miles_ridden": 1296,
+    "current_streak": 1,
+    "last_solved_date": "2026-12-05",
+    "recent_routes": [
+        {
+            "date": "2026-12-05",
+            "mode": "RAGBRAILE 3-Round (Day 339)",
+            "start": "Council Bluffs",
+            "end": "Davenport",
+            "miles": 1296,
             "history": [
                 "Onawa",
                 "Harlan",
@@ -107,28 +166,11 @@
                 "Boone",
                 "Grinnell",
                 "Tama",
-                "Coralville"
+                "Coralville",
+                "Davenport"
             ],
-            "length_rank_history": [
-                2,
-                2,
-                3,
-                4,
-                1,
-                4
-            ],
-            "total_turns_taken": 12,
-            "start_choice": "Onawa",
-            "reset_reason": null,
-            "base_mileage_tally": 374,
-            "day_mileage_history": [
-                63,
-                51,
-                65,
-                88,
-                32,
-                75
-            ]
+            "extra": " \u2014 Score: 249/300"
         }
-    }
+    ],
+    "active_ragbraile": null
 }
