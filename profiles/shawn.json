@@ -260,28 +260,31 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "round_accumulated_seconds": 145.521,
+        "round_accumulated_seconds": 153.858,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Forest City",
+            "town": "Osage",
             "history": [
                 "Orange City",
                 "Milford",
-                "Forest City"
+                "Forest City",
+                "Osage"
             ],
             "length_rank_history": [
                 3,
-                4
+                4,
+                2
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 160,
+            "base_mileage_tally": 213,
             "day_mileage_history": [
                 70,
-                90
+                90,
+                53
             ]
         }
     }
