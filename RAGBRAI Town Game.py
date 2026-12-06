@@ -405,7 +405,7 @@ OPTION_LENGTH_SHORT_LABELS = {
 
 RAGBRAILE_TOTAL_ROUNDS = 3
 RAGBRAILE_PAR_SECONDS = 45.0
-RAGBRAILE_SECONDS_PER_POINT = 2.0
+RAGBRAILE_SECONDS_PER_POINT = 3.0
 
 
 def get_sorted_town_options_with_rank(town_name):
@@ -502,7 +502,7 @@ def _format_timer(seconds):
 
 
 def compute_ragbraile_round_score(elapsed_seconds):
-    """100 pts at or under 45s; -1 pt per 2s past 45s (rounded)."""
+    """100 pts at or under 45s; -1 pt per 3s past 45s (rounded)."""
     over_seconds = max(0.0, float(elapsed_seconds) - RAGBRAILE_PAR_SECONDS)
     if over_seconds <= 0.0:
         return 100
@@ -535,7 +535,7 @@ def _render_live_ragbraile_timer(elapsed_seconds, is_running, round_num):
                 <div id="rb-timer-val" style="font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;">0:00.0</div>
             </div>
             <div id="rb-timer-par" style="font-size:12px;text-align:right;color:#34d399;">
-                100 pts &le; 45s<br>-1 pt / 2s after 45s
+                100 pts &le; 45s<br>-1 pt / 3s after 45s
             </div>
         </div>
         <script>
@@ -560,7 +560,7 @@ def _render_live_ragbraile_timer(elapsed_seconds, is_running, round_num):
                 valEl.textContent = fmt(currentMs);
                 if (currentMs > parMs) {{
                     const overSec = (currentMs - parMs) / 1000;
-                    const pen = Math.round(overSec / 2);
+                    const pen = Math.round(overSec / 3);
                     const est = Math.max(0, 100 - pen);
                     parEl.style.color = "#fbbf24";
                     parEl.innerHTML = `+${{overSec.toFixed(1)}}s over 45s<br>Est. round: ${{est}}/100`;
@@ -592,7 +592,7 @@ def _get_valid_saved_ragbraile(profile, today_day_num):
     return saved
 
 
-def _snapshot_active_ragbraile(pause_timer=False):
+def _snapshot_active_ragbraile(pause_timer=False, phase_override=None):
     """Persist current in-progress RAGBRAILE state to profile & session."""
     if not st.session_state.get("is_ragbraile") or not st.session_state.get("players"):
         return
@@ -615,7 +615,7 @@ def _snapshot_active_ragbraile(pause_timer=False):
             + saved_round_elapsed,
             2,
         ),
-        "phase": st.session_state.get("phase", "playing"),
+        "phase": phase_override or st.session_state.get("phase", "playing"),
         "turn_state": "move",
         "player": {
             "name": p0.get("name", st.session_state.current_username),
@@ -952,6 +952,12 @@ with st.sidebar:
                     "playing", "select_starts", "select_start_single"
                 ):
                     _snapshot_active_ragbraile(pause_timer=True)
+                elif st.session_state.get("is_ragbraile") and st.session_state.phase == "view_full_map":
+                    return_phase = next(
+                        (p for p in reversed(st.session_state.nav_stack) if p not in ("view_stats", "view_full_map")),
+                        "playing",
+                    )
+                    _snapshot_active_ragbraile(pause_timer=True, phase_override=return_phase)
                 push_phase("view_stats")
                 st.rerun()
 
@@ -960,7 +966,7 @@ with st.sidebar:
                 if st.session_state.get("is_ragbraile") and st.session_state.phase in (
                     "playing", "select_starts", "select_start_single"
                 ):
-                    _snapshot_active_ragbraile(pause_timer=True)
+                    _snapshot_active_ragbraile(pause_timer=False)
                 push_phase("view_full_map")
                 st.rerun()
 
@@ -983,7 +989,15 @@ with st.sidebar:
 
         if st.button("🚪 Switch User / Logout"):
             if st.session_state.get("is_ragbraile"):
-                _snapshot_active_ragbraile(pause_timer=True)
+                return_phase = (
+                    next(
+                        (p for p in reversed(st.session_state.nav_stack) if p not in ("view_stats", "view_full_map")),
+                        "playing",
+                    )
+                    if st.session_state.phase in ("view_stats", "view_full_map")
+                    else None
+                )
+                _snapshot_active_ragbraile(pause_timer=True, phase_override=return_phase)
             st.session_state.current_username = ""
             st.session_state.user_profile = {}
             st.session_state.is_ragbraile = False
@@ -1266,14 +1280,35 @@ elif st.session_state.phase == "view_full_map":
     st.write("🟢 **Green Markers** = Start Towns | 🔴 **Red Flag Markers** = Finish Towns | 🔵 **Blue Markers** = Interior Towns")
     st.caption("Click any town marker on the map to inspect which towns feed directly into it (1 stop away) and which route options feed directly out of it (1 stop away).")
 
-    if st.button("🔙 Back"):
-        pop_phase("setup")
-        if st.session_state.get("is_ragbraile") and st.session_state.phase in (
-            "playing", "select_starts", "select_start_single"
-        ):
-            _start_ragbraile_round_timer()
-            _snapshot_active_ragbraile(pause_timer=False)
-        st.rerun()
+    rb_return_phase = next(
+        (p for p in reversed(st.session_state.nav_stack) if p not in ("view_stats", "view_full_map")),
+        None,
+    )
+    rb_timer_active = (
+        st.session_state.get("is_ragbraile")
+        and rb_return_phase in ("playing", "select_starts", "select_start_single")
+        and st.session_state.get("ragbraile_round_run_start_ts") is not None
+    )
+    if rb_timer_active:
+        round_num = st.session_state.get("ragbraile_round_idx", 0) + 1
+        _render_live_ragbraile_timer(_get_ragbraile_round_elapsed(), True, round_num)
+
+    map_nav_cols = st.columns([1, 1]) if rb_timer_active else [st.container()]
+    with map_nav_cols[0]:
+        if st.button("🔙 Back"):
+            pop_phase("setup")
+            if st.session_state.get("is_ragbraile") and st.session_state.phase in (
+                "playing", "select_starts", "select_start_single"
+            ):
+                _snapshot_active_ragbraile(pause_timer=False)
+            st.rerun()
+    if rb_timer_active:
+        with map_nav_cols[1]:
+            if st.button("🏠 Quit to Home Menu", key="map_home_btn"):
+                _snapshot_active_ragbraile(pause_timer=True, phase_override=rb_return_phase)
+                st.session_state.nav_stack = []
+                st.session_state.phase = "setup"
+                st.rerun()
 
     col_map_full, col_town_info = st.columns([1.45, 1])
 
@@ -1346,7 +1381,7 @@ elif st.session_state.phase == "setup":
 
         ### 🏆 Ways to Play
         This game is designed to have many different game modes, all available to allow you to customize your RAGBRAI game experience. There's no right or wrong way to play – kind of like there's no right or wrong way to RAGBRAI.
-        * **RAGBRAILE:** Like Wordle, but make it RAGBRAI. Come back daily for a new challenge - everyone will receive the same 2 towns and your goal is to complete a full route while traversing through both. Additionally, you must diversify your daily mileage ranges (riders don't want only short or long days across their week of riding). Of the 4 daily options given, you'll need to choose each mileage length option no more than twice. Scoring: Maximum 100 points - every extra turns more than 7 loses points (-3 for each) and utilizing the Full Route Map to view town connections deducts 10 points from your score. Lastly, there are no dice rolls, power cards, or special abilities in the RAGBRAILE. This is a solo-only, fast-paced, strategy-driven game mode.
+        * **RAGBRAILE:** Like Wordle, but make it RAGBRAI. Come back daily for a new challenge - everyone will receive 3 quick-fire rounds of 2 towns each and your goal is to complete each full route while traversing through both towns. Additionally, you must diversify your daily mileage ranges (riders don't want only short or long days across their week of riding). Of the 4 daily options given, you'll need to choose each mileage length option no more than twice. Scoring: Maximum 100 points per round (300 points total across 3 rounds) - finishing a round in 45 seconds or less earns 100 points, and every 3 seconds past 45 seconds subtracts 1 point (rounded to the nearest point). Extra moves do not deduct points, and using the Full Route Map has no penalty. Lastly, there are no dice rolls, power cards, or special abilities in the RAGBRAILE. This is a solo-only, fast-paced, strategy-driven game mode.
         * **Standard Mode:** Customize your game experience while utilizing dice rolls, power cards, and special abilities to accomplish any of the goals below:
             * **Race to the Finish:** While RAGBRAI may not be a race, multiplayer mode in this game rewards the victory to the player who can reach an end town (in exactly 7 days) first.
             * **Perfect Score:** Finish your route in exactly 7 turns with no hiccups and not utilizing any special abilities (listed below) to score a perfect 100 points. Any extra turns required to get to the end town result in losing points. Selecting none (-3), one (-2), or both (-1) of the challenge mode options listed below dictate how many points you lose for each additional turn to reach the Mississippi. Additionally, using special abilities will decrease your score, as specified below. This mode is best enjoyed solo but every non-RAGBRAILE game winning route will receive a score.
@@ -1474,13 +1509,13 @@ elif st.session_state.phase == "ragbraile_intro":
     - Complete **3 back-to-back 7-day routes** across Iowa, each with its own unique pair of mandatory towns.
     - **No dice, power cards, or special abilities.** All 4 outgoing towns are open every day.
     - **Option Length Rule (every round):** Across your 7 riding days, use each distance rank (`Shortest`, `2nd Shortest`, `2nd Longest`, `Longest`) **no more than twice** (`2, 2, 2, 1`).
-    - **Per-Round Timer:** Each round has its own timer. It pauses between rounds and whenever you leave the game or close your browser, resuming from where you left off.
+    - **Per-Round Timer:** Each round has its own timer. It keeps running if you open the Full Town Map during a turn, and pauses between rounds or when you return to the Home Menu or close your browser.
 
     ### 🏆 Scoring (300 Points Max)
     - Each round is scored out of **100 points** (**300 points** total across all 3 rounds).
     - Finish a round in **45 seconds or less** for **100/100**.
-    - Every **2 seconds** past **45 seconds** subtracts **1 point** (rounded to the nearest point).
-    - **Extra moves do not deduct points**, and using the **Full Town Map has no penalty**. Utilize it to stop the clock and find the towns you need to reach.
+    - Every **3 seconds** past **45 seconds** subtracts **1 point** (rounded to the nearest point).
+    - **Extra moves do not deduct points**, and using the **Full Town Map has no penalty**.
     """)
 
     if st.button("⏱️ Start Round 1 & Timer", type="primary"):
