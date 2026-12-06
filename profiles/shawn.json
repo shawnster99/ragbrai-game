@@ -1,39 +1,57 @@
 {
     "display_name": "shawn",
     "completed_towns": [
-        "Albia",
-        "Glenwood",
-        "Winterset",
-        "Cedar Falls",
-        "Mt Ayr",
-        "Pella",
-        "Storm Lake",
-        "Iowa Falls",
-        "Harlan",
-        "Independence",
-        "Indianola",
-        "Creston",
-        "Des Moines",
-        "Davenport",
         "Council Bluffs",
-        "Keokuk",
-        "Mt Pleasant",
+        "Indianola",
         "Dyersville",
-        "Atlantic",
-        "Fort Dodge",
-        "Sioux City",
-        "Washington",
-        "Clarinda",
-        "Cedar Rapids",
         "Red Oak",
+        "Albia",
+        "Fort Dodge",
+        "Orange City",
+        "Pella",
+        "Cedar Falls",
+        "Fairfield",
+        "Bedford",
+        "Charles City",
+        "Creston",
         "Dubuque",
+        "Mt Ayr",
+        "Guttenberg",
+        "Sidney",
         "Leon",
-        "Marshalltown"
+        "Burlington",
+        "Cresco",
+        "Mt Pleasant",
+        "Harlan",
+        "Keokuk",
+        "Independence",
+        "Davenport",
+        "Washington",
+        "Fort Madison",
+        "Iowa Falls",
+        "Sioux City",
+        "Greenfield",
+        "Des Moines",
+        "Storm Lake",
+        "Decorah",
+        "Marshalltown",
+        "Winterset",
+        "Elkader",
+        "Bloomfield",
+        "Atlantic",
+        "Glenwood",
+        "Milford",
+        "Cedar Rapids",
+        "Knoxville",
+        "Forest City",
+        "Onawa",
+        "Clarinda"
     ],
-    "games_finished": 4,
+    "games_finished": 5,
     "standard_wins": 1,
     "ragbraile_days_solved": [
         336,
+        340,
         334,
         335
     ],
@@ -130,16 +148,129 @@
             "score": 97,
             "total_turns_taken": 8,
             "map_penalty_pts": 0
+        },
+        "340": {
+            "day_of_year": 340,
+            "ragbraile_rounds": [
+                [
+                    "Decorah",
+                    "Elkader"
+                ],
+                [
+                    "Greenfield",
+                    "Knoxville"
+                ],
+                [
+                    "Bedford",
+                    "Indianola"
+                ]
+            ],
+            "completed_routes": [
+                {
+                    "round_num": 1,
+                    "targets": [
+                        "Decorah",
+                        "Elkader"
+                    ],
+                    "history": [
+                        "Orange City",
+                        "Milford",
+                        "Forest City",
+                        "Charles City",
+                        "Cresco",
+                        "Decorah",
+                        "Elkader",
+                        "Guttenberg"
+                    ],
+                    "length_rank_history": [
+                        3,
+                        4,
+                        3,
+                        2,
+                        1,
+                        2,
+                        1
+                    ],
+                    "turns": 11,
+                    "miles": 398,
+                    "elapsed_seconds": 179.74,
+                    "score": 0
+                },
+                {
+                    "round_num": 2,
+                    "targets": [
+                        "Greenfield",
+                        "Knoxville"
+                    ],
+                    "history": [
+                        "Onawa",
+                        "Harlan",
+                        "Greenfield",
+                        "Indianola",
+                        "Knoxville",
+                        "Bloomfield",
+                        "Washington",
+                        "Burlington"
+                    ],
+                    "length_rank_history": [
+                        2,
+                        4,
+                        2,
+                        1,
+                        3,
+                        4,
+                        3
+                    ],
+                    "turns": 7,
+                    "miles": 451,
+                    "elapsed_seconds": 33.82,
+                    "score": 100
+                },
+                {
+                    "round_num": 3,
+                    "targets": [
+                        "Bedford",
+                        "Indianola"
+                    ],
+                    "history": [
+                        "Sidney",
+                        "Bedford",
+                        "Creston",
+                        "Indianola",
+                        "Knoxville",
+                        "Fairfield",
+                        "Mt Pleasant",
+                        "Fort Madison"
+                    ],
+                    "length_rank_history": [
+                        3,
+                        2,
+                        3,
+                        1,
+                        4,
+                        1,
+                        2
+                    ],
+                    "turns": 7,
+                    "miles": 375,
+                    "elapsed_seconds": 38.94,
+                    "score": 100
+                }
+            ],
+            "player_name": "shawn",
+            "miles": 1224,
+            "score": 200,
+            "elapsed_seconds": 252.5
         }
     },
     "best_score": 0,
     "total_score_sum": 0,
-    "best_ragbraile_score": 97,
-    "ragbraile_score_sum": 268,
-    "ragbraile_completions_count": 3,
-    "total_miles_ridden": 1729,
-    "current_streak": 3,
-    "last_solved_date": "2026-12-02",
+    "best_ragbraile_score": 200,
+    "ragbraile_score_sum": 468,
+    "ragbraile_completions_count": 4,
+    "total_miles_ridden": 2953,
+    "current_streak": 1,
+    "last_solved_date": "2026-12-06",
     "recent_routes": [
         {
             "date": "2026-11-30",
@@ -239,123 +370,17 @@
                 1
             ],
             "extra": " \u2014 Targets: Fort Dodge, Iowa Falls | Score: 97/100"
+        },
+        {
+            "date": "2026-12-06",
+            "mode": "RAGBRAILE 3-Round (Day 340)",
+            "round_miles": [
+                398,
+                451,
+                375
+            ],
+            "extra": " \u2014 Score: 200/300"
         }
     ],
-    "active_ragbraile": {
-        "saved_at": "2026-12-06 12:36",
-        "day_of_year": 340,
-        "ragbraile_rounds": [
-            [
-                "Decorah",
-                "Elkader"
-            ],
-            [
-                "Greenfield",
-                "Knoxville"
-            ],
-            [
-                "Bedford",
-                "Indianola"
-            ]
-        ],
-        "ragbraile_round_idx": 2,
-        "completed_routes": [
-            {
-                "round_num": 1,
-                "targets": [
-                    "Decorah",
-                    "Elkader"
-                ],
-                "history": [
-                    "Orange City",
-                    "Milford",
-                    "Forest City",
-                    "Charles City",
-                    "Cresco",
-                    "Decorah",
-                    "Elkader",
-                    "Guttenberg"
-                ],
-                "length_rank_history": [
-                    3,
-                    4,
-                    3,
-                    2,
-                    1,
-                    2,
-                    1
-                ],
-                "turns": 11,
-                "miles": 398,
-                "elapsed_seconds": 179.74,
-                "score": 0
-            },
-            {
-                "round_num": 2,
-                "targets": [
-                    "Greenfield",
-                    "Knoxville"
-                ],
-                "history": [
-                    "Onawa",
-                    "Harlan",
-                    "Greenfield",
-                    "Indianola",
-                    "Knoxville",
-                    "Bloomfield",
-                    "Washington",
-                    "Burlington"
-                ],
-                "length_rank_history": [
-                    2,
-                    4,
-                    2,
-                    1,
-                    3,
-                    4,
-                    3
-                ],
-                "turns": 7,
-                "miles": 451,
-                "elapsed_seconds": 33.82,
-                "score": 100
-            }
-        ],
-        "round_accumulated_seconds": 36.317,
-        "phase": "playing",
-        "turn_state": "move",
-        "player": {
-            "name": "shawn",
-            "town": "Mt Pleasant",
-            "history": [
-                "Sidney",
-                "Bedford",
-                "Creston",
-                "Indianola",
-                "Knoxville",
-                "Fairfield",
-                "Mt Pleasant"
-            ],
-            "length_rank_history": [
-                3,
-                2,
-                3,
-                1,
-                4,
-                1
-            ],
-            "total_turns_taken": 6,
-            "start_choice": "Sidney",
-            "reset_reason": null,
-            "base_mileage_tally": 332,
-            "day_mileage_history": [
-                65,
-                50,
-                67,
-                33,
-                85,
-                32
-            ]
-        }
-    }
+    "active_ragbraile": null
 }
