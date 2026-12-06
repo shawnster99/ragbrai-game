@@ -14,5 +14,38 @@
     "current_streak": 0,
     "last_solved_date": null,
     "recent_routes": [],
-    "active_ragbraile": null
+    "active_ragbraile": {
+        "saved_at": "2026-12-05 20:05",
+        "day_of_year": 339,
+        "ragbraile_rounds": [
+            [
+                "Bloomfield",
+                "Keosauqua"
+            ],
+            [
+                "Perry",
+                "Shenandoah"
+            ],
+            [
+                "Guthrie Center",
+                "Harlan"
+            ]
+        ],
+        "ragbraile_round_idx": 0,
+        "completed_routes": [],
+        "round_accumulated_seconds": 0.0,
+        "phase": "select_starts",
+        "turn_state": "move",
+        "player": {
+            "name": "test2",
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sioux City",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
+        }
+    }
 }
