@@ -684,29 +684,32 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 17.5,
-        "ragbraile_total_elapsed_seconds": 59.97,
+        "ragbraile_round_accumulated_seconds": 22.53,
+        "ragbraile_total_elapsed_seconds": 65.0,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Storm Lake",
+            "town": "Carroll",
             "history": [
                 "Hawarden",
                 "Sheldon",
-                "Storm Lake"
+                "Storm Lake",
+                "Carroll"
             ],
             "length_rank_history": [
                 2,
-                4
+                4,
+                2
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Hawarden",
             "reset_reason": null,
-            "base_mileage_tally": 129,
+            "base_mileage_tally": 195,
             "day_mileage_history": [
                 50,
-                79
+                79,
+                66
             ]
         }
     }
