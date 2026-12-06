@@ -714,26 +714,29 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 207.45,
-        "ragbraile_total_elapsed_seconds": 291.86,
+        "ragbraile_round_accumulated_seconds": 211.09,
+        "ragbraile_total_elapsed_seconds": 295.5,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Harlan",
+            "town": "Carroll",
             "history": [
                 "Council Bluffs",
-                "Harlan"
+                "Harlan",
+                "Carroll"
             ],
             "length_rank_history": [
-                1
+                1,
+                3
             ],
-            "total_turns_taken": 35,
+            "total_turns_taken": 36,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 53,
+            "base_mileage_tally": 114,
             "day_mileage_history": [
-                53
+                53,
+                61
             ]
         }
     }
