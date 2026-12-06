@@ -33,25 +33,28 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "round_accumulated_seconds": 11.536,
+        "round_accumulated_seconds": 15.519,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Shenandoah",
+            "town": "Creston",
             "history": [
                 "Council Bluffs",
-                "Shenandoah"
+                "Shenandoah",
+                "Creston"
             ],
             "length_rank_history": [
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 66,
+            "base_mileage_tally": 145,
             "day_mileage_history": [
-                66
+                66,
+                79
             ]
         }
     }
