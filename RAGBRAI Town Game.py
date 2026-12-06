@@ -741,7 +741,7 @@ def get_ragbraile_daily_rounds():
                 for v in RAGBRAI_MAP.get(u, {}):
                     if v not in can_finish[step]:
                         continue
-                    for s_ towns in [sets_u]:
+                    for s_towns in [sets_u]:
                         for fs in s_towns:
                             new_fs = fs | {v}
                             if len(next_dp[v]) < 250:
