@@ -62,14 +62,44 @@
                 "miles": 410,
                 "elapsed_seconds": 30.64,
                 "score": 100
+            },
+            {
+                "round_num": 2,
+                "targets": [
+                    "Perry",
+                    "Shenandoah"
+                ],
+                "history": [
+                    "Council Bluffs",
+                    "Shenandoah",
+                    "Atlantic",
+                    "Perry",
+                    "Pella",
+                    "Sigourney",
+                    "Washington",
+                    "Muscatine"
+                ],
+                "length_rank_history": [
+                    3,
+                    3,
+                    4,
+                    4,
+                    2,
+                    1,
+                    2
+                ],
+                "turns": 15,
+                "miles": 442,
+                "elapsed_seconds": 110.62,
+                "score": 49
             }
         ],
-        "round_accumulated_seconds": 107.771,
-        "phase": "playing",
+        "round_accumulated_seconds": 110.621,
+        "phase": "round_complete",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Washington",
+            "town": "Muscatine",
             "history": [
                 "Council Bluffs",
                 "Shenandoah",
@@ -77,7 +107,8 @@
                 "Perry",
                 "Pella",
                 "Sigourney",
-                "Washington"
+                "Washington",
+                "Muscatine"
             ],
             "length_rank_history": [
                 3,
@@ -85,19 +116,21 @@
                 4,
                 4,
                 2,
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 14,
+            "total_turns_taken": 15,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 392,
+            "base_mileage_tally": 442,
             "day_mileage_history": [
                 68,
                 65,
                 87,
                 87,
                 50,
-                35
+                35,
+                50
             ]
         }
     }
