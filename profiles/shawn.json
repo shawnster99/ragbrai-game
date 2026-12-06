@@ -321,25 +321,28 @@
                 "score": 100
             }
         ],
-        "round_accumulated_seconds": 16.809,
+        "round_accumulated_seconds": 20.185,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Bedford",
+            "town": "Creston",
             "history": [
                 "Sidney",
-                "Bedford"
+                "Bedford",
+                "Creston"
             ],
             "length_rank_history": [
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Sidney",
             "reset_reason": null,
-            "base_mileage_tally": 65,
+            "base_mileage_tally": 115,
             "day_mileage_history": [
-                65
+                65,
+                50
             ]
         }
     }
