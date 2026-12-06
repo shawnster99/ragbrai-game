@@ -647,14 +647,43 @@
                 "Harlan"
             ]
         ],
-        "ragbraile_round_idx": 0,
-        "completed_routes": [],
-        "ragbraile_accumulated_seconds": 196.477,
-        "phase": "playing",
+        "ragbraile_round_idx": 1,
+        "completed_routes": [
+            {
+                "round_num": 1,
+                "targets": [
+                    "Bloomfield",
+                    "Keosauqua"
+                ],
+                "history": [
+                    "Council Bluffs",
+                    "Shenandoah",
+                    "Creston",
+                    "Leon",
+                    "Chariton",
+                    "Bloomfield",
+                    "Keosauqua",
+                    "Burlington"
+                ],
+                "length_rank_history": [
+                    3,
+                    4,
+                    2,
+                    1,
+                    3,
+                    1,
+                    4
+                ],
+                "turns": 13,
+                "miles": 422
+            }
+        ],
+        "ragbraile_accumulated_seconds": 199.725,
+        "phase": "select_start_round",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Keosauqua",
+            "town": "Burlington",
             "history": [
                 "Council Bluffs",
                 "Shenandoah",
@@ -662,7 +691,8 @@
                 "Leon",
                 "Chariton",
                 "Bloomfield",
-                "Keosauqua"
+                "Keosauqua",
+                "Burlington"
             ],
             "length_rank_history": [
                 3,
@@ -670,19 +700,21 @@
                 2,
                 1,
                 3,
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 12,
+            "total_turns_taken": 13,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 355,
+            "base_mileage_tally": 422,
             "day_mileage_history": [
                 67,
                 79,
                 59,
                 50,
                 69,
-                31
+                31,
+                67
             ]
         }
     }
