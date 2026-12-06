@@ -647,19 +647,50 @@
                 "Grinnell"
             ]
         ],
-        "ragbraile_round_idx": 0,
+        "ragbraile_round_idx": 1,
         "ragbraile_pair": [
-            "Algona",
-            "Waverly"
+            "Ankeny",
+            "Sheldon"
         ],
-        "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 39.65,
-        "ragbraile_total_elapsed_seconds": 39.65,
-        "phase": "playing",
+        "ragbraile_completed_rounds": [
+            {
+                "round": 1,
+                "pair": [
+                    "Algona",
+                    "Waverly"
+                ],
+                "history": [
+                    "Sioux City",
+                    "Storm Lake",
+                    "Algona",
+                    "Clear Lake",
+                    "Waverly",
+                    "Decorah",
+                    "Elkader",
+                    "Guttenberg"
+                ],
+                "length_rank_history": [
+                    4,
+                    4,
+                    2,
+                    3,
+                    3,
+                    2,
+                    1
+                ],
+                "miles": 445,
+                "turns_taken": 7,
+                "elapsed_seconds": 42.47,
+                "score": 100
+            }
+        ],
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 42.47,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Elkader",
+            "town": "Guttenberg",
             "history": [
                 "Sioux City",
                 "Storm Lake",
@@ -667,7 +698,8 @@
                 "Clear Lake",
                 "Waverly",
                 "Decorah",
-                "Elkader"
+                "Elkader",
+                "Guttenberg"
             ],
             "length_rank_history": [
                 4,
@@ -675,19 +707,21 @@
                 2,
                 3,
                 3,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 419,
+            "base_mileage_tally": 445,
             "day_mileage_history": [
                 76,
                 84,
                 53,
                 78,
                 74,
-                54
+                54,
+                26
             ]
         }
     }
