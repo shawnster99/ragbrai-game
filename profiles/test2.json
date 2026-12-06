@@ -31,7 +31,7 @@
                 "Harlan"
             ]
         ],
-        "ragbraile_round_idx": 0,
+        "ragbraile_round_idx": 1,
         "completed_routes": [
             {
                 "round_num": 1,
@@ -64,8 +64,8 @@
                 "score": 100
             }
         ],
-        "round_accumulated_seconds": 30.636,
-        "phase": "round_complete",
+        "round_accumulated_seconds": 0.0,
+        "phase": "select_start_round",
         "turn_state": "move",
         "player": {
             "name": "test2",
