@@ -260,31 +260,28 @@
         ],
         "ragbraile_round_idx": 0,
         "completed_routes": [],
-        "round_accumulated_seconds": 82.835,
+        "round_accumulated_seconds": 84.481,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Forest City",
+            "town": "Estherville",
             "history": [
                 "Hawarden",
                 "Cherokee",
-                "Estherville",
-                "Forest City"
+                "Estherville"
             ],
             "length_rank_history": [
                 3,
-                4,
-                3
+                4
             ],
-            "total_turns_taken": 7,
+            "total_turns_taken": 8,
             "start_choice": "Hawarden",
             "reset_reason": null,
-            "base_mileage_tally": 234,
+            "base_mileage_tally": 157,
             "day_mileage_history": [
                 68,
-                89,
-                77
+                89
             ]
         }
     }
