@@ -291,37 +291,40 @@
                 "score": 0
             }
         ],
-        "round_accumulated_seconds": 25.839,
+        "round_accumulated_seconds": 29.197,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "shawn",
-            "town": "Bloomfield",
+            "town": "Washington",
             "history": [
                 "Onawa",
                 "Harlan",
                 "Greenfield",
                 "Indianola",
                 "Knoxville",
-                "Bloomfield"
+                "Bloomfield",
+                "Washington"
             ],
             "length_rank_history": [
                 2,
                 4,
                 2,
                 1,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 309,
+            "base_mileage_tally": 381,
             "day_mileage_history": [
                 64,
                 81,
                 57,
                 32,
-                75
+                75,
+                72
             ]
         }
     }
