@@ -653,8 +653,8 @@
             "Waverly"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 0.0,
-        "ragbraile_total_elapsed_seconds": 0.0,
+        "ragbraile_round_accumulated_seconds": 8.99,
+        "ragbraile_total_elapsed_seconds": 8.99,
         "phase": "select_starts",
         "turn_state": "move",
         "player": {
