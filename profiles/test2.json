@@ -256,29 +256,32 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 25.84,
-        "ragbraile_total_elapsed_seconds": 202.2,
+        "ragbraile_round_accumulated_seconds": 30.51,
+        "ragbraile_total_elapsed_seconds": 206.87,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Emmetsburg",
+            "town": "Webster City",
             "history": [
                 "Sioux City",
                 "Cherokee",
-                "Emmetsburg"
+                "Emmetsburg",
+                "Webster City"
             ],
             "length_rank_history": [
                 3,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 141,
+            "base_mileage_tally": 236,
             "day_mileage_history": [
                 60,
-                81
+                81,
+                95
             ]
         }
     }
