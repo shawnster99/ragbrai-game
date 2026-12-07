@@ -866,38 +866,41 @@
                 "score": 93
             }
         ],
-        "ragbraile_round_accumulated_seconds": 62.13,
-        "ragbraile_total_elapsed_seconds": 390.92,
+        "ragbraile_round_accumulated_seconds": 65.98,
+        "ragbraile_total_elapsed_seconds": 394.77,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Charles City",
+            "town": "Independence",
             "history": [
                 "Sioux City",
                 "Cherokee",
                 "Emmetsburg",
                 "Algona",
                 "Clear Lake",
-                "Charles City"
+                "Charles City",
+                "Independence"
             ],
             "length_rank_history": [
                 3,
                 3,
                 1,
                 2,
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 7,
+            "total_turns_taken": 8,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 272,
+            "base_mileage_tally": 355,
             "day_mileage_history": [
                 64,
                 80,
                 30,
                 52,
-                46
+                46,
+                83
             ]
         }
     }
