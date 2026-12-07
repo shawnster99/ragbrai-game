@@ -256,35 +256,32 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 69.5,
-        "ragbraile_total_elapsed_seconds": 245.86,
+        "ragbraile_round_accumulated_seconds": 74.96,
+        "ragbraile_total_elapsed_seconds": 251.32,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Mason City",
+            "town": "Humboldt",
             "history": [
                 "Sioux City",
                 "Cherokee",
                 "Emmetsburg",
-                "Humboldt",
-                "Mason City"
+                "Humboldt"
             ],
             "length_rank_history": [
                 3,
                 3,
-                2,
-                4
+                2
             ],
-            "total_turns_taken": 12,
+            "total_turns_taken": 13,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 286,
+            "base_mileage_tally": 201,
             "day_mileage_history": [
                 60,
                 81,
-                60,
-                85
+                60
             ]
         }
     }
