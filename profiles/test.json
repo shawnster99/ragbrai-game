@@ -866,35 +866,38 @@
                 "score": 93
             }
         ],
-        "ragbraile_round_accumulated_seconds": 58.27,
-        "ragbraile_total_elapsed_seconds": 387.06,
+        "ragbraile_round_accumulated_seconds": 62.13,
+        "ragbraile_total_elapsed_seconds": 390.92,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Clear Lake",
+            "town": "Charles City",
             "history": [
                 "Sioux City",
                 "Cherokee",
                 "Emmetsburg",
                 "Algona",
-                "Clear Lake"
+                "Clear Lake",
+                "Charles City"
             ],
             "length_rank_history": [
                 3,
                 3,
                 1,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 226,
+            "base_mileage_tally": 272,
             "day_mileage_history": [
                 64,
                 80,
                 30,
-                52
+                52,
+                46
             ]
         }
     }
