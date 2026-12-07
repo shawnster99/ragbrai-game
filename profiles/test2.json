@@ -256,26 +256,29 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 127.18,
-        "ragbraile_total_elapsed_seconds": 303.54,
+        "ragbraile_round_accumulated_seconds": 131.24,
+        "ragbraile_total_elapsed_seconds": 307.6,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Cherokee",
+            "town": "Emmetsburg",
             "history": [
                 "Orange City",
-                "Cherokee"
+                "Cherokee",
+                "Emmetsburg"
             ],
             "length_rank_history": [
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 19,
+            "total_turns_taken": 20,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 49,
+            "base_mileage_tally": 126,
             "day_mileage_history": [
-                49
+                49,
+                77
             ]
         }
     }
