@@ -805,33 +805,22 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 204.79,
-        "ragbraile_total_elapsed_seconds": 204.79,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 208.77,
+        "ragbraile_total_elapsed_seconds": 208.77,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Des Moines",
+            "town": "Onawa",
             "history": [
-                "Council Bluffs",
-                "Greenfield",
-                "Winterset",
-                "Des Moines"
+                "Onawa"
             ],
-            "length_rank_history": [
-                4,
-                1,
-                2
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 31,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player test requested a route reset.",
-            "base_mileage_tally": 171,
-            "day_mileage_history": [
-                94,
-                31,
-                46
-            ]
+            "start_choice": "Onawa",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
