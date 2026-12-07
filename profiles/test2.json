@@ -256,29 +256,32 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 131.24,
-        "ragbraile_total_elapsed_seconds": 307.6,
+        "ragbraile_round_accumulated_seconds": 136.6,
+        "ragbraile_total_elapsed_seconds": 312.96,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Emmetsburg",
+            "town": "Webster City",
             "history": [
                 "Orange City",
                 "Cherokee",
-                "Emmetsburg"
+                "Emmetsburg",
+                "Webster City"
             ],
             "length_rank_history": [
                 2,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 20,
+            "total_turns_taken": 21,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 126,
+            "base_mileage_tally": 222,
             "day_mileage_history": [
                 49,
-                77
+                77,
+                96
             ]
         }
     }
