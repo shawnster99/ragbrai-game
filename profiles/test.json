@@ -1,81 +1,86 @@
 {
     "display_name": "test",
     "completed_towns": [
+        "Emmetsburg",
+        "Pella",
+        "Bellevue",
+        "Cedar Falls",
+        "Fairfield",
+        "Sigourney",
+        "Dubuque",
+        "Cresco",
+        "Harlan",
+        "Perry",
+        "Mason City",
+        "Muscatine",
+        "Washington",
+        "Marengo",
+        "Fort Madison",
+        "Decorah",
+        "Winterset",
+        "Ankeny",
+        "Atlantic",
+        "Cedar Rapids",
+        "Anamosa",
+        "Knoxville",
+        "Sheldon",
+        "Forest City",
         "Council Bluffs",
         "Iowa City",
-        "Monticello",
         "Boone",
         "Indianola",
+        "Orange City",
+        "New Hampton",
+        "Maquoketa",
+        "Carroll",
+        "Charles City",
+        "Manchester",
+        "Osage",
+        "Guthrie Center",
+        "Cherokee",
+        "Lansing",
+        "Iowa Falls",
+        "Des Moines",
+        "Marshalltown",
+        "Estherville",
+        "Glenwood",
+        "Hawarden",
         "Red Oak",
         "Le Mars",
         "Ida Grove",
         "Fort Dodge",
-        "Humboldt",
-        "Orange City",
-        "New Hampton",
-        "Pella",
-        "Waverly",
-        "Grinnell",
-        "Cedar Falls",
-        "Ames",
-        "Fairfield",
-        "Sigourney",
-        "Carroll",
-        "Ottumwa",
-        "Charles City",
-        "Creston",
         "Missouri Valley",
-        "Dubuque",
-        "Manchester",
-        "Guttenberg",
-        "Oskaloosa",
-        "Leon",
         "Burlington",
-        "Osage",
-        "Mt Pleasant",
-        "Guthrie Center",
-        "Knoxville",
-        "Cherokee",
-        "Harlan",
         "Keokuk",
-        "Shenandoah",
-        "Algona",
-        "Perry",
-        "Mason City",
-        "Anamosa",
-        "Muscatine",
         "Davenport",
-        "Washington",
-        "Marengo",
         "Clear Lake",
-        "Fort Madison",
-        "Lansing",
-        "Iowa Falls",
         "Sioux City",
         "Greenfield",
-        "Des Moines",
         "Storm Lake",
-        "Decorah",
-        "Marshalltown",
-        "Estherville",
-        "Winterset",
-        "Ankeny",
-        "Elkader",
-        "Atlantic",
         "Milford",
         "Lake View",
-        "Glenwood",
         "Tama",
-        "Newton",
-        "Cedar Rapids",
         "Coralville",
-        "Hawarden",
+        "Newton",
         "Oelwein",
-        "Sheldon",
-        "Forest City",
-        "Onawa"
+        "Onawa",
+        "Monticello",
+        "Humboldt",
+        "Waverly",
+        "Grinnell",
+        "Ames",
+        "Ottumwa",
+        "Creston",
+        "Oskaloosa",
+        "Guttenberg",
+        "Leon",
+        "Mt Pleasant",
+        "Shenandoah",
+        "Algona",
+        "Independence",
+        "Elkader"
     ],
-    "games_finished": 17,
+    "games_finished": 18,
     "standard_wins": 5,
     "ragbraile_days_solved": [
         324,
@@ -89,7 +94,8 @@
         332,
         334,
         335,
-        340
+        340,
+        341
     ],
     "ragbraile_results": {
         "325": {
@@ -434,16 +440,121 @@
             "elapsed_seconds": 346.0,
             "score": 200,
             "total_turns_taken": 62
+        },
+        "341": {
+            "day_of_year": 341,
+            "player_name": "test",
+            "rounds": [
+                {
+                    "round": 1,
+                    "pair": [
+                        "Cedar Rapids",
+                        "Tama"
+                    ],
+                    "history": [
+                        "Onawa",
+                        "Carroll",
+                        "Boone",
+                        "Grinnell",
+                        "Tama",
+                        "Cedar Rapids",
+                        "Maquoketa",
+                        "Bellevue"
+                    ],
+                    "length_rank_history": [
+                        4,
+                        2,
+                        4,
+                        1,
+                        2,
+                        3,
+                        1
+                    ],
+                    "miles": 405,
+                    "turns_taken": 43,
+                    "elapsed_seconds": 263.89,
+                    "score": 27
+                },
+                {
+                    "round": 2,
+                    "pair": [
+                        "Forest City",
+                        "Ida Grove"
+                    ],
+                    "history": [
+                        "Le Mars",
+                        "Ida Grove",
+                        "Fort Dodge",
+                        "Forest City",
+                        "Charles City",
+                        "Cresco",
+                        "Decorah",
+                        "Lansing"
+                    ],
+                    "length_rank_history": [
+                        3,
+                        4,
+                        4,
+                        3,
+                        2,
+                        1,
+                        1
+                    ],
+                    "miles": 453,
+                    "turns_taken": 7,
+                    "elapsed_seconds": 64.9,
+                    "score": 93
+                },
+                {
+                    "round": 3,
+                    "pair": [
+                        "Charles City",
+                        "Cherokee"
+                    ],
+                    "history": [
+                        "Sioux City",
+                        "Cherokee",
+                        "Emmetsburg",
+                        "Algona",
+                        "Clear Lake",
+                        "Charles City",
+                        "Independence",
+                        "Guttenberg"
+                    ],
+                    "length_rank_history": [
+                        3,
+                        3,
+                        1,
+                        2,
+                        1,
+                        4,
+                        4
+                    ],
+                    "miles": 434,
+                    "turns_taken": 9,
+                    "elapsed_seconds": 69.61,
+                    "score": 92
+                }
+            ],
+            "miles": 1292,
+            "round_miles": [
+                405,
+                453,
+                434
+            ],
+            "elapsed_seconds": 398.4,
+            "score": 212,
+            "total_turns_taken": 59
         }
     },
     "best_score": 90,
     "total_score_sum": 347,
-    "best_ragbraile_score": 200,
-    "ragbraile_score_sum": 712,
-    "ragbraile_completions_count": 11,
-    "total_miles_ridden": 8337,
-    "current_streak": 1,
-    "last_solved_date": "2026-12-06",
+    "best_ragbraile_score": 212,
+    "ragbraile_score_sum": 924,
+    "ragbraile_completions_count": 12,
+    "total_miles_ridden": 9629,
+    "current_streak": 2,
+    "last_solved_date": "2026-12-07",
     "recent_routes": [
         {
             "date": "2026-11-20",
@@ -780,128 +891,46 @@
                 "Dubuque"
             ],
             "extra": " \u2014 Score: 200/300"
-        }
-    ],
-    "active_ragbraile": {
-        "saved_at": "2026-12-07 08:49",
-        "day_of_year": 341,
-        "ragbraile_rounds": [
-            [
-                "Cedar Rapids",
-                "Tama"
+        },
+        {
+            "date": "2026-12-07",
+            "mode": "RAGBRAILE (Day 341)",
+            "start": "Onawa",
+            "end": "Guttenberg",
+            "miles": 1292,
+            "round_miles": [
+                405,
+                453,
+                434
             ],
-            [
-                "Forest City",
-                "Ida Grove"
-            ],
-            [
-                "Charles City",
-                "Cherokee"
-            ]
-        ],
-        "ragbraile_round_idx": 2,
-        "ragbraile_pair": [
-            "Charles City",
-            "Cherokee"
-        ],
-        "ragbraile_completed_rounds": [
-            {
-                "round": 1,
-                "pair": [
-                    "Cedar Rapids",
-                    "Tama"
-                ],
-                "history": [
-                    "Onawa",
-                    "Carroll",
-                    "Boone",
-                    "Grinnell",
-                    "Tama",
-                    "Cedar Rapids",
-                    "Maquoketa",
-                    "Bellevue"
-                ],
-                "length_rank_history": [
-                    4,
-                    2,
-                    4,
-                    1,
-                    2,
-                    3,
-                    1
-                ],
-                "miles": 405,
-                "turns_taken": 43,
-                "elapsed_seconds": 263.89,
-                "score": 27
-            },
-            {
-                "round": 2,
-                "pair": [
-                    "Forest City",
-                    "Ida Grove"
-                ],
-                "history": [
-                    "Le Mars",
-                    "Ida Grove",
-                    "Fort Dodge",
-                    "Forest City",
-                    "Charles City",
-                    "Cresco",
-                    "Decorah",
-                    "Lansing"
-                ],
-                "length_rank_history": [
-                    3,
-                    4,
-                    4,
-                    3,
-                    2,
-                    1,
-                    1
-                ],
-                "miles": 453,
-                "turns_taken": 7,
-                "elapsed_seconds": 64.9,
-                "score": 93
-            }
-        ],
-        "ragbraile_round_accumulated_seconds": 65.98,
-        "ragbraile_total_elapsed_seconds": 394.77,
-        "phase": "playing",
-        "turn_state": "move",
-        "player": {
-            "name": "test",
-            "town": "Independence",
             "history": [
+                "Onawa",
+                "Carroll",
+                "Boone",
+                "Grinnell",
+                "Tama",
+                "Cedar Rapids",
+                "Maquoketa",
+                "Bellevue",
+                "Le Mars",
+                "Ida Grove",
+                "Fort Dodge",
+                "Forest City",
+                "Charles City",
+                "Cresco",
+                "Decorah",
+                "Lansing",
                 "Sioux City",
                 "Cherokee",
                 "Emmetsburg",
                 "Algona",
                 "Clear Lake",
                 "Charles City",
-                "Independence"
+                "Independence",
+                "Guttenberg"
             ],
-            "length_rank_history": [
-                3,
-                3,
-                1,
-                2,
-                1,
-                4
-            ],
-            "total_turns_taken": 8,
-            "start_choice": "Sioux City",
-            "reset_reason": null,
-            "base_mileage_tally": 355,
-            "day_mileage_history": [
-                64,
-                80,
-                30,
-                52,
-                46,
-                83
-            ]
+            "extra": " \u2014 Score: 212/300"
         }
-    }
+    ],
+    "active_ragbraile": null
 }
