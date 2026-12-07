@@ -783,7 +783,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-07 08:48",
+        "saved_at": "2026-12-07 08:49",
         "day_of_year": 341,
         "ragbraile_rounds": [
             [
@@ -866,14 +866,16 @@
                 "score": 93
             }
         ],
-        "ragbraile_round_accumulated_seconds": 24.0,
-        "ragbraile_total_elapsed_seconds": 352.79,
-        "phase": "select_starts",
+        "ragbraile_round_accumulated_seconds": 27.0,
+        "ragbraile_total_elapsed_seconds": 355.79,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": null,
-            "history": [],
+            "town": "Sioux City",
+            "history": [
+                "Sioux City"
+            ],
             "length_rank_history": [],
             "total_turns_taken": 0,
             "start_choice": "Sioux City",
