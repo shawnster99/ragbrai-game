@@ -256,29 +256,32 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 34.48,
-        "ragbraile_total_elapsed_seconds": 210.84,
+        "ragbraile_round_accumulated_seconds": 37.67,
+        "ragbraile_total_elapsed_seconds": 214.03,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Emmetsburg",
+            "town": "Humboldt",
             "history": [
                 "Sioux City",
                 "Cherokee",
-                "Emmetsburg"
+                "Emmetsburg",
+                "Humboldt"
             ],
             "length_rank_history": [
                 3,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 141,
+            "base_mileage_tally": 201,
             "day_mileage_history": [
                 60,
-                81
+                81,
+                60
             ]
         }
     }
