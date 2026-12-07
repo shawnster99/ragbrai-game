@@ -805,35 +805,38 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 225.21,
-        "ragbraile_total_elapsed_seconds": 225.21,
+        "ragbraile_round_accumulated_seconds": 227.9,
+        "ragbraile_total_elapsed_seconds": 227.9,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Grinnell",
+            "town": "Tama",
             "history": [
                 "Onawa",
                 "Harlan",
                 "Carroll",
                 "Boone",
-                "Grinnell"
+                "Grinnell",
+                "Tama"
             ],
             "length_rank_history": [
                 2,
                 3,
                 2,
-                4
+                4,
+                1
             ],
-            "total_turns_taken": 35,
+            "total_turns_taken": 36,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 278,
+            "base_mileage_tally": 311,
             "day_mileage_history": [
                 65,
                 62,
                 63,
-                88
+                88,
+                33
             ]
         }
     }
