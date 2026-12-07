@@ -805,39 +805,22 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 234.8,
-        "ragbraile_total_elapsed_seconds": 234.8,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 241.45,
+        "ragbraile_total_elapsed_seconds": 241.45,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Tama",
+            "town": "Onawa",
             "history": [
-                "Onawa",
-                "Harlan",
-                "Carroll",
-                "Boone",
-                "Grinnell",
-                "Tama"
+                "Onawa"
             ],
-            "length_rank_history": [
-                2,
-                3,
-                2,
-                4,
-                1
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 36,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player test requested a route reset.",
-            "base_mileage_tally": 311,
-            "day_mileage_history": [
-                65,
-                62,
-                63,
-                88,
-                33
-            ]
+            "start_choice": "Onawa",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
