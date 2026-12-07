@@ -256,38 +256,35 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 173.84,
-        "ragbraile_total_elapsed_seconds": 350.2,
+        "ragbraile_round_accumulated_seconds": 178.92,
+        "ragbraile_total_elapsed_seconds": 355.28,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Charles City",
+            "town": "Iowa Falls",
             "history": [
                 "Orange City",
                 "Cherokee",
                 "Emmetsburg",
                 "Webster City",
-                "Iowa Falls",
-                "Charles City"
+                "Iowa Falls"
             ],
             "length_rank_history": [
                 2,
                 3,
                 4,
-                1,
-                3
+                1
             ],
-            "total_turns_taken": 29,
+            "total_turns_taken": 30,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 336,
+            "base_mileage_tally": 259,
             "day_mileage_history": [
                 49,
                 77,
                 96,
-                37,
-                77
+                37
             ]
         }
     }
