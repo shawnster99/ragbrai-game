@@ -838,43 +838,18 @@
         ],
         "ragbraile_round_accumulated_seconds": 0.0,
         "ragbraile_total_elapsed_seconds": 263.89,
-        "phase": "ragbraile_round_complete",
+        "phase": "select_starts",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Bellevue",
-            "history": [
-                "Onawa",
-                "Carroll",
-                "Boone",
-                "Grinnell",
-                "Tama",
-                "Cedar Rapids",
-                "Maquoketa",
-                "Bellevue"
-            ],
-            "length_rank_history": [
-                4,
-                2,
-                4,
-                1,
-                2,
-                3,
-                1
-            ],
-            "total_turns_taken": 43,
-            "start_choice": "Onawa",
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 405,
-            "day_mileage_history": [
-                75,
-                61,
-                89,
-                32,
-                53,
-                68,
-                27
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
