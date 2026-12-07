@@ -256,42 +256,22 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 111.44,
-        "ragbraile_total_elapsed_seconds": 287.8,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 122.1,
+        "ragbraile_total_elapsed_seconds": 298.46,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Cresco",
+            "town": "Orange City",
             "history": [
-                "Sioux City",
-                "Cherokee",
-                "Emmetsburg",
-                "Humboldt",
-                "Mason City",
-                "Charles City",
-                "Cresco"
+                "Orange City"
             ],
-            "length_rank_history": [
-                3,
-                3,
-                2,
-                4,
-                1,
-                2
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 18,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player test2 requested a route reset.",
-            "base_mileage_tally": 378,
-            "day_mileage_history": [
-                60,
-                81,
-                55,
-                89,
-                36,
-                57
-            ]
+            "start_choice": "Orange City",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
