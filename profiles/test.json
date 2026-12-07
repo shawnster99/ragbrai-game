@@ -805,29 +805,32 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 156.07,
-        "ragbraile_total_elapsed_seconds": 156.07,
+        "ragbraile_round_accumulated_seconds": 161.07,
+        "ragbraile_total_elapsed_seconds": 161.07,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Winterset",
+            "town": "Des Moines",
             "history": [
                 "Council Bluffs",
                 "Greenfield",
-                "Winterset"
+                "Winterset",
+                "Des Moines"
             ],
             "length_rank_history": [
                 4,
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 26,
+            "total_turns_taken": 27,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 125,
+            "base_mileage_tally": 169,
             "day_mileage_history": [
                 94,
-                31
+                31,
+                44
             ]
         }
     }
