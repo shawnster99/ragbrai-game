@@ -866,26 +866,29 @@
                 "score": 93
             }
         ],
-        "ragbraile_round_accumulated_seconds": 30.71,
-        "ragbraile_total_elapsed_seconds": 359.5,
+        "ragbraile_round_accumulated_seconds": 34.91,
+        "ragbraile_total_elapsed_seconds": 363.7,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Cherokee",
+            "town": "Lake View",
             "history": [
                 "Sioux City",
-                "Cherokee"
+                "Cherokee",
+                "Lake View"
             ],
             "length_rank_history": [
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 64,
+            "base_mileage_tally": 127,
             "day_mileage_history": [
-                64
+                64,
+                63
             ]
         }
     }
