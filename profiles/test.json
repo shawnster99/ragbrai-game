@@ -836,29 +836,32 @@
                 "score": 27
             }
         ],
-        "ragbraile_round_accumulated_seconds": 49.93,
-        "ragbraile_total_elapsed_seconds": 313.82,
+        "ragbraile_round_accumulated_seconds": 53.61,
+        "ragbraile_total_elapsed_seconds": 317.5,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Fort Dodge",
+            "town": "Forest City",
             "history": [
                 "Le Mars",
                 "Ida Grove",
-                "Fort Dodge"
+                "Fort Dodge",
+                "Forest City"
             ],
             "length_rank_history": [
                 3,
+                4,
                 4
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Le Mars",
             "reset_reason": null,
-            "base_mileage_tally": 162,
+            "base_mileage_tally": 251,
             "day_mileage_history": [
                 75,
-                87
+                87,
+                89
             ]
         }
     }
