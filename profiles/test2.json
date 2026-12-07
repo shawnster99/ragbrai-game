@@ -195,39 +195,22 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 86.51,
-        "ragbraile_total_elapsed_seconds": 86.51,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 92.38,
+        "ragbraile_total_elapsed_seconds": 92.38,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Grinnell",
+            "town": "Onawa",
             "history": [
-                "Sioux City",
-                "Storm Lake",
-                "Lake View",
-                "Guthrie Center",
-                "Boone",
-                "Grinnell"
+                "Onawa"
             ],
-            "length_rank_history": [
-                4,
-                1,
-                3,
-                3,
-                4
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 17,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player test2 requested a route reset.",
-            "base_mileage_tally": 352,
-            "day_mileage_history": [
-                80,
-                39,
-                78,
-                65,
-                90
-            ]
+            "start_choice": "Onawa",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
