@@ -783,7 +783,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-07 08:45",
+        "saved_at": "2026-12-07 08:46",
         "day_of_year": 341,
         "ragbraile_rounds": [
             [
@@ -805,8 +805,8 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 182.04,
-        "ragbraile_total_elapsed_seconds": 182.04,
+        "ragbraile_round_accumulated_seconds": 200.42,
+        "ragbraile_total_elapsed_seconds": 200.42,
         "phase": "playing",
         "turn_state": "move",
         "player": {
