@@ -799,10 +799,10 @@
                 "Cherokee"
             ]
         ],
-        "ragbraile_round_idx": 1,
+        "ragbraile_round_idx": 2,
         "ragbraile_pair": [
-            "Forest City",
-            "Ida Grove"
+            "Charles City",
+            "Cherokee"
         ],
         "ragbraile_completed_rounds": [
             {
@@ -834,15 +834,45 @@
                 "turns_taken": 43,
                 "elapsed_seconds": 263.89,
                 "score": 27
+            },
+            {
+                "round": 2,
+                "pair": [
+                    "Forest City",
+                    "Ida Grove"
+                ],
+                "history": [
+                    "Le Mars",
+                    "Ida Grove",
+                    "Fort Dodge",
+                    "Forest City",
+                    "Charles City",
+                    "Cresco",
+                    "Decorah",
+                    "Lansing"
+                ],
+                "length_rank_history": [
+                    3,
+                    4,
+                    4,
+                    3,
+                    2,
+                    1,
+                    1
+                ],
+                "miles": 453,
+                "turns_taken": 7,
+                "elapsed_seconds": 64.9,
+                "score": 93
             }
         ],
-        "ragbraile_round_accumulated_seconds": 62.17,
-        "ragbraile_total_elapsed_seconds": 326.06,
-        "phase": "playing",
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 328.79,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Decorah",
+            "town": "Lansing",
             "history": [
                 "Le Mars",
                 "Ida Grove",
@@ -850,7 +880,8 @@
                 "Forest City",
                 "Charles City",
                 "Cresco",
-                "Decorah"
+                "Decorah",
+                "Lansing"
             ],
             "length_rank_history": [
                 3,
@@ -858,19 +889,21 @@
                 4,
                 3,
                 2,
+                1,
                 1
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Le Mars",
             "reset_reason": null,
-            "base_mileage_tally": 408,
+            "base_mileage_tally": 453,
             "day_mileage_history": [
                 75,
                 87,
                 89,
                 73,
                 55,
-                29
+                29,
+                45
             ]
         }
     }
