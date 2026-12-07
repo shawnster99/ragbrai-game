@@ -226,9 +226,9 @@
                 "score": 76
             }
         ],
-        "ragbraile_round_accumulated_seconds": 6.42,
-        "ragbraile_total_elapsed_seconds": 124.66,
-        "phase": "playing",
+        "ragbraile_round_accumulated_seconds": 11.78,
+        "ragbraile_total_elapsed_seconds": 130.02,
+        "phase": "select_start_single",
         "turn_state": "move",
         "player": {
             "name": "test2",
@@ -238,8 +238,8 @@
             ],
             "length_rank_history": [],
             "total_turns_taken": 0,
-            "start_choice": "Hawarden",
-            "reset_reason": null,
+            "start_choice": "Sioux City",
+            "reset_reason": "Player test2 requested a route reset.",
             "base_mileage_tally": 0,
             "day_mileage_history": []
         }
