@@ -226,22 +226,27 @@
                 "score": 76
             }
         ],
-        "ragbraile_round_accumulated_seconds": 18.64,
-        "ragbraile_total_elapsed_seconds": 136.88,
+        "ragbraile_round_accumulated_seconds": 23.11,
+        "ragbraile_total_elapsed_seconds": 141.35,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Le Mars",
+            "town": "Ida Grove",
             "history": [
-                "Le Mars"
+                "Le Mars",
+                "Ida Grove"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 0,
+            "length_rank_history": [
+                3
+            ],
+            "total_turns_taken": 1,
             "start_choice": "Le Mars",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 77,
+            "day_mileage_history": [
+                77
+            ]
         }
     }
 }
