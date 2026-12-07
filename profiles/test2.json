@@ -195,26 +195,29 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 12.64,
-        "ragbraile_total_elapsed_seconds": 12.64,
+        "ragbraile_round_accumulated_seconds": 19.01,
+        "ragbraile_total_elapsed_seconds": 19.01,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Storm Lake",
+            "town": "Carroll",
             "history": [
                 "Sioux City",
-                "Storm Lake"
+                "Storm Lake",
+                "Carroll"
             ],
             "length_rank_history": [
-                4
+                4,
+                2
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 80,
+            "base_mileage_tally": 146,
             "day_mileage_history": [
-                80
+                80,
+                66
             ]
         }
     }
