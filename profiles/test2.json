@@ -256,32 +256,35 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 144.72,
-        "ragbraile_total_elapsed_seconds": 321.08,
+        "ragbraile_round_accumulated_seconds": 148.83,
+        "ragbraile_total_elapsed_seconds": 325.19,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Webster City",
+            "town": "Iowa Falls",
             "history": [
                 "Orange City",
                 "Cherokee",
                 "Emmetsburg",
-                "Webster City"
+                "Webster City",
+                "Iowa Falls"
             ],
             "length_rank_history": [
                 2,
                 3,
-                4
+                4,
+                1
             ],
-            "total_turns_taken": 23,
+            "total_turns_taken": 24,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 222,
+            "base_mileage_tally": 259,
             "day_mileage_history": [
                 49,
                 77,
-                96
+                96,
+                37
             ]
         }
     }
