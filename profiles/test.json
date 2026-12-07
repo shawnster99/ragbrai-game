@@ -836,38 +836,41 @@
                 "score": 27
             }
         ],
-        "ragbraile_round_accumulated_seconds": 59.22,
-        "ragbraile_total_elapsed_seconds": 323.11,
+        "ragbraile_round_accumulated_seconds": 62.17,
+        "ragbraile_total_elapsed_seconds": 326.06,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Cresco",
+            "town": "Decorah",
             "history": [
                 "Le Mars",
                 "Ida Grove",
                 "Fort Dodge",
                 "Forest City",
                 "Charles City",
-                "Cresco"
+                "Cresco",
+                "Decorah"
             ],
             "length_rank_history": [
                 3,
                 4,
                 4,
                 3,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Le Mars",
             "reset_reason": null,
-            "base_mileage_tally": 379,
+            "base_mileage_tally": 408,
             "day_mileage_history": [
                 75,
                 87,
                 89,
                 73,
-                55
+                55,
+                29
             ]
         }
     }
