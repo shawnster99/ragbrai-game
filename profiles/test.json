@@ -783,7 +783,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-07 08:44",
+        "saved_at": "2026-12-07 08:45",
         "day_of_year": 341,
         "ragbraile_rounds": [
             [
@@ -805,42 +805,22 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 125.27,
-        "ragbraile_total_elapsed_seconds": 125.27,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 137.0,
+        "ragbraile_total_elapsed_seconds": 137.0,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Cedar Rapids",
+            "town": "Council Bluffs",
             "history": [
-                "Sioux City",
-                "Storm Lake",
-                "Carroll",
-                "Ankeny",
-                "Grinnell",
-                "Tama",
-                "Cedar Rapids"
+                "Council Bluffs"
             ],
-            "length_rank_history": [
-                4,
-                2,
-                4,
-                3,
-                1,
-                2
-            ],
+            "length_rank_history": [],
             "total_turns_taken": 22,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player test requested a route reset.",
-            "base_mileage_tally": 395,
-            "day_mileage_history": [
-                80,
-                66,
-                95,
-                62,
-                34,
-                58
-            ]
+            "start_choice": "Council Bluffs",
+            "reset_reason": null,
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
