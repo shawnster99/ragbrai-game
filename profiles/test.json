@@ -868,43 +868,18 @@
         ],
         "ragbraile_round_accumulated_seconds": 0.0,
         "ragbraile_total_elapsed_seconds": 328.79,
-        "phase": "ragbraile_round_complete",
+        "phase": "select_starts",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Lansing",
-            "history": [
-                "Le Mars",
-                "Ida Grove",
-                "Fort Dodge",
-                "Forest City",
-                "Charles City",
-                "Cresco",
-                "Decorah",
-                "Lansing"
-            ],
-            "length_rank_history": [
-                3,
-                4,
-                4,
-                3,
-                2,
-                1,
-                1
-            ],
-            "total_turns_taken": 7,
-            "start_choice": "Le Mars",
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 453,
-            "day_mileage_history": [
-                75,
-                87,
-                89,
-                73,
-                55,
-                29,
-                45
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
