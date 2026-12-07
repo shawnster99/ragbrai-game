@@ -805,29 +805,26 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 145.83,
-        "ragbraile_total_elapsed_seconds": 145.83,
+        "ragbraile_round_accumulated_seconds": 151.39,
+        "ragbraile_total_elapsed_seconds": 151.39,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Indianola",
+            "town": "Greenfield",
             "history": [
                 "Council Bluffs",
-                "Greenfield",
-                "Indianola"
+                "Greenfield"
             ],
             "length_rank_history": [
-                4,
-                2
+                4
             ],
-            "total_turns_taken": 24,
+            "total_turns_taken": 25,
             "start_choice": "Council Bluffs",
             "reset_reason": null,
-            "base_mileage_tally": 150,
+            "base_mileage_tally": 94,
             "day_mileage_history": [
-                94,
-                56
+                94
             ]
         }
     }
