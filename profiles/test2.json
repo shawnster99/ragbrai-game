@@ -256,38 +256,41 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 162.73,
-        "ragbraile_total_elapsed_seconds": 339.09,
+        "ragbraile_round_accumulated_seconds": 168.47,
+        "ragbraile_total_elapsed_seconds": 344.83,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Charles City",
+            "town": "Cresco",
             "history": [
                 "Orange City",
                 "Cherokee",
                 "Emmetsburg",
                 "Webster City",
                 "Iowa Falls",
-                "Charles City"
+                "Charles City",
+                "Cresco"
             ],
             "length_rank_history": [
                 2,
                 3,
                 4,
                 1,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 27,
+            "total_turns_taken": 28,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 336,
+            "base_mileage_tally": 390,
             "day_mileage_history": [
                 49,
                 77,
                 96,
                 37,
-                77
+                77,
+                54
             ]
         }
     }
