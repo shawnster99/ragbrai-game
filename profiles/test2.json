@@ -256,20 +256,20 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 15.8,
-        "ragbraile_total_elapsed_seconds": 192.16,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 18.56,
+        "ragbraile_total_elapsed_seconds": 194.92,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Le Mars",
+            "town": "Sioux City",
             "history": [
-                "Le Mars"
+                "Sioux City"
             ],
             "length_rank_history": [],
             "total_turns_taken": 0,
             "start_choice": "Sioux City",
-            "reset_reason": "Player test2 requested a route reset.",
+            "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
         }
