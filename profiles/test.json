@@ -805,38 +805,41 @@
             "Tama"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 33.93,
-        "ragbraile_total_elapsed_seconds": 33.93,
+        "ragbraile_round_accumulated_seconds": 37.07,
+        "ragbraile_total_elapsed_seconds": 37.07,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Tama",
+            "town": "Cedar Rapids",
             "history": [
                 "Onawa",
                 "Harlan",
                 "Greenfield",
                 "Ankeny",
                 "Grinnell",
-                "Tama"
+                "Tama",
+                "Cedar Rapids"
             ],
             "length_rank_history": [
                 2,
                 4,
                 4,
                 3,
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 321,
+            "base_mileage_tally": 374,
             "day_mileage_history": [
                 67,
                 78,
                 79,
                 63,
-                34
+                34,
+                53
             ]
         }
     }
