@@ -189,19 +189,50 @@
                 "Cherokee"
             ]
         ],
-        "ragbraile_round_idx": 0,
+        "ragbraile_round_idx": 1,
         "ragbraile_pair": [
-            "Cedar Rapids",
-            "Tama"
+            "Forest City",
+            "Ida Grove"
         ],
-        "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 115.52,
-        "ragbraile_total_elapsed_seconds": 115.52,
-        "phase": "playing",
+        "ragbraile_completed_rounds": [
+            {
+                "round": 1,
+                "pair": [
+                    "Cedar Rapids",
+                    "Tama"
+                ],
+                "history": [
+                    "Onawa",
+                    "Carroll",
+                    "Boone",
+                    "Grinnell",
+                    "Tama",
+                    "Cedar Rapids",
+                    "Maquoketa",
+                    "Bellevue"
+                ],
+                "length_rank_history": [
+                    4,
+                    2,
+                    4,
+                    1,
+                    2,
+                    3,
+                    1
+                ],
+                "miles": 409,
+                "turns_taken": 24,
+                "elapsed_seconds": 118.24,
+                "score": 76
+            }
+        ],
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 118.24,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Maquoketa",
+            "town": "Bellevue",
             "history": [
                 "Onawa",
                 "Carroll",
@@ -209,7 +240,8 @@
                 "Grinnell",
                 "Tama",
                 "Cedar Rapids",
-                "Maquoketa"
+                "Maquoketa",
+                "Bellevue"
             ],
             "length_rank_history": [
                 4,
@@ -217,19 +249,21 @@
                 4,
                 1,
                 2,
-                3
+                3,
+                1
             ],
-            "total_turns_taken": 23,
+            "total_turns_taken": 24,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 382,
+            "base_mileage_tally": 409,
             "day_mileage_history": [
                 78,
                 62,
                 85,
                 33,
                 57,
-                67
+                67,
+                27
             ]
         }
     }
