@@ -949,10 +949,10 @@
                 "Pella"
             ]
         ],
-        "ragbraile_round_idx": 1,
+        "ragbraile_round_idx": 2,
         "ragbraile_pair": [
-            "Greenfield",
-            "Newton"
+            "Leon",
+            "Pella"
         ],
         "ragbraile_completed_rounds": [
             {
@@ -984,15 +984,45 @@
                 "turns_taken": 7,
                 "elapsed_seconds": 35.08,
                 "score": 100
+            },
+            {
+                "round": 2,
+                "pair": [
+                    "Greenfield",
+                    "Newton"
+                ],
+                "history": [
+                    "Glenwood",
+                    "Atlantic",
+                    "Greenfield",
+                    "Ankeny",
+                    "Newton",
+                    "Oskaloosa",
+                    "Fairfield",
+                    "Burlington"
+                ],
+                "length_rank_history": [
+                    4,
+                    1,
+                    4,
+                    1,
+                    2,
+                    3,
+                    3
+                ],
+                "miles": 409,
+                "turns_taken": 19,
+                "elapsed_seconds": 147.43,
+                "score": 66
             }
         ],
-        "ragbraile_round_accumulated_seconds": 143.82,
-        "ragbraile_total_elapsed_seconds": 178.9,
-        "phase": "playing",
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 182.51,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Fairfield",
+            "town": "Burlington",
             "history": [
                 "Glenwood",
                 "Atlantic",
@@ -1000,7 +1030,8 @@
                 "Ankeny",
                 "Newton",
                 "Oskaloosa",
-                "Fairfield"
+                "Fairfield",
+                "Burlington"
             ],
             "length_rank_history": [
                 4,
@@ -1008,19 +1039,21 @@
                 4,
                 1,
                 2,
+                3,
                 3
             ],
-            "total_turns_taken": 18,
+            "total_turns_taken": 19,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 350,
+            "base_mileage_tally": 409,
             "day_mileage_history": [
                 69,
                 50,
                 79,
                 40,
                 50,
-                62
+                62,
+                59
             ]
         }
     }
