@@ -986,32 +986,29 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 124.61,
-        "ragbraile_total_elapsed_seconds": 159.69,
+        "ragbraile_round_accumulated_seconds": 127.96,
+        "ragbraile_total_elapsed_seconds": 163.04,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Indianola",
+            "town": "Greenfield",
             "history": [
                 "Glenwood",
                 "Atlantic",
-                "Greenfield",
-                "Indianola"
+                "Greenfield"
             ],
             "length_rank_history": [
                 4,
-                1,
-                2
+                1
             ],
-            "total_turns_taken": 13,
+            "total_turns_taken": 14,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 177,
+            "base_mileage_tally": 119,
             "day_mileage_history": [
                 69,
-                50,
-                58
+                50
             ]
         }
     }
