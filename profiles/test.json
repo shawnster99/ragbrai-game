@@ -986,29 +986,26 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 38.1,
-        "ragbraile_total_elapsed_seconds": 73.18,
+        "ragbraile_round_accumulated_seconds": 41.95,
+        "ragbraile_total_elapsed_seconds": 77.03,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Guthrie Center",
+            "town": "Lake View",
             "history": [
                 "Onawa",
-                "Lake View",
-                "Guthrie Center"
+                "Lake View"
             ],
             "length_rank_history": [
-                3,
                 3
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 149,
+            "base_mileage_tally": 73,
             "day_mileage_history": [
-                73,
-                76
+                73
             ]
         }
     }
