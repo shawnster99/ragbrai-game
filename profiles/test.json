@@ -986,38 +986,41 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 139.16,
-        "ragbraile_total_elapsed_seconds": 174.24,
+        "ragbraile_round_accumulated_seconds": 143.82,
+        "ragbraile_total_elapsed_seconds": 178.9,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Oskaloosa",
+            "town": "Fairfield",
             "history": [
                 "Glenwood",
                 "Atlantic",
                 "Greenfield",
                 "Ankeny",
                 "Newton",
-                "Oskaloosa"
+                "Oskaloosa",
+                "Fairfield"
             ],
             "length_rank_history": [
                 4,
                 1,
                 4,
                 1,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 17,
+            "total_turns_taken": 18,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 288,
+            "base_mileage_tally": 350,
             "day_mileage_history": [
                 69,
                 50,
                 79,
                 40,
-                50
+                50,
+                62
             ]
         }
     }
