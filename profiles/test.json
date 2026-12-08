@@ -1016,32 +1016,35 @@
                 "score": 66
             }
         ],
-        "ragbraile_round_accumulated_seconds": 19.17,
-        "ragbraile_total_elapsed_seconds": 201.68,
+        "ragbraile_round_accumulated_seconds": 23.08,
+        "ragbraile_total_elapsed_seconds": 205.59,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Leon",
+            "town": "Pella",
             "history": [
                 "Glenwood",
                 "Clarinda",
                 "Creston",
-                "Leon"
+                "Leon",
+                "Pella"
             ],
             "length_rank_history": [
                 3,
                 3,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 3,
+            "total_turns_taken": 4,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 180,
+            "base_mileage_tally": 268,
             "day_mileage_history": [
                 60,
                 59,
-                61
+                61,
+                88
             ]
         }
     }
