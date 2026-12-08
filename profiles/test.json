@@ -986,20 +986,20 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 45.98,
-        "ragbraile_total_elapsed_seconds": 81.06,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 51.84,
+        "ragbraile_total_elapsed_seconds": 86.92,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Onawa",
+            "town": "Missouri Valley",
             "history": [
-                "Onawa"
+                "Missouri Valley"
             ],
             "length_rank_history": [],
             "total_turns_taken": 8,
-            "start_choice": "Sioux City",
-            "reset_reason": "Player test requested a route reset.",
+            "start_choice": "Missouri Valley",
+            "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
         }
