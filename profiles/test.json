@@ -1016,29 +1016,32 @@
                 "score": 66
             }
         ],
-        "ragbraile_round_accumulated_seconds": 15.85,
-        "ragbraile_total_elapsed_seconds": 198.36,
+        "ragbraile_round_accumulated_seconds": 19.17,
+        "ragbraile_total_elapsed_seconds": 201.68,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Creston",
+            "town": "Leon",
             "history": [
                 "Glenwood",
                 "Clarinda",
-                "Creston"
+                "Creston",
+                "Leon"
             ],
             "length_rank_history": [
                 3,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 119,
+            "base_mileage_tally": 180,
             "day_mileage_history": [
                 60,
-                59
+                59,
+                61
             ]
         }
     }
