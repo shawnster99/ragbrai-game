@@ -955,29 +955,32 @@
             "Red Oak"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 14.88,
-        "ragbraile_total_elapsed_seconds": 14.88,
+        "ragbraile_round_accumulated_seconds": 21.76,
+        "ragbraile_total_elapsed_seconds": 21.76,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Creston",
+            "town": "Des Moines",
             "history": [
                 "Glenwood",
                 "Red Oak",
-                "Creston"
+                "Creston",
+                "Des Moines"
             ],
             "length_rank_history": [
                 1,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 90,
+            "base_mileage_tally": 168,
             "day_mileage_history": [
                 36,
-                54
+                54,
+                78
             ]
         }
     }
