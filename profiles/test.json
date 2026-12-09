@@ -1097,19 +1097,50 @@
                 "Iowa Falls"
             ]
         ],
-        "ragbraile_round_idx": 0,
+        "ragbraile_round_idx": 1,
         "ragbraile_pair": [
-            "Boone",
-            "Cedar Falls"
+            "Decorah",
+            "Estherville"
         ],
-        "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 30.72,
-        "ragbraile_total_elapsed_seconds": 30.72,
-        "phase": "playing",
+        "ragbraile_completed_rounds": [
+            {
+                "round": 1,
+                "pair": [
+                    "Boone",
+                    "Cedar Falls"
+                ],
+                "history": [
+                    "Onawa",
+                    "Harlan",
+                    "Guthrie Center",
+                    "Boone",
+                    "Iowa Falls",
+                    "Cedar Falls",
+                    "Monticello",
+                    "Davenport"
+                ],
+                "length_rank_history": [
+                    2,
+                    2,
+                    3,
+                    3,
+                    1,
+                    4,
+                    4
+                ],
+                "miles": 472,
+                "turns_taken": 7,
+                "elapsed_seconds": 34.55,
+                "score": 100
+            }
+        ],
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 34.55,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Monticello",
+            "town": "Davenport",
             "history": [
                 "Onawa",
                 "Harlan",
@@ -1117,7 +1148,8 @@
                 "Boone",
                 "Iowa Falls",
                 "Cedar Falls",
-                "Monticello"
+                "Monticello",
+                "Davenport"
             ],
             "length_rank_history": [
                 2,
@@ -1125,19 +1157,21 @@
                 3,
                 3,
                 1,
+                4,
                 4
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 390,
+            "base_mileage_tally": 472,
             "day_mileage_history": [
                 64,
                 50,
                 67,
                 71,
                 54,
-                84
+                84,
+                82
             ]
         }
     }
