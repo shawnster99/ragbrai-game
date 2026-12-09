@@ -1164,9 +1164,9 @@
                 "score": 82
             }
         ],
-        "ragbraile_round_accumulated_seconds": 10.54,
-        "ragbraile_total_elapsed_seconds": 144.81,
-        "phase": "playing",
+        "ragbraile_round_accumulated_seconds": 22.45,
+        "ragbraile_total_elapsed_seconds": 156.72,
+        "phase": "select_start_single",
         "turn_state": "move",
         "player": {
             "name": "test",
@@ -1177,7 +1177,7 @@
             "length_rank_history": [],
             "total_turns_taken": 0,
             "start_choice": "Sioux City",
-            "reset_reason": null,
+            "reset_reason": "Player test requested a route reset.",
             "base_mileage_tally": 0,
             "day_mileage_history": []
         }
