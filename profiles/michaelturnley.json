@@ -14,36 +14,5 @@
     "current_streak": 0,
     "last_solved_date": null,
     "recent_routes": [],
-    "active_ragbraile": {
-        "saved_at": "2026-12-01 14:02",
-        "day_of_year": 335,
-        "ragbraile_pair": [
-            "Harlan",
-            "Leon"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "michaelturnley",
-            "town": "Greenfield",
-            "history": [
-                "Onawa",
-                "Harlan",
-                "Greenfield"
-            ],
-            "length_rank_history": [
-                2,
-                4
-            ],
-            "total_turns_taken": 4,
-            "start_choice": "Onawa",
-            "reset_reason": null,
-            "base_mileage_tally": 141,
-            "day_mileage_history": [
-                63,
-                78
-            ]
-        }
-    }
+    "active_ragbraile": null
 }
