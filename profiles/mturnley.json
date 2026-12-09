@@ -117,39 +117,5 @@
             "extra": " \u2014 Targets: Perry, Independence | Score: 85/100"
         }
     ],
-    "active_ragbraile": {
-        "saved_at": "2026-12-01 14:00",
-        "day_of_year": 335,
-        "ragbraile_pair": [
-            "Harlan",
-            "Leon"
-        ],
-        "phase": "playing",
-        "turn_state": "move",
-        "map_penalty_pts": 0,
-        "player": {
-            "name": "mturnley",
-            "town": "Osceola",
-            "history": [
-                "Onawa",
-                "Harlan",
-                "Greenfield",
-                "Osceola"
-            ],
-            "length_rank_history": [
-                2,
-                4,
-                3
-            ],
-            "total_turns_taken": 3,
-            "start_choice": "Onawa",
-            "reset_reason": null,
-            "base_mileage_tally": 210,
-            "day_mileage_history": [
-                67,
-                78,
-                65
-            ]
-        }
-    }
+    "active_ragbraile": null
 }
