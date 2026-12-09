@@ -1164,26 +1164,29 @@
                 "score": 82
             }
         ],
-        "ragbraile_round_accumulated_seconds": 32.31,
-        "ragbraile_total_elapsed_seconds": 166.58,
+        "ragbraile_round_accumulated_seconds": 37.45,
+        "ragbraile_total_elapsed_seconds": 171.72,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Milford",
+            "town": "Algona",
             "history": [
                 "Sioux Center",
-                "Milford"
+                "Milford",
+                "Algona"
             ],
             "length_rank_history": [
+                3,
                 3
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 77,
+            "base_mileage_tally": 148,
             "day_mileage_history": [
-                77
+                77,
+                71
             ]
         }
     }
