@@ -1103,38 +1103,41 @@
             "Cedar Falls"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 27.81,
-        "ragbraile_total_elapsed_seconds": 27.81,
+        "ragbraile_round_accumulated_seconds": 30.72,
+        "ragbraile_total_elapsed_seconds": 30.72,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Cedar Falls",
+            "town": "Monticello",
             "history": [
                 "Onawa",
                 "Harlan",
                 "Guthrie Center",
                 "Boone",
                 "Iowa Falls",
-                "Cedar Falls"
+                "Cedar Falls",
+                "Monticello"
             ],
             "length_rank_history": [
                 2,
                 2,
                 3,
                 3,
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 5,
+            "total_turns_taken": 6,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 306,
+            "base_mileage_tally": 390,
             "day_mileage_history": [
                 64,
                 50,
                 67,
                 71,
-                54
+                54,
+                84
             ]
         }
     }
