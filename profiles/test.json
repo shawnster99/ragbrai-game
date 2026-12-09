@@ -1164,29 +1164,32 @@
                 "score": 82
             }
         ],
-        "ragbraile_round_accumulated_seconds": 42.94,
-        "ragbraile_total_elapsed_seconds": 177.21,
+        "ragbraile_round_accumulated_seconds": 47.15,
+        "ragbraile_total_elapsed_seconds": 181.42,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Algona",
+            "town": "Clear Lake",
             "history": [
                 "Sioux Center",
                 "Milford",
-                "Algona"
+                "Algona",
+                "Clear Lake"
             ],
             "length_rank_history": [
                 3,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 148,
+            "base_mileage_tally": 203,
             "day_mileage_history": [
                 77,
-                71
+                71,
+                55
             ]
         }
     }
