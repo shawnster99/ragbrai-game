@@ -1134,32 +1134,35 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 20.6,
-        "ragbraile_total_elapsed_seconds": 55.15,
+        "ragbraile_round_accumulated_seconds": 27.43,
+        "ragbraile_total_elapsed_seconds": 61.98,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Algona",
+            "town": "Webster City",
             "history": [
                 "Sioux Center",
                 "Milford",
                 "Estherville",
-                "Algona"
+                "Algona",
+                "Webster City"
             ],
             "length_rank_history": [
                 3,
                 1,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 3,
+            "total_turns_taken": 4,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 158,
+            "base_mileage_tally": 230,
             "day_mileage_history": [
                 73,
                 28,
-                57
+                57,
+                72
             ]
         }
     }
