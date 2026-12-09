@@ -1097,10 +1097,10 @@
                 "Iowa Falls"
             ]
         ],
-        "ragbraile_round_idx": 1,
+        "ragbraile_round_idx": 2,
         "ragbraile_pair": [
-            "Decorah",
-            "Estherville"
+            "Clear Lake",
+            "Iowa Falls"
         ],
         "ragbraile_completed_rounds": [
             {
@@ -1132,15 +1132,45 @@
                 "turns_taken": 7,
                 "elapsed_seconds": 34.55,
                 "score": 100
+            },
+            {
+                "round": 2,
+                "pair": [
+                    "Decorah",
+                    "Estherville"
+                ],
+                "history": [
+                    "Sioux Center",
+                    "Milford",
+                    "Estherville",
+                    "Forest City",
+                    "Osage",
+                    "Decorah",
+                    "Dyersville",
+                    "Dubuque"
+                ],
+                "length_rank_history": [
+                    3,
+                    1,
+                    3,
+                    2,
+                    2,
+                    4,
+                    1
+                ],
+                "miles": 420,
+                "turns_taken": 19,
+                "elapsed_seconds": 99.72,
+                "score": 82
             }
         ],
-        "ragbraile_round_accumulated_seconds": 97.0,
-        "ragbraile_total_elapsed_seconds": 131.55,
-        "phase": "playing",
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 134.27,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Dyersville",
+            "town": "Dubuque",
             "history": [
                 "Sioux Center",
                 "Milford",
@@ -1148,7 +1178,8 @@
                 "Forest City",
                 "Osage",
                 "Decorah",
-                "Dyersville"
+                "Dyersville",
+                "Dubuque"
             ],
             "length_rank_history": [
                 3,
@@ -1156,19 +1187,21 @@
                 3,
                 2,
                 2,
-                4
+                4,
+                1
             ],
-            "total_turns_taken": 18,
+            "total_turns_taken": 19,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 384,
+            "base_mileage_tally": 420,
             "day_mileage_history": [
                 73,
                 28,
                 79,
                 53,
                 61,
-                90
+                90,
+                36
             ]
         }
     }
