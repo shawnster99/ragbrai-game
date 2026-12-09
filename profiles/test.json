@@ -1136,43 +1136,18 @@
         ],
         "ragbraile_round_accumulated_seconds": 0.0,
         "ragbraile_total_elapsed_seconds": 34.55,
-        "phase": "ragbraile_round_complete",
+        "phase": "select_starts",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Davenport",
-            "history": [
-                "Onawa",
-                "Harlan",
-                "Guthrie Center",
-                "Boone",
-                "Iowa Falls",
-                "Cedar Falls",
-                "Monticello",
-                "Davenport"
-            ],
-            "length_rank_history": [
-                2,
-                2,
-                3,
-                3,
-                1,
-                4,
-                4
-            ],
-            "total_turns_taken": 7,
-            "start_choice": "Onawa",
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 472,
-            "day_mileage_history": [
-                64,
-                50,
-                67,
-                71,
-                54,
-                84,
-                82
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
