@@ -1134,22 +1134,27 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 9.64,
-        "ragbraile_total_elapsed_seconds": 44.19,
+        "ragbraile_round_accumulated_seconds": 14.01,
+        "ragbraile_total_elapsed_seconds": 48.56,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Sioux Center",
+            "town": "Milford",
             "history": [
-                "Sioux Center"
+                "Sioux Center",
+                "Milford"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 0,
+            "length_rank_history": [
+                3
+            ],
+            "total_turns_taken": 1,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 73,
+            "day_mileage_history": [
+                73
+            ]
         }
     }
 }
