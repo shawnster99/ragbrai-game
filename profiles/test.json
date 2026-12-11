@@ -1280,29 +1280,32 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 91.74,
-        "ragbraile_total_elapsed_seconds": 129.87,
+        "ragbraile_round_accumulated_seconds": 98.47,
+        "ragbraile_total_elapsed_seconds": 136.6,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Emmetsburg",
+            "town": "Algona",
             "history": [
                 "Sioux Center",
                 "Milford",
-                "Emmetsburg"
+                "Emmetsburg",
+                "Algona"
             ],
             "length_rank_history": [
                 3,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 15,
+            "total_turns_taken": 16,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 120,
+            "base_mileage_tally": 155,
             "day_mileage_history": [
                 75,
-                45
+                45,
+                35
             ]
         }
     }
