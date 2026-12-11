@@ -1280,38 +1280,41 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 204.71,
-        "ragbraile_total_elapsed_seconds": 242.84,
+        "ragbraile_round_accumulated_seconds": 212.22,
+        "ragbraile_total_elapsed_seconds": 250.35,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Cresco",
+            "town": "Oelwein",
             "history": [
                 "Orange City",
                 "Milford",
                 "Emmetsburg",
                 "Clear Lake",
                 "Charles City",
-                "Cresco"
+                "Cresco",
+                "Oelwein"
             ],
             "length_rank_history": [
                 3,
                 2,
                 3,
                 1,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 36,
+            "total_turns_taken": 37,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 298,
+            "base_mileage_tally": 363,
             "day_mileage_history": [
                 71,
                 42,
                 78,
                 49,
-                58
+                58,
+                65
             ]
         }
     }
