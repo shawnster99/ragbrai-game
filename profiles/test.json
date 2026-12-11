@@ -1280,38 +1280,41 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 339.12,
-        "ragbraile_total_elapsed_seconds": 377.25,
+        "ragbraile_round_accumulated_seconds": 343.3,
+        "ragbraile_total_elapsed_seconds": 381.43,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Mason City",
+            "town": "Waverly",
             "history": [
                 "Hawarden",
                 "Sheldon",
                 "Estherville",
                 "Emmetsburg",
                 "Humboldt",
-                "Mason City"
+                "Mason City",
+                "Waverly"
             ],
             "length_rank_history": [
                 2,
                 3,
                 1,
                 2,
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 62,
+            "total_turns_taken": 63,
             "start_choice": "Hawarden",
             "reset_reason": null,
-            "base_mileage_tally": 295,
+            "base_mileage_tally": 366,
             "day_mileage_history": [
                 51,
                 70,
                 32,
                 57,
-                85
+                85,
+                71
             ]
         }
     }
