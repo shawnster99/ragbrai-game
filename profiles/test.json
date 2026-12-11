@@ -1249,26 +1249,29 @@
             "Ottumwa"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 12.65,
-        "ragbraile_total_elapsed_seconds": 12.65,
+        "ragbraile_round_accumulated_seconds": 16.35,
+        "ragbraile_total_elapsed_seconds": 16.35,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Shenandoah",
+            "town": "Atlantic",
             "history": [
                 "Glenwood",
-                "Shenandoah"
+                "Shenandoah",
+                "Atlantic"
             ],
             "length_rank_history": [
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 46,
+            "base_mileage_tally": 110,
             "day_mileage_history": [
-                46
+                46,
+                64
             ]
         }
     }
