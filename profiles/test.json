@@ -1280,29 +1280,32 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 188.33,
-        "ragbraile_total_elapsed_seconds": 226.46,
+        "ragbraile_round_accumulated_seconds": 192.43,
+        "ragbraile_total_elapsed_seconds": 230.56,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Emmetsburg",
+            "town": "Clear Lake",
             "history": [
                 "Orange City",
                 "Milford",
-                "Emmetsburg"
+                "Emmetsburg",
+                "Clear Lake"
             ],
             "length_rank_history": [
                 3,
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 31,
+            "total_turns_taken": 32,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 113,
+            "base_mileage_tally": 191,
             "day_mileage_history": [
                 71,
-                42
+                42,
+                78
             ]
         }
     }
