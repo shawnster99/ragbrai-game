@@ -1280,35 +1280,32 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 82.16,
-        "ragbraile_total_elapsed_seconds": 120.29,
+        "ragbraile_round_accumulated_seconds": 85.81,
+        "ragbraile_total_elapsed_seconds": 123.94,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Charles City",
+            "town": "Clear Lake",
             "history": [
                 "Sioux Center",
                 "Milford",
                 "Emmetsburg",
-                "Clear Lake",
-                "Charles City"
+                "Clear Lake"
             ],
             "length_rank_history": [
                 3,
                 2,
-                3,
-                1
+                3
             ],
-            "total_turns_taken": 13,
+            "total_turns_taken": 14,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 241,
+            "base_mileage_tally": 195,
             "day_mileage_history": [
                 75,
                 45,
-                75,
-                46
+                75
             ]
         }
     }
