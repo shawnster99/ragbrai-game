@@ -1280,26 +1280,29 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 184.37,
-        "ragbraile_total_elapsed_seconds": 222.5,
+        "ragbraile_round_accumulated_seconds": 188.33,
+        "ragbraile_total_elapsed_seconds": 226.46,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Milford",
+            "town": "Emmetsburg",
             "history": [
                 "Orange City",
-                "Milford"
+                "Milford",
+                "Emmetsburg"
             ],
             "length_rank_history": [
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 30,
+            "total_turns_taken": 31,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 71,
+            "base_mileage_tally": 113,
             "day_mileage_history": [
-                71
+                71,
+                42
             ]
         }
     }
