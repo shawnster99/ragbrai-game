@@ -1280,41 +1280,38 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 312.72,
-        "ragbraile_total_elapsed_seconds": 350.85,
+        "ragbraile_round_accumulated_seconds": 320.51,
+        "ragbraile_total_elapsed_seconds": 358.64,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Cresco",
+            "town": "Charles City",
             "history": [
                 "Hawarden",
                 "Sheldon",
                 "Estherville",
                 "Emmetsburg",
                 "Clear Lake",
-                "Charles City",
-                "Cresco"
+                "Charles City"
             ],
             "length_rank_history": [
                 2,
                 3,
                 1,
                 3,
-                1,
-                2
+                1
             ],
-            "total_turns_taken": 57,
+            "total_turns_taken": 58,
             "start_choice": "Hawarden",
             "reset_reason": null,
-            "base_mileage_tally": 337,
+            "base_mileage_tally": 278,
             "day_mileage_history": [
                 51,
                 70,
                 32,
                 78,
-                47,
-                59
+                47
             ]
         }
     }
