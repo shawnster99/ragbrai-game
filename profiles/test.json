@@ -1243,19 +1243,50 @@
                 "Waterloo"
             ]
         ],
-        "ragbraile_round_idx": 0,
+        "ragbraile_round_idx": 1,
         "ragbraile_pair": [
-            "Osceola",
-            "Ottumwa"
+            "Cresco",
+            "Emmetsburg"
         ],
-        "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 35.51,
-        "ragbraile_total_elapsed_seconds": 35.51,
-        "phase": "playing",
+        "ragbraile_completed_rounds": [
+            {
+                "round": 1,
+                "pair": [
+                    "Osceola",
+                    "Ottumwa"
+                ],
+                "history": [
+                    "Glenwood",
+                    "Shenandoah",
+                    "Atlantic",
+                    "Creston",
+                    "Osceola",
+                    "Ottumwa",
+                    "Washington",
+                    "Davenport"
+                ],
+                "length_rank_history": [
+                    2,
+                    3,
+                    2,
+                    1,
+                    4,
+                    3,
+                    4
+                ],
+                "miles": 443,
+                "turns_taken": 7,
+                "elapsed_seconds": 38.13,
+                "score": 100
+            }
+        ],
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 38.13,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Washington",
+            "town": "Davenport",
             "history": [
                 "Glenwood",
                 "Shenandoah",
@@ -1263,7 +1294,8 @@
                 "Creston",
                 "Osceola",
                 "Ottumwa",
-                "Washington"
+                "Washington",
+                "Davenport"
             ],
             "length_rank_history": [
                 2,
@@ -1271,19 +1303,21 @@
                 2,
                 1,
                 4,
-                3
+                3,
+                4
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Glenwood",
             "reset_reason": null,
-            "base_mileage_tally": 366,
+            "base_mileage_tally": 443,
             "day_mileage_history": [
                 46,
                 64,
                 68,
                 41,
                 82,
-                65
+                65,
+                77
             ]
         }
     }
