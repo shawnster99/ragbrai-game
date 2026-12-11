@@ -1280,26 +1280,29 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 294.14,
-        "ragbraile_total_elapsed_seconds": 332.27,
+        "ragbraile_round_accumulated_seconds": 300.36,
+        "ragbraile_total_elapsed_seconds": 338.49,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Sheldon",
+            "town": "Estherville",
             "history": [
                 "Hawarden",
-                "Sheldon"
+                "Sheldon",
+                "Estherville"
             ],
             "length_rank_history": [
-                2
+                2,
+                3
             ],
-            "total_turns_taken": 52,
+            "total_turns_taken": 53,
             "start_choice": "Hawarden",
             "reset_reason": null,
-            "base_mileage_tally": 51,
+            "base_mileage_tally": 121,
             "day_mileage_history": [
-                51
+                51,
+                70
             ]
         }
     }
