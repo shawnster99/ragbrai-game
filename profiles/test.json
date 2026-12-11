@@ -1280,35 +1280,38 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 332.76,
-        "ragbraile_total_elapsed_seconds": 370.89,
+        "ragbraile_round_accumulated_seconds": 339.12,
+        "ragbraile_total_elapsed_seconds": 377.25,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Humboldt",
+            "town": "Mason City",
             "history": [
                 "Hawarden",
                 "Sheldon",
                 "Estherville",
                 "Emmetsburg",
-                "Humboldt"
+                "Humboldt",
+                "Mason City"
             ],
             "length_rank_history": [
                 2,
                 3,
                 1,
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 61,
+            "total_turns_taken": 62,
             "start_choice": "Hawarden",
             "reset_reason": null,
-            "base_mileage_tally": 210,
+            "base_mileage_tally": 295,
             "day_mileage_history": [
                 51,
                 70,
                 32,
-                57
+                57,
+                85
             ]
         }
     }
