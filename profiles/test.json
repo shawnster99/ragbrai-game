@@ -1280,41 +1280,38 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 143.71,
-        "ragbraile_total_elapsed_seconds": 181.84,
+        "ragbraile_round_accumulated_seconds": 153.09,
+        "ragbraile_total_elapsed_seconds": 191.22,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Oelwein",
+            "town": "Cresco",
             "history": [
                 "Sioux Center",
                 "Milford",
                 "Emmetsburg",
                 "Clear Lake",
                 "Charles City",
-                "Cresco",
-                "Oelwein"
+                "Cresco"
             ],
             "length_rank_history": [
                 3,
                 2,
                 3,
                 1,
-                2,
-                4
+                2
             ],
-            "total_turns_taken": 25,
+            "total_turns_taken": 26,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 371,
+            "base_mileage_tally": 305,
             "day_mileage_history": [
                 75,
                 45,
                 75,
                 51,
-                59,
-                66
+                59
             ]
         }
     }
