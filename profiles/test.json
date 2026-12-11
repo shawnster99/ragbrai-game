@@ -1280,22 +1280,27 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 179.24,
-        "ragbraile_total_elapsed_seconds": 217.37,
+        "ragbraile_round_accumulated_seconds": 184.37,
+        "ragbraile_total_elapsed_seconds": 222.5,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Orange City",
+            "town": "Milford",
             "history": [
-                "Orange City"
+                "Orange City",
+                "Milford"
             ],
-            "length_rank_history": [],
-            "total_turns_taken": 29,
+            "length_rank_history": [
+                3
+            ],
+            "total_turns_taken": 30,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 0,
-            "day_mileage_history": []
+            "base_mileage_tally": 71,
+            "day_mileage_history": [
+                71
+            ]
         }
     }
 }
