@@ -1280,38 +1280,41 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 71.26,
-        "ragbraile_total_elapsed_seconds": 109.39,
+        "ragbraile_round_accumulated_seconds": 74.64,
+        "ragbraile_total_elapsed_seconds": 112.77,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Cresco",
+            "town": "Decorah",
             "history": [
                 "Sioux Center",
                 "Milford",
                 "Emmetsburg",
                 "Clear Lake",
                 "Charles City",
-                "Cresco"
+                "Cresco",
+                "Decorah"
             ],
             "length_rank_history": [
                 3,
                 2,
                 3,
                 1,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 10,
+            "total_turns_taken": 11,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 297,
+            "base_mileage_tally": 323,
             "day_mileage_history": [
                 75,
                 45,
                 75,
                 46,
-                56
+                56,
+                26
             ]
         }
     }
