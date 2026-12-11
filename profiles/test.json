@@ -1280,26 +1280,29 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 23.1,
-        "ragbraile_total_elapsed_seconds": 61.23,
+        "ragbraile_round_accumulated_seconds": 27.26,
+        "ragbraile_total_elapsed_seconds": 65.39,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Storm Lake",
+            "town": "Fort Dodge",
             "history": [
                 "Sioux City",
-                "Storm Lake"
+                "Storm Lake",
+                "Fort Dodge"
             ],
             "length_rank_history": [
-                4
+                4,
+                3
             ],
-            "total_turns_taken": 1,
+            "total_turns_taken": 2,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 75,
+            "base_mileage_tally": 144,
             "day_mileage_history": [
-                75
+                75,
+                69
             ]
         }
     }
