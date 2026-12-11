@@ -1280,35 +1280,38 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 195.89,
-        "ragbraile_total_elapsed_seconds": 234.02,
+        "ragbraile_round_accumulated_seconds": 198.87,
+        "ragbraile_total_elapsed_seconds": 237.0,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Charles City",
+            "town": "Independence",
             "history": [
                 "Orange City",
                 "Milford",
                 "Emmetsburg",
                 "Clear Lake",
-                "Charles City"
+                "Charles City",
+                "Independence"
             ],
             "length_rank_history": [
                 3,
                 2,
                 3,
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 33,
+            "total_turns_taken": 34,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 240,
+            "base_mileage_tally": 324,
             "day_mileage_history": [
                 71,
                 42,
                 78,
-                49
+                49,
+                84
             ]
         }
     }
