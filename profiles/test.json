@@ -1280,14 +1280,16 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 14.03,
-        "ragbraile_total_elapsed_seconds": 52.16,
-        "phase": "select_starts",
+        "ragbraile_round_accumulated_seconds": 17.34,
+        "ragbraile_total_elapsed_seconds": 55.47,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": null,
-            "history": [],
+            "town": "Sioux City",
+            "history": [
+                "Sioux City"
+            ],
             "length_rank_history": [],
             "total_turns_taken": 0,
             "start_choice": "Sioux City",
