@@ -1280,26 +1280,29 @@
                 "score": 57
             }
         ],
-        "ragbraile_round_accumulated_seconds": 161.23,
-        "ragbraile_total_elapsed_seconds": 334.62,
+        "ragbraile_round_accumulated_seconds": 166.72,
+        "ragbraile_total_elapsed_seconds": 340.11,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Harlan",
+            "town": "Greenfield",
             "history": [
                 "Onawa",
-                "Harlan"
+                "Harlan",
+                "Greenfield"
             ],
             "length_rank_history": [
-                2
+                2,
+                4
             ],
-            "total_turns_taken": 25,
+            "total_turns_taken": 26,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 62,
+            "base_mileage_tally": 138,
             "day_mileage_history": [
-                62
+                62,
+                76
             ]
         }
     }
