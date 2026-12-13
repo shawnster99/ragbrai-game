@@ -1249,38 +1249,41 @@
             "Orange City"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 165.64,
-        "ragbraile_total_elapsed_seconds": 165.64,
+        "ragbraile_round_accumulated_seconds": 170.51,
+        "ragbraile_total_elapsed_seconds": 170.51,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Manchester",
+            "town": "Anamosa",
             "history": [
                 "Orange City",
                 "Milford",
                 "Forest City",
                 "Iowa Falls",
                 "Cedar Falls",
-                "Manchester"
+                "Manchester",
+                "Anamosa"
             ],
             "length_rank_history": [
                 3,
                 4,
                 4,
                 1,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 34,
+            "total_turns_taken": 35,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 360,
+            "base_mileage_tally": 403,
             "day_mileage_history": [
                 71,
                 92,
                 76,
                 56,
-                65
+                65,
+                43
             ]
         }
     }
