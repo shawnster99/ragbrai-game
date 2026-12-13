@@ -1249,32 +1249,35 @@
             "Orange City"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 158.8,
-        "ragbraile_total_elapsed_seconds": 158.8,
+        "ragbraile_round_accumulated_seconds": 162.94,
+        "ragbraile_total_elapsed_seconds": 162.94,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Iowa Falls",
+            "town": "Cedar Falls",
             "history": [
                 "Orange City",
                 "Milford",
                 "Forest City",
-                "Iowa Falls"
+                "Iowa Falls",
+                "Cedar Falls"
             ],
             "length_rank_history": [
                 3,
                 4,
-                4
+                4,
+                1
             ],
-            "total_turns_taken": 32,
+            "total_turns_taken": 33,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 239,
+            "base_mileage_tally": 295,
             "day_mileage_history": [
                 71,
                 92,
-                76
+                76,
+                56
             ]
         }
     }
