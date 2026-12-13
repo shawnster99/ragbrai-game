@@ -1227,7 +1227,7 @@
         }
     ],
     "active_ragbraile": {
-        "saved_at": "2026-12-13 13:13",
+        "saved_at": "2026-12-13 13:14",
         "day_of_year": 347,
         "ragbraile_rounds": [
             [
@@ -1280,38 +1280,35 @@
                 "score": 57
             }
         ],
-        "ragbraile_round_accumulated_seconds": 141.17,
-        "ragbraile_total_elapsed_seconds": 314.56,
+        "ragbraile_round_accumulated_seconds": 147.38,
+        "ragbraile_total_elapsed_seconds": 320.77,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Marengo",
+            "town": "Tama",
             "history": [
                 "Onawa",
                 "Carroll",
                 "Boone",
                 "Grinnell",
-                "Tama",
-                "Marengo"
+                "Tama"
             ],
             "length_rank_history": [
                 4,
                 2,
                 4,
-                1,
                 1
             ],
-            "total_turns_taken": 19,
+            "total_turns_taken": 20,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 307,
+            "base_mileage_tally": 262,
             "day_mileage_history": [
                 80,
                 61,
                 89,
-                32,
-                45
+                32
             ]
         }
     }
