@@ -1280,27 +1280,22 @@
                 "score": 57
             }
         ],
-        "ragbraile_round_accumulated_seconds": 303.26,
-        "ragbraile_total_elapsed_seconds": 476.65,
+        "ragbraile_round_accumulated_seconds": 306.25,
+        "ragbraile_total_elapsed_seconds": 479.64,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Harlan",
+            "town": "Missouri Valley",
             "history": [
-                "Missouri Valley",
-                "Harlan"
+                "Missouri Valley"
             ],
-            "length_rank_history": [
-                1
-            ],
-            "total_turns_taken": 59,
+            "length_rank_history": [],
+            "total_turns_taken": 60,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 42,
-            "day_mileage_history": [
-                42
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
