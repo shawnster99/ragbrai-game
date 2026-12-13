@@ -1280,32 +1280,35 @@
                 "score": 57
             }
         ],
-        "ragbraile_round_accumulated_seconds": 330.33,
-        "ragbraile_total_elapsed_seconds": 503.72,
+        "ragbraile_round_accumulated_seconds": 333.64,
+        "ragbraile_total_elapsed_seconds": 507.03,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Ankeny",
+            "town": "Grinnell",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
                 "Perry",
-                "Ankeny"
+                "Ankeny",
+                "Grinnell"
             ],
             "length_rank_history": [
                 3,
                 4,
-                1
+                1,
+                3
             ],
-            "total_turns_taken": 65,
+            "total_turns_taken": 66,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 186,
+            "base_mileage_tally": 248,
             "day_mileage_history": [
                 60,
                 86,
-                40
+                40,
+                62
             ]
         }
     }
