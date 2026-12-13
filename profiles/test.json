@@ -1249,35 +1249,38 @@
             "Orange City"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 46.46,
-        "ragbraile_total_elapsed_seconds": 46.46,
+        "ragbraile_round_accumulated_seconds": 51.03,
+        "ragbraile_total_elapsed_seconds": 51.03,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Iowa Falls",
+            "town": "Tama",
             "history": [
                 "Orange City",
                 "Milford",
                 "Emmetsburg",
                 "Webster City",
-                "Iowa Falls"
+                "Iowa Falls",
+                "Tama"
             ],
             "length_rank_history": [
                 3,
                 2,
                 4,
-                1
+                1,
+                4
             ],
-            "total_turns_taken": 10,
+            "total_turns_taken": 11,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 252,
+            "base_mileage_tally": 335,
             "day_mileage_history": [
                 75,
                 44,
                 93,
-                40
+                40,
+                83
             ]
         }
     }
