@@ -1280,38 +1280,41 @@
                 "score": 57
             }
         ],
-        "ragbraile_round_accumulated_seconds": 335.95,
-        "ragbraile_total_elapsed_seconds": 509.34,
+        "ragbraile_round_accumulated_seconds": 339.06,
+        "ragbraile_total_elapsed_seconds": 512.45,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Tama",
+            "town": "Marengo",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
                 "Perry",
                 "Ankeny",
                 "Grinnell",
-                "Tama"
+                "Tama",
+                "Marengo"
             ],
             "length_rank_history": [
                 3,
                 4,
                 1,
                 3,
+                1,
                 1
             ],
-            "total_turns_taken": 67,
+            "total_turns_taken": 68,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 279,
+            "base_mileage_tally": 322,
             "day_mileage_history": [
                 60,
                 86,
                 40,
                 62,
-                31
+                31,
+                43
             ]
         }
     }
