@@ -1249,29 +1249,26 @@
             "Orange City"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 15.8,
-        "ragbraile_total_elapsed_seconds": 15.8,
+        "ragbraile_round_accumulated_seconds": 18.5,
+        "ragbraile_total_elapsed_seconds": 18.5,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Algona",
+            "town": "Milford",
             "history": [
                 "Orange City",
-                "Milford",
-                "Algona"
+                "Milford"
             ],
             "length_rank_history": [
-                3,
                 3
             ],
-            "total_turns_taken": 2,
+            "total_turns_taken": 3,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 144,
+            "base_mileage_tally": 75,
             "day_mileage_history": [
-                75,
-                69
+                75
             ]
         }
     }
