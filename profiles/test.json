@@ -1249,35 +1249,38 @@
             "Orange City"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 72.09,
-        "ragbraile_total_elapsed_seconds": 72.09,
+        "ragbraile_round_accumulated_seconds": 78.36,
+        "ragbraile_total_elapsed_seconds": 78.36,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Marshalltown",
+            "town": "Cedar Falls",
             "history": [
                 "Orange City",
                 "Milford",
                 "Emmetsburg",
                 "Webster City",
-                "Marshalltown"
+                "Marshalltown",
+                "Cedar Falls"
             ],
             "length_rank_history": [
                 3,
                 2,
                 4,
-                4
+                4,
+                2
             ],
-            "total_turns_taken": 18,
+            "total_turns_taken": 19,
             "start_choice": "Orange City",
             "reset_reason": null,
-            "base_mileage_tally": 291,
+            "base_mileage_tally": 352,
             "day_mileage_history": [
                 75,
                 44,
                 93,
-                79
+                79,
+                61
             ]
         }
     }
