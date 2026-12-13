@@ -1280,35 +1280,38 @@
                 "score": 57
             }
         ],
-        "ragbraile_round_accumulated_seconds": 278.87,
-        "ragbraile_total_elapsed_seconds": 452.26,
+        "ragbraile_round_accumulated_seconds": 281.64,
+        "ragbraile_total_elapsed_seconds": 455.03,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Grinnell",
+            "town": "Tama",
             "history": [
                 "Missouri Valley",
                 "Harlan",
                 "Carroll",
                 "Ankeny",
-                "Grinnell"
+                "Grinnell",
+                "Tama"
             ],
             "length_rank_history": [
                 1,
                 3,
                 4,
-                3
+                3,
+                1
             ],
-            "total_turns_taken": 52,
+            "total_turns_taken": 53,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 250,
+            "base_mileage_tally": 285,
             "day_mileage_history": [
                 42,
                 58,
                 90,
-                60
+                60,
+                35
             ]
         }
     }
