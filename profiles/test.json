@@ -1280,20 +1280,20 @@
                 "score": 57
             }
         ],
-        "ragbraile_round_accumulated_seconds": 224.38,
-        "ragbraile_total_elapsed_seconds": 397.77,
-        "phase": "select_start_single",
+        "ragbraile_round_accumulated_seconds": 237.12,
+        "ragbraile_total_elapsed_seconds": 410.51,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Onawa",
+            "town": "Sioux City",
             "history": [
-                "Onawa"
+                "Sioux City"
             ],
             "length_rank_history": [],
             "total_turns_taken": 44,
             "start_choice": "Sioux City",
-            "reset_reason": "Player test requested a route reset.",
+            "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
         }
