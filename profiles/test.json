@@ -1249,35 +1249,38 @@
             "Milford"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 152.68,
-        "ragbraile_total_elapsed_seconds": 152.68,
+        "ragbraile_round_accumulated_seconds": 155.81,
+        "ragbraile_total_elapsed_seconds": 155.81,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Waverly",
+            "town": "Decorah",
             "history": [
                 "Sioux Center",
                 "Milford",
                 "Forest City",
                 "Charles City",
-                "Waverly"
+                "Waverly",
+                "Decorah"
             ],
             "length_rank_history": [
                 3,
                 4,
                 3,
-                1
+                1,
+                3
             ],
-            "total_turns_taken": 28,
+            "total_turns_taken": 29,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 275,
+            "base_mileage_tally": 353,
             "day_mileage_history": [
                 78,
                 90,
                 70,
-                37
+                37,
+                78
             ]
         }
     }
