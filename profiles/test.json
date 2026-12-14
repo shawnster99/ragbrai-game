@@ -1280,35 +1280,38 @@
                 "score": 49
             }
         ],
-        "ragbraile_round_accumulated_seconds": 18.44,
-        "ragbraile_total_elapsed_seconds": 217.26,
+        "ragbraile_round_accumulated_seconds": 26.64,
+        "ragbraile_total_elapsed_seconds": 225.46,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Knoxville",
+            "town": "Oskaloosa",
             "history": [
                 "Onawa",
                 "Carroll",
                 "Guthrie Center",
                 "Winterset",
-                "Knoxville"
+                "Knoxville",
+                "Oskaloosa"
             ],
             "length_rank_history": [
                 4,
                 1,
                 2,
-                3
+                3,
+                1
             ],
-            "total_turns_taken": 4,
+            "total_turns_taken": 5,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 245,
+            "base_mileage_tally": 280,
             "day_mileage_history": [
                 75,
                 55,
                 55,
-                60
+                60,
+                35
             ]
         }
     }
