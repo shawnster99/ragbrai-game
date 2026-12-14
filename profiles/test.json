@@ -1243,19 +1243,50 @@
                 "Sioux City"
             ]
         ],
-        "ragbraile_round_idx": 0,
+        "ragbraile_round_idx": 1,
         "ragbraile_pair": [
-            "Elkader",
-            "Milford"
+            "Davenport",
+            "Guthrie Center"
         ],
-        "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 196.11,
-        "ragbraile_total_elapsed_seconds": 196.11,
-        "phase": "playing",
+        "ragbraile_completed_rounds": [
+            {
+                "round": 1,
+                "pair": [
+                    "Elkader",
+                    "Milford"
+                ],
+                "history": [
+                    "Sioux Center",
+                    "Milford",
+                    "Forest City",
+                    "Charles City",
+                    "Cresco",
+                    "Decorah",
+                    "Elkader",
+                    "Guttenberg"
+                ],
+                "length_rank_history": [
+                    3,
+                    4,
+                    3,
+                    2,
+                    1,
+                    2,
+                    1
+                ],
+                "miles": 409,
+                "turns_taken": 39,
+                "elapsed_seconds": 198.82,
+                "score": 49
+            }
+        ],
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 198.82,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Elkader",
+            "town": "Guttenberg",
             "history": [
                 "Sioux Center",
                 "Milford",
@@ -1263,7 +1294,8 @@
                 "Charles City",
                 "Cresco",
                 "Decorah",
-                "Elkader"
+                "Elkader",
+                "Guttenberg"
             ],
             "length_rank_history": [
                 3,
@@ -1271,19 +1303,21 @@
                 3,
                 2,
                 1,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 38,
+            "total_turns_taken": 39,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 382,
+            "base_mileage_tally": 409,
             "day_mileage_history": [
                 78,
                 90,
                 70,
                 59,
                 29,
-                56
+                56,
+                27
             ]
         }
     }
