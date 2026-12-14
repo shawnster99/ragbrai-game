@@ -1310,35 +1310,38 @@
                 "score": 100
             }
         ],
-        "ragbraile_round_accumulated_seconds": 29.91,
-        "ragbraile_total_elapsed_seconds": 268.8,
+        "ragbraile_round_accumulated_seconds": 33.29,
+        "ragbraile_total_elapsed_seconds": 272.18,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Pella",
+            "town": "Sigourney",
             "history": [
                 "Sioux City",
                 "Storm Lake",
                 "Carroll",
                 "Ames",
-                "Pella"
+                "Pella",
+                "Sigourney"
             ],
             "length_rank_history": [
                 4,
                 2,
                 3,
-                4
+                4,
+                2
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 302,
+            "base_mileage_tally": 352,
             "day_mileage_history": [
                 76,
                 64,
                 77,
-                85
+                85,
+                50
             ]
         }
     }
