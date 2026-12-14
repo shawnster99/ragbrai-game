@@ -1249,38 +1249,41 @@
             "Milford"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 161.86,
-        "ragbraile_total_elapsed_seconds": 161.86,
+        "ragbraile_round_accumulated_seconds": 164.71,
+        "ragbraile_total_elapsed_seconds": 164.71,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "New Hampton",
+            "town": "Decorah",
             "history": [
                 "Sioux Center",
                 "Milford",
                 "Forest City",
                 "Charles City",
                 "Waverly",
-                "New Hampton"
+                "New Hampton",
+                "Decorah"
             ],
             "length_rank_history": [
                 3,
                 4,
                 3,
                 1,
-                1
+                1,
+                2
             ],
-            "total_turns_taken": 31,
+            "total_turns_taken": 32,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 318,
+            "base_mileage_tally": 364,
             "day_mileage_history": [
                 78,
                 90,
                 70,
                 37,
-                43
+                43,
+                46
             ]
         }
     }
