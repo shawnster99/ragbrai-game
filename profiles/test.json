@@ -1249,29 +1249,32 @@
             "Milford"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 88.1,
-        "ragbraile_total_elapsed_seconds": 88.1,
+        "ragbraile_round_accumulated_seconds": 93.24,
+        "ragbraile_total_elapsed_seconds": 93.24,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Forest City",
+            "town": "Mason City",
             "history": [
                 "Sioux Center",
                 "Milford",
-                "Forest City"
+                "Forest City",
+                "Mason City"
             ],
             "length_rank_history": [
                 3,
-                4
+                4,
+                1
             ],
-            "total_turns_taken": 12,
+            "total_turns_taken": 13,
             "start_choice": "Sioux Center",
             "reset_reason": null,
-            "base_mileage_tally": 168,
+            "base_mileage_tally": 202,
             "day_mileage_history": [
                 78,
-                90
+                90,
+                34
             ]
         }
     }
