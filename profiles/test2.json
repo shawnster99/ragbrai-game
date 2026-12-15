@@ -390,17 +390,19 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 0.0,
-        "ragbraile_total_elapsed_seconds": 57.94,
-        "phase": "select_starts",
+        "ragbraile_round_accumulated_seconds": 4.44,
+        "ragbraile_total_elapsed_seconds": 62.38,
+        "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": null,
-            "history": [],
+            "town": "Missouri Valley",
+            "history": [
+                "Missouri Valley"
+            ],
             "length_rank_history": [],
             "total_turns_taken": 0,
-            "start_choice": "Sioux City",
+            "start_choice": "Missouri Valley",
             "reset_reason": null,
             "base_mileage_tally": 0,
             "day_mileage_history": []
