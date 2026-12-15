@@ -359,38 +359,41 @@
             "Keokuk"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 52.94,
-        "ragbraile_total_elapsed_seconds": 52.94,
+        "ragbraile_round_accumulated_seconds": 55.89,
+        "ragbraile_total_elapsed_seconds": 55.89,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Fairfield",
+            "town": "Mt Pleasant",
             "history": [
                 "Onawa",
                 "Carroll",
                 "Boone",
                 "Ankeny",
                 "Oskaloosa",
-                "Fairfield"
+                "Fairfield",
+                "Mt Pleasant"
             ],
             "length_rank_history": [
                 4,
                 2,
                 1,
                 4,
-                3
+                3,
+                1
             ],
-            "total_turns_taken": 14,
+            "total_turns_taken": 15,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 309,
+            "base_mileage_tally": 338,
             "day_mileage_history": [
                 75,
                 58,
                 42,
                 75,
-                59
+                59,
+                29
             ]
         }
     }
