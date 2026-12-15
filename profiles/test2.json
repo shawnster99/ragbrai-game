@@ -359,29 +359,32 @@
             "Keokuk"
         ],
         "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 44.59,
-        "ragbraile_total_elapsed_seconds": 44.59,
+        "ragbraile_round_accumulated_seconds": 47.64,
+        "ragbraile_total_elapsed_seconds": 47.64,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Boone",
+            "town": "Ankeny",
             "history": [
                 "Onawa",
                 "Carroll",
-                "Boone"
+                "Boone",
+                "Ankeny"
             ],
             "length_rank_history": [
                 4,
-                2
+                2,
+                1
             ],
-            "total_turns_taken": 11,
+            "total_turns_taken": 12,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 133,
+            "base_mileage_tally": 175,
             "day_mileage_history": [
                 75,
-                58
+                58,
+                42
             ]
         }
     }
