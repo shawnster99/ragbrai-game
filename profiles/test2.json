@@ -390,32 +390,35 @@
                 "score": 96
             }
         ],
-        "ragbraile_round_accumulated_seconds": 15.11,
-        "ragbraile_total_elapsed_seconds": 73.05,
+        "ragbraile_round_accumulated_seconds": 17.88,
+        "ragbraile_total_elapsed_seconds": 75.82,
         "phase": "playing",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Indianola",
+            "town": "Pella",
             "history": [
                 "Missouri Valley",
                 "Atlantic",
                 "Creston",
-                "Indianola"
+                "Indianola",
+                "Pella"
             ],
             "length_rank_history": [
                 3,
                 2,
-                3
+                3,
+                2
             ],
-            "total_turns_taken": 3,
+            "total_turns_taken": 4,
             "start_choice": "Missouri Valley",
             "reset_reason": null,
-            "base_mileage_tally": 200,
+            "base_mileage_tally": 246,
             "day_mileage_history": [
                 64,
                 64,
-                72
+                72,
+                46
             ]
         }
     }
