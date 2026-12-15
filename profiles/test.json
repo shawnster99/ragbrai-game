@@ -1,90 +1,91 @@
 {
     "display_name": "test",
     "completed_towns": [
-        "New Hampton",
-        "Humboldt",
-        "Burlington",
-        "Leon",
-        "Lake View",
-        "Hawarden",
-        "Manchester",
-        "Estherville",
-        "Shenandoah",
-        "Coralville",
-        "Monticello",
-        "Atlantic",
-        "Le Mars",
         "Onawa",
-        "Muscatine",
-        "Sheldon",
-        "Marengo",
-        "Waverly",
-        "Decorah",
-        "Ames",
-        "Fort Dodge",
-        "Dubuque",
-        "Elkader",
-        "Clarinda",
-        "Red Oak",
         "Cresco",
-        "Tama",
-        "Indianola",
+        "Fort Madison",
+        "Grinnell",
+        "Storm Lake",
+        "Ida Grove",
+        "Monticello",
+        "Emmetsburg",
+        "Algona",
+        "Cherokee",
+        "Des Moines",
+        "Boone",
+        "Sioux Center",
+        "Red Oak",
+        "Independence",
+        "Shenandoah",
+        "Cedar Rapids",
+        "Osage",
         "Harlan",
+        "Maquoketa",
+        "Carroll",
+        "Clarinda",
+        "Burlington",
+        "Hawarden",
+        "Guthrie Center",
+        "Anamosa",
+        "Winterset",
+        "Coralville",
+        "Forest City",
+        "Humboldt",
+        "Oskaloosa",
+        "Lake View",
+        "Charles City",
         "Knoxville",
         "Greenfield",
-        "Winterset",
-        "Creston",
-        "Ankeny",
-        "Oskaloosa",
-        "Orange City",
-        "Council Bluffs",
-        "Grinnell",
         "Sigourney",
-        "Milford",
-        "Cherokee",
-        "Ida Grove",
-        "Bellevue",
-        "Guthrie Center",
-        "Glenwood",
-        "Anamosa",
-        "Perry",
-        "Guttenberg",
+        "Creston",
+        "Manchester",
+        "Waverly",
         "Newton",
-        "Cedar Falls",
+        "Osceola",
         "Lansing",
-        "Clear Lake",
-        "Forest City",
-        "Des Moines",
-        "Osage",
-        "Storm Lake",
-        "Iowa Falls",
-        "Sioux Center",
-        "Keokuk",
-        "Fort Madison",
-        "Dyersville",
-        "Davenport",
-        "Washington",
-        "Mt Pleasant",
-        "Pella",
-        "Algona",
-        "Fairfield",
-        "Albia",
-        "Cedar Rapids",
-        "Sioux City",
-        "Emmetsburg",
-        "Maquoketa",
-        "Independence",
-        "Iowa City",
+        "Ames",
+        "Sheldon",
         "Oelwein",
-        "Carroll",
-        "Missouri Valley",
-        "Boone",
-        "Charles City",
+        "Tama",
+        "Cedar Falls",
+        "Muscatine",
+        "Davenport",
+        "Dubuque",
+        "Le Mars",
+        "Clear Lake",
+        "Fairfield",
         "Marshalltown",
+        "Albia",
+        "Estherville",
+        "Sioux City",
+        "Leon",
+        "Missouri Valley",
+        "Ankeny",
+        "Orange City",
         "Ottumwa",
-        "Mason City"
+        "Milford",
+        "Atlantic",
+        "Iowa Falls",
+        "Council Bluffs",
+        "Perry",
+        "Mt Pleasant",
+        "Iowa City",
+        "Glenwood",
+        "Guttenberg",
+        "Dyersville",
+        "Elkader",
+        "Marengo",
+        "Keokuk",
+        "New Hampton",
+        "Indianola",
+        "Bellevue",
+        "Washington",
+        "Pella",
+        "Mason City",
+        "Fort Dodge",
+        "Decorah"
     ],
-    "games_finished": 21,
+    "games_finished": 22,
     "standard_wins": 5,
     "ragbraile_days_solved": [
         324,
@@ -102,7 +103,8 @@
         341,
         342,
         343,
-        348
+        348,
+        349
     ],
     "ragbraile_results": {
         "325": {
@@ -867,16 +869,121 @@
             "elapsed_seconds": 280.91,
             "score": 249,
             "total_turns_taken": 57
+        },
+        "349": {
+            "day_of_year": 349,
+            "player_name": "test",
+            "rounds": [
+                {
+                    "round": 1,
+                    "pair": [
+                        "Boone",
+                        "Keokuk"
+                    ],
+                    "history": [
+                        "Onawa",
+                        "Carroll",
+                        "Boone",
+                        "Ankeny",
+                        "Oskaloosa",
+                        "Fairfield",
+                        "Mt Pleasant",
+                        "Keokuk"
+                    ],
+                    "length_rank_history": [
+                        4,
+                        2,
+                        1,
+                        4,
+                        3,
+                        1,
+                        3
+                    ],
+                    "miles": 399,
+                    "turns_taken": 7,
+                    "elapsed_seconds": 31.94,
+                    "score": 100
+                },
+                {
+                    "round": 2,
+                    "pair": [
+                        "Missouri Valley",
+                        "Pella"
+                    ],
+                    "history": [
+                        "Missouri Valley",
+                        "Atlantic",
+                        "Creston",
+                        "Osceola",
+                        "Indianola",
+                        "Pella",
+                        "Washington",
+                        "Burlington"
+                    ],
+                    "length_rank_history": [
+                        3,
+                        2,
+                        1,
+                        1,
+                        2,
+                        4,
+                        3
+                    ],
+                    "miles": 399,
+                    "turns_taken": 11,
+                    "elapsed_seconds": 45.63,
+                    "score": 100
+                },
+                {
+                    "round": 3,
+                    "pair": [
+                        "Carroll",
+                        "Dubuque"
+                    ],
+                    "history": [
+                        "Onawa",
+                        "Carroll",
+                        "Boone",
+                        "Iowa Falls",
+                        "Cedar Falls",
+                        "Manchester",
+                        "Anamosa",
+                        "Dubuque"
+                    ],
+                    "length_rank_history": [
+                        4,
+                        2,
+                        3,
+                        1,
+                        2,
+                        1,
+                        3
+                    ],
+                    "miles": 413,
+                    "turns_taken": 7,
+                    "elapsed_seconds": 30.89,
+                    "score": 100
+                }
+            ],
+            "miles": 1211,
+            "round_miles": [
+                399,
+                399,
+                413
+            ],
+            "elapsed_seconds": 108.46,
+            "score": 300,
+            "total_turns_taken": 25
         }
     },
     "best_score": 90,
     "total_score_sum": 347,
-    "best_ragbraile_score": 273,
-    "ragbraile_score_sum": 1712,
-    "ragbraile_completions_count": 15,
-    "total_miles_ridden": 13571,
-    "current_streak": 1,
-    "last_solved_date": "2026-12-14",
+    "best_ragbraile_score": 300,
+    "ragbraile_score_sum": 2012,
+    "ragbraile_completions_count": 16,
+    "total_miles_ridden": 14782,
+    "current_streak": 2,
+    "last_solved_date": "2026-12-15",
     "recent_routes": [
         {
             "date": "2026-11-20",
@@ -1369,128 +1476,46 @@
                 "Burlington"
             ],
             "extra": " \u2014 Score: 249/300"
-        }
-    ],
-    "active_ragbraile": {
-        "saved_at": "2026-12-15 12:00",
-        "day_of_year": 349,
-        "ragbraile_rounds": [
-            [
-                "Boone",
-                "Keokuk"
+        },
+        {
+            "date": "2026-12-15",
+            "mode": "RAGBRAILE (Day 349)",
+            "start": "Onawa",
+            "end": "Dubuque",
+            "miles": 1211,
+            "round_miles": [
+                399,
+                399,
+                413
             ],
-            [
-                "Missouri Valley",
-                "Pella"
-            ],
-            [
-                "Carroll",
-                "Dubuque"
-            ]
-        ],
-        "ragbraile_round_idx": 2,
-        "ragbraile_pair": [
-            "Carroll",
-            "Dubuque"
-        ],
-        "ragbraile_completed_rounds": [
-            {
-                "round": 1,
-                "pair": [
-                    "Boone",
-                    "Keokuk"
-                ],
-                "history": [
-                    "Onawa",
-                    "Carroll",
-                    "Boone",
-                    "Ankeny",
-                    "Oskaloosa",
-                    "Fairfield",
-                    "Mt Pleasant",
-                    "Keokuk"
-                ],
-                "length_rank_history": [
-                    4,
-                    2,
-                    1,
-                    4,
-                    3,
-                    1,
-                    3
-                ],
-                "miles": 399,
-                "turns_taken": 7,
-                "elapsed_seconds": 31.94,
-                "score": 100
-            },
-            {
-                "round": 2,
-                "pair": [
-                    "Missouri Valley",
-                    "Pella"
-                ],
-                "history": [
-                    "Missouri Valley",
-                    "Atlantic",
-                    "Creston",
-                    "Osceola",
-                    "Indianola",
-                    "Pella",
-                    "Washington",
-                    "Burlington"
-                ],
-                "length_rank_history": [
-                    3,
-                    2,
-                    1,
-                    1,
-                    2,
-                    4,
-                    3
-                ],
-                "miles": 399,
-                "turns_taken": 11,
-                "elapsed_seconds": 45.63,
-                "score": 100
-            }
-        ],
-        "ragbraile_round_accumulated_seconds": 28.32,
-        "ragbraile_total_elapsed_seconds": 105.89,
-        "phase": "playing",
-        "turn_state": "move",
-        "player": {
-            "name": "test",
-            "town": "Anamosa",
             "history": [
+                "Onawa",
+                "Carroll",
+                "Boone",
+                "Ankeny",
+                "Oskaloosa",
+                "Fairfield",
+                "Mt Pleasant",
+                "Keokuk",
+                "Missouri Valley",
+                "Atlantic",
+                "Creston",
+                "Osceola",
+                "Indianola",
+                "Pella",
+                "Washington",
+                "Burlington",
                 "Onawa",
                 "Carroll",
                 "Boone",
                 "Iowa Falls",
                 "Cedar Falls",
                 "Manchester",
-                "Anamosa"
+                "Anamosa",
+                "Dubuque"
             ],
-            "length_rank_history": [
-                4,
-                2,
-                3,
-                1,
-                2,
-                1
-            ],
-            "total_turns_taken": 6,
-            "start_choice": "Onawa",
-            "reset_reason": null,
-            "base_mileage_tally": 360,
-            "day_mileage_history": [
-                75,
-                59,
-                71,
-                56,
-                61,
-                38
-            ]
+            "extra": " \u2014 Score: 300/300"
         }
-    }
+    ],
+    "active_ragbraile": null
 }
