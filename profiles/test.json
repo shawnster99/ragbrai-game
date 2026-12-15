@@ -1388,19 +1388,50 @@
                 "Dubuque"
             ]
         ],
-        "ragbraile_round_idx": 0,
+        "ragbraile_round_idx": 1,
         "ragbraile_pair": [
-            "Boone",
-            "Keokuk"
+            "Missouri Valley",
+            "Pella"
         ],
-        "ragbraile_completed_rounds": [],
-        "ragbraile_round_accumulated_seconds": 29.25,
-        "ragbraile_total_elapsed_seconds": 29.25,
-        "phase": "playing",
+        "ragbraile_completed_rounds": [
+            {
+                "round": 1,
+                "pair": [
+                    "Boone",
+                    "Keokuk"
+                ],
+                "history": [
+                    "Onawa",
+                    "Carroll",
+                    "Boone",
+                    "Ankeny",
+                    "Oskaloosa",
+                    "Fairfield",
+                    "Mt Pleasant",
+                    "Keokuk"
+                ],
+                "length_rank_history": [
+                    4,
+                    2,
+                    1,
+                    4,
+                    3,
+                    1,
+                    3
+                ],
+                "miles": 399,
+                "turns_taken": 7,
+                "elapsed_seconds": 31.94,
+                "score": 100
+            }
+        ],
+        "ragbraile_round_accumulated_seconds": 0.0,
+        "ragbraile_total_elapsed_seconds": 31.94,
+        "phase": "ragbraile_round_complete",
         "turn_state": "move",
         "player": {
             "name": "test",
-            "town": "Mt Pleasant",
+            "town": "Keokuk",
             "history": [
                 "Onawa",
                 "Carroll",
@@ -1408,7 +1439,8 @@
                 "Ankeny",
                 "Oskaloosa",
                 "Fairfield",
-                "Mt Pleasant"
+                "Mt Pleasant",
+                "Keokuk"
             ],
             "length_rank_history": [
                 4,
@@ -1416,19 +1448,21 @@
                 1,
                 4,
                 3,
-                1
+                1,
+                3
             ],
-            "total_turns_taken": 6,
+            "total_turns_taken": 7,
             "start_choice": "Onawa",
             "reset_reason": null,
-            "base_mileage_tally": 345,
+            "base_mileage_tally": 399,
             "day_mileage_history": [
                 75,
                 62,
                 42,
                 79,
                 58,
-                29
+                29,
+                54
             ]
         }
     }
