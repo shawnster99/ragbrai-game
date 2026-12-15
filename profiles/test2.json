@@ -422,43 +422,18 @@
         ],
         "ragbraile_round_accumulated_seconds": 0.0,
         "ragbraile_total_elapsed_seconds": 83.37,
-        "phase": "ragbraile_round_complete",
+        "phase": "select_starts",
         "turn_state": "move",
         "player": {
             "name": "test2",
-            "town": "Muscatine",
-            "history": [
-                "Missouri Valley",
-                "Atlantic",
-                "Creston",
-                "Indianola",
-                "Pella",
-                "Washington",
-                "Mt Pleasant",
-                "Muscatine"
-            ],
-            "length_rank_history": [
-                3,
-                2,
-                3,
-                2,
-                4,
-                1,
-                4
-            ],
-            "total_turns_taken": 7,
-            "start_choice": "Missouri Valley",
+            "town": null,
+            "history": [],
+            "length_rank_history": [],
+            "total_turns_taken": 0,
+            "start_choice": "Sioux City",
             "reset_reason": null,
-            "base_mileage_tally": 427,
-            "day_mileage_history": [
-                64,
-                64,
-                72,
-                46,
-                84,
-                35,
-                62
-            ]
+            "base_mileage_tally": 0,
+            "day_mileage_history": []
         }
     }
 }
